@@ -10,9 +10,9 @@
   "sentence": "We ran to the bus stop so we wouldn't miss it.",
   "origin": "Old English",
   "traps": [
-   "renne",
-   "rin",
-   "rann"
+   "ren",
+   "ranne",
+   "rane"
   ]
  },
  {
@@ -26,8 +26,8 @@
   "sentence": "The wind blew my hat off my head.",
   "origin": "Old English",
   "traps": [
-   "winnd",
    "winde",
+   "wend",
    "wende"
   ]
  },
@@ -42,9 +42,9 @@
   "sentence": "She hurt her leg playing soccer.",
   "origin": "Old Norse",
   "traps": [
+   "lig",
    "legge",
-   "lege",
-   "lig"
+   "lege"
   ]
  },
  {
@@ -58,9 +58,9 @@
   "sentence": "The dog dug a hole and got dirt all over the porch.",
   "origin": "Old Norse",
   "traps": [
-   "derte",
-   "dirtt",
-   "dert"
+   "dirte",
+   "dert",
+   "derte"
   ]
  },
  {
@@ -74,8 +74,8 @@
   "sentence": "Grandpa gave me a fishing rod for my birthday.",
   "origin": "Old English",
   "traps": [
-   "rud",
    "rode",
+   "rud",
    "rodde"
   ]
  },
@@ -90,9 +90,9 @@
   "sentence": "That was a really good movie.",
   "origin": "Old English",
   "traps": [
-   "gode",
-   "goodd",
-   "godd"
+   "guod",
+   "goode",
+   "gud"
   ]
  },
  {
@@ -106,9 +106,9 @@
   "sentence": "Most of the class finished the test early.",
   "origin": "Old English",
   "traps": [
-   "muste",
-   "mostt",
-   "must"
+   "moste",
+   "must",
+   "muste"
   ]
  },
  {
@@ -122,9 +122,9 @@
   "sentence": "Be careful not to hurt yourself on the slide.",
   "origin": "Old French",
   "traps": [
-   "hurtt",
    "hort",
-   "hurrt"
+   "horte",
+   "hurte"
   ]
  },
  {
@@ -139,8 +139,8 @@
   "origin": "Old English",
   "traps": [
    "shye",
-   "cheye",
-   "sheey"
+   "chy",
+   "shey"
   ]
  },
  {
@@ -154,8 +154,8 @@
   "sentence": "A little bunny hopped across the lawn.",
   "origin": "English",
   "traps": [
-   "bunneye",
-   "bony",
+   "bonny",
+   "bunnye",
    "bunney"
   ]
  },
@@ -171,7 +171,7 @@
   "origin": "Old English",
   "traps": [
    "duwne",
-   "downn",
+   "downe",
    "duwn"
   ]
  },
@@ -186,9 +186,9 @@
   "sentence": "He climbed the steps to the front door.",
   "origin": "Old English",
   "traps": [
-   "stipce",
-   "stepce",
-   "stipse"
+   "stipse",
+   "stepse",
+   "stips"
   ]
  },
  {
@@ -202,9 +202,9 @@
   "sentence": "Remember to drink water after practice.",
   "origin": "Old English",
   "traps": [
-   "drrink",
-   "drenke",
-   "drinkk"
+   "drinke",
+   "drinc",
+   "drenk"
   ]
  },
  {
@@ -218,9 +218,9 @@
   "sentence": "My little brother made a silly face.",
   "origin": "Old English",
   "traps": [
-   "selly",
-   "selley",
-   "silye"
+   "sily",
+   "sillye",
+   "selly"
   ]
  },
  {
@@ -234,9 +234,9 @@
   "sentence": "She stayed home because she was sick.",
   "origin": "Old English",
   "traps": [
-   "cik",
-   "cick",
-   "cicke"
+   "sicc",
+   "sik",
+   "cick"
   ]
  },
  {
@@ -250,9 +250,9 @@
   "sentence": "We followed the path through the woods.",
   "origin": "Old English",
   "traps": [
-   "peth",
+   "pethe",
    "pathe",
-   "pethe"
+   "peth"
   ]
  },
  {
@@ -266,9 +266,9 @@
   "sentence": "Mist covered the lake in the early morning.",
   "origin": "Old English",
   "traps": [
-   "mest",
-   "misst",
-   "miste"
+   "meste",
+   "miste",
+   "mest"
   ]
  },
  {
@@ -283,8 +283,8 @@
   "origin": "Old English",
   "traps": [
    "sterse",
-   "starrs",
-   "stirs"
+   "starse",
+   "sters"
   ]
  },
  {
@@ -298,9 +298,9 @@
   "sentence": "A garbage truck comes down our street every Monday.",
   "origin": "Latin",
   "traps": [
-   "truc",
-   "trucse",
-   "trok"
+   "truk",
+   "trock",
+   "trucc"
   ]
  },
  {
@@ -314,9 +314,9 @@
   "sentence": "We roasted marshmallows over the fire.",
   "origin": "Old English",
   "traps": [
-   "fir",
    "firre",
-   "firi"
+   "fir",
+   "fere"
   ]
  },
  {
@@ -330,9 +330,9 @@
   "sentence": "Please sit still while I take the picture.",
   "origin": "Old English",
   "traps": [
-   "stilel",
+   "stell",
    "stil",
-   "stelle"
+   "stille"
   ]
  },
  {
@@ -346,9 +346,9 @@
   "sentence": "She waved and said hello to her new neighbor.",
   "origin": "English",
   "traps": [
-   "heloe",
-   "hillo",
-   "helloe"
+   "helo",
+   "helloe",
+   "hillo"
   ]
  },
  {
@@ -362,7 +362,7 @@
   "sentence": "A rabbit hid behind the bush.",
   "origin": "Old English",
   "traps": [
-   "boshe",
+   "buch",
    "bosh",
    "bushe"
   ]
@@ -378,9 +378,9 @@
   "sentence": "The train was late because of the snow.",
   "origin": "Old English",
   "traps": [
-   "lit",
-   "latt",
-   "lati"
+   "latte",
+   "lat",
+   "lete"
   ]
  },
  {
@@ -394,8 +394,8 @@
   "sentence": "We used a pump to fill the bike tires.",
   "origin": "Middle Dutch",
   "traps": [
-   "pummp",
    "pumpe",
+   "pomp",
    "pompe"
   ]
  },
@@ -410,9 +410,9 @@
   "sentence": "We found a pink shell on the beach.",
   "origin": "Old English",
   "traps": [
-   "chelle",
-   "shele",
-   "chele"
+   "shelle",
+   "shel",
+   "shill"
   ]
  },
  {
@@ -426,9 +426,9 @@
   "sentence": "Grandma bought red yarn to knit a scarf.",
   "origin": "Old English",
   "traps": [
+   "yerne",
    "yarne",
-   "yern",
-   "yerne"
+   "yern"
   ]
  },
  {
@@ -442,9 +442,9 @@
   "sentence": "The butterfly opened its colorful wings.",
   "origin": "Old Norse",
   "traps": [
-   "wingce",
+   "wengs",
    "wengse",
-   "wengs"
+   "wingse"
   ]
  },
  {
@@ -458,9 +458,9 @@
   "sentence": "Be careful, that knife is sharp.",
   "origin": "Old English",
   "traps": [
-   "charpe",
-   "chirpe",
-   "cherp"
+   "sharpe",
+   "charp",
+   "sherp"
   ]
  },
  {
@@ -474,9 +474,9 @@
   "sentence": "The first question on the quiz was easy.",
   "origin": "Old French",
   "traps": [
-   "easeey",
-   "eaceey",
-   "easeye"
+   "easey",
+   "easye",
+   "eesy"
   ]
  },
  {
@@ -490,9 +490,9 @@
   "sentence": "Exercise keeps your body strong.",
   "origin": "Old English",
   "traps": [
-   "boddeey",
-   "boddey",
-   "bodeye"
+   "bodey",
+   "boddy",
+   "budy"
   ]
  },
  {
@@ -506,9 +506,9 @@
   "sentence": "Their house has a red door.",
   "origin": "Old English",
   "traps": [
-   "houcce",
-   "hiouse",
-   "hious"
+   "hous",
+   "houce",
+   "howse"
   ]
  },
  {
@@ -522,8 +522,8 @@
   "sentence": "The rich king lived in a huge castle.",
   "origin": "Old English",
   "traps": [
-   "reshe",
-   "reche",
+   "riche",
+   "rish",
    "rech"
   ]
  },
@@ -538,9 +538,9 @@
   "sentence": "He had to shift his chair to see the board.",
   "origin": "Old English",
   "traps": [
-   "chifte",
    "shifte",
-   "shhift"
+   "chift",
+   "sheft"
   ]
  },
  {
@@ -555,8 +555,8 @@
   "origin": "Old English",
   "traps": [
    "heert",
-   "heerte",
-   "hiart"
+   "hiart",
+   "hearte"
   ]
  },
  {
@@ -570,8 +570,8 @@
   "sentence": "The elephant's tusk was made of ivory.",
   "origin": "Old English",
   "traps": [
-   "tosse",
-   "toske",
+   "tusc",
+   "tosk",
    "tuske"
   ]
  },
@@ -586,9 +586,9 @@
   "sentence": "She will shoot the ball at the basket.",
   "origin": "Old English",
   "traps": [
-   "shoott",
-   "shutte",
-   "shute"
+   "choot",
+   "shut",
+   "shoote"
   ]
  },
  {
@@ -603,7 +603,7 @@
   "origin": "Old English",
   "traps": [
    "seale",
-   "ceale",
+   "ceal",
    "seel"
   ]
  },
@@ -619,8 +619,8 @@
   "origin": "Old English",
   "traps": [
    "evin",
-   "evene",
-   "evven"
+   "evenne",
+   "evene"
   ]
  },
  {
@@ -634,9 +634,9 @@
   "sentence": "He likes to dive into the deep end of the pool.",
   "origin": "Old English",
   "traps": [
-   "divve",
+   "divi",
    "div",
-   "dev"
+   "deve"
   ]
  },
  {
@@ -650,9 +650,9 @@
   "sentence": "The cat scratched the post with its claws.",
   "origin": "Old English",
   "traps": [
+   "clewse",
    "clawse",
-   "cliwce",
-   "clawce"
+   "clews"
   ]
  },
  {
@@ -667,7 +667,7 @@
   "origin": "Old English",
   "traps": [
    "cracke",
-   "crecke",
+   "crak",
    "creck"
   ]
  },
@@ -683,7 +683,7 @@
   "origin": "Old English",
   "traps": [
    "com",
-   "cum",
+   "comme",
    "cume"
   ]
  },
@@ -698,9 +698,9 @@
   "sentence": "I feel fine now that I've had some rest.",
   "origin": "Old French",
   "traps": [
-   "fen",
-   "finn",
-   "fenne"
+   "finne",
+   "fin",
+   "fene"
   ]
  },
  {
@@ -714,9 +714,9 @@
   "sentence": "We go sledding every winter.",
   "origin": "Old English",
   "traps": [
-   "winterre",
-   "wentir",
-   "winterr"
+   "wintor",
+   "wintir",
+   "wenter"
   ]
  },
  {
@@ -730,8 +730,8 @@
   "sentence": "She packed an apple in her lunch.",
   "origin": "Old English",
   "traps": [
-   "applle",
-   "apele",
+   "appl",
+   "aple",
    "appel"
   ]
  },
@@ -746,9 +746,9 @@
   "sentence": "I heard a strange sound in the attic.",
   "origin": "Latin",
   "traps": [
-   "suwnd",
+   "sounde",
    "sownd",
-   "soundd"
+   "suund"
   ]
  },
  {
@@ -762,9 +762,9 @@
   "sentence": "The mossy rocks were slippery.",
   "origin": "Old English",
   "traps": [
-   "musy",
+   "mossye",
    "mossey",
-   "mussey"
+   "mosy"
   ]
  },
  {
@@ -778,9 +778,9 @@
   "sentence": "She wore a bright yellow raincoat.",
   "origin": "Old English",
   "traps": [
-   "yilowe",
-   "yelowe",
-   "yilluw"
+   "yellowe",
+   "yelow",
+   "yelluw"
   ]
  },
  {
@@ -794,9 +794,9 @@
   "sentence": "The stars shine brightly on a clear night.",
   "origin": "Old English",
   "traps": [
-   "shen",
+   "shinne",
    "shene",
-   "shenn"
+   "chine"
   ]
  },
  {
@@ -810,9 +810,9 @@
   "sentence": "We ate chips and salsa at the party.",
   "origin": "Old English",
   "traps": [
-   "chepse",
-   "chhips",
-   "shipce"
+   "ships",
+   "cheps",
+   "chipse"
   ]
  },
  {
@@ -826,9 +826,9 @@
   "sentence": "We had rice and beans for dinner.",
   "origin": "Old English",
   "traps": [
-   "beence",
-   "beance",
-   "beense"
+   "beanse",
+   "beens",
+   "bians"
   ]
  },
  {
@@ -842,8 +842,8 @@
   "sentence": "Don't talk with your mouth full.",
   "origin": "Old English",
   "traps": [
-   "muwthe",
-   "mowthe",
+   "mowth",
+   "muuth",
    "mouthe"
   ]
  },
@@ -858,9 +858,9 @@
   "sentence": "Dad will spray the plants with water.",
   "origin": "Middle Dutch",
   "traps": [
-   "spreye",
+   "spraey",
    "spraye",
-   "spreeye"
+   "sprey"
   ]
  },
  {
@@ -874,8 +874,8 @@
   "sentence": "My sister is starting school next year.",
   "origin": "Old English",
   "traps": [
-   "yeore",
-   "yeor",
+   "yeare",
+   "yiar",
    "yeer"
   ]
  },
@@ -906,9 +906,9 @@
   "sentence": "Write your name at the top of the paper.",
   "origin": "Greek",
   "traps": [
-   "pappor",
+   "papir",
    "papper",
-   "pappir"
+   "papere"
   ]
  },
  {
@@ -923,7 +923,7 @@
   "origin": "Middle Dutch",
   "traps": [
    "rabbite",
-   "rabbitt",
+   "rabit",
    "rebbit"
   ]
  },
@@ -938,9 +938,9 @@
   "sentence": "It's my turn to feed the fish.",
   "origin": "Old English",
   "traps": [
-   "feadd",
-   "feade",
-   "feedde"
+   "feede",
+   "fead",
+   "fied"
   ]
  },
  {
@@ -954,8 +954,8 @@
   "sentence": "He is the tallest boy in our class.",
   "origin": "Middle English",
   "traps": [
-   "teleste",
-   "talist",
+   "tallist",
+   "talleste",
    "talest"
   ]
  },
@@ -970,9 +970,9 @@
   "sentence": "Let's go inside before it rains.",
   "origin": "Old English",
   "traps": [
-   "incidd",
-   "incidde",
-   "incede"
+   "insid",
+   "insidde",
+   "insede"
   ]
  },
  {
@@ -986,9 +986,9 @@
   "sentence": "The pond was frozen solid.",
   "origin": "Old English",
   "traps": [
-   "fruzzen",
-   "frosen",
-   "frozine"
+   "frozin",
+   "frozzen",
+   "frosen"
   ]
  },
  {
@@ -1002,9 +1002,9 @@
   "sentence": "Please speak clearly into the microphone.",
   "origin": "Old English",
   "traps": [
-   "sppeak",
-   "speeke",
-   "speakk"
+   "speake",
+   "speac",
+   "speek"
   ]
  },
  {
@@ -1018,8 +1018,8 @@
   "sentence": "Birds nest on the cliffs above the sea.",
   "origin": "Old English",
   "traps": [
-   "clefce",
-   "cleffse",
+   "cliffse",
+   "cleffs",
    "clifs"
   ]
  },
@@ -1034,8 +1034,8 @@
   "sentence": "We saw a whale spout water near the boat.",
   "origin": "Old English",
   "traps": [
+   "whalle",
    "whal",
-   "wheel",
    "whele"
   ]
  },
@@ -1050,9 +1050,9 @@
   "sentence": "We bought fresh peaches at the market.",
   "origin": "Latin",
   "traps": [
-   "marset",
-   "markette",
-   "marcit"
+   "marcet",
+   "markete",
+   "merket"
   ]
  },
  {
@@ -1066,9 +1066,9 @@
   "sentence": "A flock of geese flew south.",
   "origin": "Old English",
   "traps": [
-   "fluk",
+   "flocc",
    "flocke",
-   "flucke"
+   "flok"
   ]
  },
  {
@@ -1082,9 +1082,9 @@
   "sentence": "I love to crunch on fresh carrots.",
   "origin": "English",
   "traps": [
-   "cronche",
-   "crunche",
-   "crrunch"
+   "crunsh",
+   "cronch",
+   "crunche"
   ]
  },
  {
@@ -1098,9 +1098,9 @@
   "sentence": "A lizard sunned itself on the warm rock.",
   "origin": "Latin",
   "traps": [
-   "lizarde",
-   "lisarde",
-   "lezard"
+   "lizzard",
+   "lisard",
+   "lizerd"
   ]
  },
  {
@@ -1114,9 +1114,9 @@
   "sentence": "Beware of the dog!",
   "origin": "Old English",
   "traps": [
-   "biwarr",
-   "biwarre",
-   "biwere"
+   "bewar",
+   "bewarre",
+   "bewere"
   ]
  },
  {
@@ -1131,7 +1131,7 @@
   "origin": "Middle English",
   "traps": [
    "sparkl",
-   "sparkele",
+   "sparkel",
    "sperkle"
   ]
  },
@@ -1146,9 +1146,9 @@
   "sentence": "Wear a sweater, it's chilly outside.",
   "origin": "English",
   "traps": [
-   "sweatter",
-   "sweetter",
-   "sweatere"
+   "sweatere",
+   "sweatir",
+   "sweator"
   ]
  },
  {
@@ -1162,8 +1162,8 @@
   "sentence": "The nurse took my temperature.",
   "origin": "Latin",
   "traps": [
-   "nursse",
-   "norce",
+   "nurs",
+   "nurce",
    "norse"
   ]
  },
@@ -1195,7 +1195,7 @@
   "origin": "Old English",
   "traps": [
    "hoppede",
-   "hoppedd",
+   "hoped",
    "hupped"
   ]
  },
@@ -1210,9 +1210,9 @@
   "sentence": "I saved my money to buy a new game.",
   "origin": "Latin",
   "traps": [
-   "moniy",
-   "moniey",
-   "monneey"
+   "monney",
+   "moneye",
+   "muney"
   ]
  },
  {
@@ -1226,9 +1226,9 @@
   "sentence": "We stayed in a cabin by the lake.",
   "origin": "Latin",
   "traps": [
-   "cabene",
-   "cabbine",
-   "cabbin"
+   "cebin",
+   "cabine",
+   "caben"
   ]
  },
  {
@@ -1242,9 +1242,9 @@
   "sentence": "The room was in complete darkness.",
   "origin": "Old English",
   "traps": [
-   "darknisse",
-   "darknese",
-   "darknes"
+   "darknes",
+   "darcness",
+   "derkness"
   ]
  },
  {
@@ -1258,9 +1258,9 @@
   "sentence": "She always walks the dog after school.",
   "origin": "Old English",
   "traps": [
-   "allways",
-   "alwayce",
-   "alwais"
+   "alwais",
+   "alwayse",
+   "alweys"
   ]
  },
  {
@@ -1274,9 +1274,9 @@
   "sentence": "The seeds will sprout in a few days.",
   "origin": "Old English",
   "traps": [
-   "spruwte",
-   "sproutt",
-   "spruwtt"
+   "spruut",
+   "sproute",
+   "sprowt"
   ]
  },
  {
@@ -1291,7 +1291,7 @@
   "origin": "Old English",
   "traps": [
    "carv",
-   "cirve",
+   "karve",
    "cerve"
   ]
  },
@@ -1306,9 +1306,9 @@
   "sentence": "The trees cast long shadows in the evening.",
   "origin": "Old English",
   "traps": [
-   "chaddows",
-   "shadowse",
-   "shadduws"
+   "chadows",
+   "shaduws",
+   "shadowse"
   ]
  },
  {
@@ -1322,9 +1322,9 @@
   "sentence": "I eat breakfast every morning.",
   "origin": "Old English",
   "traps": [
-   "murninge",
    "morninge",
-   "morrning"
+   "morneng",
+   "murning"
   ]
  },
  {
@@ -1338,7 +1338,7 @@
   "sentence": "The plant is still alive even after the frost.",
   "origin": "Old English",
   "traps": [
-   "alleve",
+   "aliv",
    "aleve",
    "allive"
   ]
@@ -1354,9 +1354,9 @@
   "sentence": "We planted the seeds in the earth.",
   "origin": "Old English",
   "traps": [
-   "earrth",
-   "eartth",
-   "earthh"
+   "earthe",
+   "eerth",
+   "eerthe"
   ]
  },
  {
@@ -1370,9 +1370,9 @@
   "sentence": "My best friend lives next door.",
   "origin": "Old English",
   "traps": [
-   "friind",
-   "freend",
-   "frriend"
+   "freind",
+   "friende",
+   "freend"
   ]
  },
  {
@@ -1386,9 +1386,9 @@
   "sentence": "What a lovely garden!",
   "origin": "Old English",
   "traps": [
-   "lovellye",
    "loveley",
-   "luvelly"
+   "lovily",
+   "lovelly"
   ]
  },
  {
@@ -1402,8 +1402,8 @@
   "sentence": "Please return the book to the library.",
   "origin": "Old French",
   "traps": [
-   "ritorn",
-   "rettorn",
+   "retorn",
+   "riturn",
    "returne"
   ]
  },
@@ -1418,9 +1418,9 @@
   "sentence": "I ate half of the sandwich.",
   "origin": "Old English",
   "traps": [
-   "hilfe",
    "halfe",
-   "helf"
+   "helf",
+   "helfe"
   ]
  },
  {
@@ -1435,8 +1435,8 @@
   "origin": "Old English",
   "traps": [
    "swefte",
-   "swwift",
-   "swifft"
+   "swifte",
+   "sweft"
   ]
  },
  {
@@ -1451,8 +1451,8 @@
   "origin": "English",
   "traps": [
    "grendfather",
-   "grendfathore",
-   "grendfathor"
+   "grandfathir",
+   "grandfathere"
   ]
  },
  {
@@ -1467,8 +1467,8 @@
   "origin": "English",
   "traps": [
    "futprints",
-   "futprents",
-   "futprintse"
+   "footprents",
+   "footprintse"
   ]
  },
  {
@@ -1482,9 +1482,9 @@
   "sentence": "She has a fear of spiders.",
   "origin": "Old English",
   "traps": [
+   "feare",
    "fiar",
-   "feore",
-   "feor"
+   "feer"
   ]
  },
  {
@@ -1498,9 +1498,9 @@
   "sentence": "I was thirsty after the soccer game.",
   "origin": "Old English",
   "traps": [
-   "therstey",
-   "thersteey",
-   "therstye"
+   "thirstye",
+   "thersty",
+   "thirstey"
   ]
  },
  {
@@ -1514,9 +1514,9 @@
   "sentence": "We had to peer through the fog to see the road.",
   "origin": "Middle English",
   "traps": [
-   "peare",
    "pear",
-   "pier"
+   "peor",
+   "peere"
   ]
  },
  {
@@ -1530,9 +1530,9 @@
   "sentence": "Be gentle with the baby chicks.",
   "origin": "Old French",
   "traps": [
-   "gintile",
-   "gintel",
-   "genttle"
+   "gintle",
+   "gentel",
+   "gentl"
   ]
  },
  {
@@ -1546,9 +1546,9 @@
   "sentence": "Can you solve this riddle?",
   "origin": "Old English",
   "traps": [
-   "reddel",
+   "reddle",
    "riddl",
-   "reddl"
+   "riddel"
   ]
  },
  {
@@ -1562,8 +1562,8 @@
   "sentence": "She has a beautiful singing voice.",
   "origin": "Latin",
   "traps": [
-   "vuice",
-   "vois",
+   "voicce",
+   "voic",
    "voise"
   ]
  },
@@ -1579,8 +1579,8 @@
   "origin": "Latin",
   "traps": [
    "peech",
-   "peachh",
-   "peeshe"
+   "peache",
+   "peash"
   ]
  },
  {
@@ -1595,7 +1595,7 @@
   "origin": "English",
   "traps": [
    "pancak",
-   "pencak",
+   "pencake",
    "pancace"
   ]
  },
@@ -1610,9 +1610,9 @@
   "sentence": "He missed a week of school because of an illness.",
   "origin": "Old Norse",
   "traps": [
-   "ilnes",
-   "ilnesce",
-   "ilniss"
+   "ilness",
+   "illnesse",
+   "illniss"
   ]
  },
  {
@@ -1626,9 +1626,9 @@
   "sentence": "Old pipes were sometimes made of lead.",
   "origin": "Old English",
   "traps": [
-   "liad",
-   "leedd",
-   "leedde"
+   "leade",
+   "leed",
+   "liad"
   ]
  },
  {
@@ -1660,7 +1660,7 @@
   "traps": [
    "sluth",
    "sluthe",
-   "slloth"
+   "slothe"
   ]
  },
  {
@@ -1674,9 +1674,9 @@
   "sentence": "My aunt likes to knit warm socks.",
   "origin": "Old English",
   "traps": [
-   "cnet",
-   "knitte",
-   "cnitt"
+   "cnit",
+   "knite",
+   "knet"
   ]
  },
  {
@@ -1690,8 +1690,8 @@
   "sentence": "The wizard wore a long black cloak.",
   "origin": "Old French",
   "traps": [
-   "cloase",
-   "cloace",
+   "cluak",
+   "cloake",
    "cloac"
   ]
  },
@@ -1707,7 +1707,7 @@
   "origin": "French",
   "traps": [
    "parrade",
-   "parradd",
+   "parad",
    "perade"
   ]
  },
@@ -1722,9 +1722,9 @@
   "sentence": "The coach blew the whistle to start the game.",
   "origin": "Old English",
   "traps": [
-   "wistele",
-   "wistel",
-   "westle"
+   "whistl",
+   "whistel",
+   "whestle"
   ]
  },
  {
@@ -1738,9 +1738,9 @@
   "sentence": "The total came to ten dollars.",
   "origin": "Latin",
   "traps": [
-   "tottel",
+   "totale",
    "tottal",
-   "totael"
+   "tutal"
   ]
  },
  {
@@ -1754,9 +1754,9 @@
   "sentence": "We played games indoors because of the rain.",
   "origin": "English",
   "traps": [
-   "indorce",
-   "indurse",
-   "inddoors"
+   "indurs",
+   "induors",
+   "indoorse"
   ]
  },
  {
@@ -1771,7 +1771,7 @@
   "origin": "Old French",
   "traps": [
    "troubel",
-   "troubbele",
+   "troubl",
    "trowble"
   ]
  },
@@ -1786,9 +1786,9 @@
   "sentence": "I like to relax with a good book.",
   "origin": "Latin",
   "traps": [
-   "rellaxe",
-   "rellax",
-   "rillax"
+   "relex",
+   "relaxe",
+   "rilax"
   ]
  },
  {
@@ -1802,8 +1802,8 @@
   "sentence": "Finish your homework before dinner.",
   "origin": "Old French",
   "traps": [
-   "fennishe",
-   "finnich",
+   "finich",
+   "finishe",
    "finnish"
   ]
  },
@@ -1819,7 +1819,7 @@
   "origin": "Old English",
   "traps": [
    "holeday",
-   "hollidey",
+   "holidey",
    "huliday"
   ]
  },
@@ -1834,9 +1834,9 @@
   "sentence": "Wear a helmet for safety.",
   "origin": "Old French",
   "traps": [
-   "safity",
-   "safeteey",
-   "saffetty"
+   "safetye",
+   "sefety",
+   "safetey"
   ]
  },
  {
@@ -1850,8 +1850,8 @@
   "sentence": "The stout old tree survived the storm.",
   "origin": "Old French",
   "traps": [
-   "stuwtt",
-   "stowtte",
+   "stowt",
+   "stuut",
    "stoute"
   ]
  },
@@ -1866,9 +1866,9 @@
   "sentence": "Spiders spun webs in the corner of the garage.",
   "origin": "Old English",
   "traps": [
-   "spedders",
+   "spiderse",
    "spidders",
-   "spederse"
+   "spidirs"
   ]
  },
  {
@@ -1882,9 +1882,9 @@
   "sentence": "He ate the entire pizza by himself.",
   "origin": "Old French",
   "traps": [
-   "enterr",
-   "enterre",
-   "entirre"
+   "entere",
+   "entirre",
+   "entir"
   ]
  },
  {
@@ -1898,9 +1898,9 @@
   "sentence": "I borrowed three books from the library.",
   "origin": "Latin",
   "traps": [
-   "librarry",
-   "lebrarry",
-   "librarye"
+   "librery",
+   "librarey",
+   "lebrary"
   ]
  },
  {
@@ -1915,8 +1915,8 @@
   "origin": "Old French",
   "traps": [
    "guid",
-   "guidd",
-   "goide"
+   "goide",
+   "guidde"
   ]
  },
  {
@@ -1930,9 +1930,9 @@
   "sentence": "She was born in this hospital.",
   "origin": "Latin",
   "traps": [
-   "hospetale",
-   "hospettal",
-   "hospitale"
+   "huspital",
+   "hospitale",
+   "hospitel"
   ]
  },
  {
@@ -1947,8 +1947,8 @@
   "origin": "Old French",
   "traps": [
    "musterd",
-   "mosterde",
-   "musterde"
+   "mostard",
+   "mustarde"
   ]
  },
  {
@@ -1963,8 +1963,8 @@
   "origin": "Old French",
   "traps": [
    "compeny",
-   "companeey",
-   "companney"
+   "cumpany",
+   "companny"
   ]
  },
  {
@@ -1978,9 +1978,9 @@
   "sentence": "Ginger cookies are my favorite.",
   "origin": "Greek",
   "traps": [
-   "gengor",
+   "gingere",
    "gingor",
-   "gingore"
+   "gingir"
   ]
  },
  {
@@ -1994,8 +1994,8 @@
   "sentence": "The path was too narrow for two bikes.",
   "origin": "Old English",
   "traps": [
-   "naruwe",
-   "nerow",
+   "nerrow",
+   "narrowe",
    "narow"
   ]
  },
@@ -2010,9 +2010,9 @@
   "sentence": "I'd like a medium drink, please.",
   "origin": "Latin",
   "traps": [
-   "middiume",
-   "meddiume",
-   "meddium"
+   "meddium",
+   "mediume",
+   "midium"
   ]
  },
  {
@@ -2026,9 +2026,9 @@
   "sentence": "I found three pennies under the couch.",
   "origin": "Old English",
   "traps": [
-   "peniese",
+   "penneis",
    "penies",
-   "penneise"
+   "pinnies"
   ]
  },
  {
@@ -2042,9 +2042,9 @@
   "sentence": "We went hiking in the mountains.",
   "origin": "English",
   "traps": [
-   "hisinge",
-   "hicinge",
-   "hecing"
+   "hikinge",
+   "hicing",
+   "heking"
   ]
  },
  {
@@ -2058,9 +2058,9 @@
   "sentence": "It was foolish to go out without a coat.",
   "origin": "Old French",
   "traps": [
-   "fulish",
-   "fulishe",
-   "foollishe"
+   "foolesh",
+   "foolishe",
+   "fulish"
   ]
  },
  {
@@ -2074,9 +2074,9 @@
   "sentence": "My dog is afraid of thunder.",
   "origin": "Old French",
   "traps": [
-   "afraidde",
-   "afreydde",
-   "afrayde"
+   "afreid",
+   "afraide",
+   "afrayd"
   ]
  },
  {
@@ -2090,9 +2090,9 @@
   "sentence": "Remember to bring your lunch.",
   "origin": "Old French",
   "traps": [
-   "rimmember",
+   "remembere",
    "remembor",
-   "rimmembor"
+   "remmember"
   ]
  },
  {
@@ -2106,9 +2106,9 @@
   "sentence": "The result of the game was a tie.",
   "origin": "Latin",
   "traps": [
-   "resolte",
+   "resulte",
    "risult",
-   "resullt"
+   "resolt"
   ]
  },
  {
@@ -2122,9 +2122,9 @@
   "sentence": "They live in a charming little town.",
   "origin": "Old French",
   "traps": [
-   "sherming",
+   "charminge",
    "cherming",
-   "sherminge"
+   "charmeng"
   ]
  },
  {
@@ -2138,9 +2138,9 @@
   "sentence": "The sun is a source of energy.",
   "origin": "Old French",
   "traps": [
-   "suwrc",
-   "sours",
-   "suwrs"
+   "sowrce",
+   "sourc",
+   "sourse"
   ]
  },
  {
@@ -2154,9 +2154,9 @@
   "sentence": "Her necklace was made of pearls.",
   "origin": "Latin",
   "traps": [
-   "peerlse",
+   "piarls",
    "pearlse",
-   "pearlls"
+   "peerls"
   ]
  },
  {
@@ -2170,9 +2170,9 @@
   "sentence": "Lemonade is sweet and tangy.",
   "origin": "English",
   "traps": [
-   "tengey",
-   "tangiy",
-   "tengye"
+   "tangye",
+   "tengy",
+   "tangey"
   ]
  },
  {
@@ -2186,9 +2186,9 @@
   "sentence": "The forest was full of wild beasts.",
   "origin": "Latin",
   "traps": [
-   "beastss",
-   "beassts",
-   "beestce"
+   "biasts",
+   "beastse",
+   "beests"
   ]
  },
  {
@@ -2202,9 +2202,9 @@
   "sentence": "We were shivering at the bus stop.",
   "origin": "Middle English",
   "traps": [
-   "chivering",
-   "chiveringe",
-   "shiviring"
+   "shevering",
+   "shiverring",
+   "chivering"
   ]
  },
  {
@@ -2218,9 +2218,9 @@
   "sentence": "A barge carried coal down the river.",
   "origin": "Old French",
   "traps": [
-   "bargge",
-   "barrge",
-   "birg"
+   "berge",
+   "bargi",
+   "barg"
   ]
  },
  {
@@ -2234,9 +2234,9 @@
   "sentence": "He answered grumpily when we woke him up.",
   "origin": "English",
   "traps": [
-   "grumpillye",
-   "grumpiley",
-   "grompilly"
+   "grumpely",
+   "grumpilly",
+   "grumpilye"
   ]
  },
  {
@@ -2251,7 +2251,7 @@
   "origin": "Old English",
   "traps": [
    "smoothley",
-   "smoothleeye",
+   "smoothlye",
    "smuthly"
   ]
  },
@@ -2267,7 +2267,7 @@
   "origin": "Old French",
   "traps": [
    "cottag",
-   "cotege",
+   "kottage",
    "cottege"
   ]
  },
@@ -2282,8 +2282,8 @@
   "sentence": "She stayed humble even after winning.",
   "origin": "Latin",
   "traps": [
-   "hombile",
-   "humbele",
+   "humbl",
+   "homble",
    "humbel"
   ]
  },
@@ -2299,7 +2299,7 @@
   "origin": "Old English",
   "traps": [
    "seventye",
-   "ceventye",
+   "seventey",
    "siventy"
   ]
  },
@@ -2315,8 +2315,8 @@
   "origin": "Scandinavian",
   "traps": [
    "dengle",
-   "dingel",
-   "dengl"
+   "dangel",
+   "dangl"
   ]
  },
  {
@@ -2330,8 +2330,8 @@
   "sentence": "What is the distance from here to school?",
   "origin": "Latin",
   "traps": [
-   "destanse",
-   "distenc",
+   "distanse",
+   "distanc",
    "distence"
   ]
  },
@@ -2346,9 +2346,9 @@
   "sentence": "A cool breeze came off the ocean.",
   "origin": "Spanish",
   "traps": [
-   "breaz",
+   "breaze",
    "breez",
-   "breazz"
+   "breezze"
   ]
  },
  {
@@ -2362,9 +2362,9 @@
   "sentence": "The eagle soared above the mountains.",
   "origin": "Old French",
   "traps": [
-   "soaride",
-   "soarid",
-   "soaredd"
+   "soarred",
+   "soarede",
+   "soarid"
   ]
  },
  {
@@ -2378,9 +2378,9 @@
   "sentence": "Mom was frazzled after the long day.",
   "origin": "English",
   "traps": [
-   "frazlede",
+   "frazzlid",
    "frazled",
-   "frezled"
+   "fraszled"
   ]
  },
  {
@@ -2395,8 +2395,8 @@
   "origin": "Malay",
   "traps": [
    "bambu",
-   "bimbooe",
-   "bambue"
+   "bemboo",
+   "bambooe"
   ]
  },
  {
@@ -2410,8 +2410,8 @@
   "sentence": "My coat has four big buttons.",
   "origin": "Old French",
   "traps": [
-   "botonse",
-   "butuns",
+   "buttuns",
+   "buttonse",
    "butons"
   ]
  },
@@ -2426,9 +2426,9 @@
   "sentence": "I like to cuddle with my puppy.",
   "origin": "English",
   "traps": [
-   "cudl",
-   "cuddel",
-   "codle"
+   "kuddle",
+   "cudle",
+   "cuddl"
   ]
  },
  {
@@ -2443,7 +2443,7 @@
   "origin": "English",
   "traps": [
    "puffey",
-   "poffey",
+   "pufy",
    "poffy"
   ]
  },
@@ -2458,9 +2458,9 @@
   "sentence": "We tiptoed past the sleeping baby.",
   "origin": "English",
   "traps": [
-   "tiptoede",
-   "tipptoed",
-   "tiptoedd"
+   "teptoed",
+   "tiptued",
+   "tiptoede"
   ]
  },
  {
@@ -2475,8 +2475,8 @@
   "origin": "English",
   "traps": [
    "cliver",
-   "clivir",
-   "clivor"
+   "clevor",
+   "clevere"
   ]
  },
  {
@@ -2490,9 +2490,9 @@
   "sentence": "We store old toys in the basement.",
   "origin": "English",
   "traps": [
-   "baccement",
+   "basemente",
    "bacement",
-   "besemment"
+   "basiment"
   ]
  },
  {
@@ -2506,9 +2506,9 @@
   "sentence": "The potatoes came in a burlap sack.",
   "origin": "English",
   "traps": [
-   "burlappe",
-   "burleppe",
-   "burlepe"
+   "burlape",
+   "burlep",
+   "borlap"
   ]
  },
  {
@@ -2522,9 +2522,9 @@
   "sentence": "Frogs and herons live in the wetlands.",
   "origin": "English",
   "traps": [
-   "wetlendce",
+   "witlands",
    "wetlends",
-   "witlendse"
+   "wetlandse"
   ]
  },
  {
@@ -2538,9 +2538,9 @@
   "sentence": "I want to invite the whole class to my party.",
   "origin": "Latin",
   "traps": [
+   "invete",
    "invitte",
-   "innvite",
-   "invitt"
+   "invit"
   ]
  },
  {
@@ -2554,9 +2554,9 @@
   "sentence": "Butterflies landed on the purple flowers.",
   "origin": "Old English",
   "traps": [
-   "boterflies",
-   "buttirflies",
-   "buttirfleis"
+   "botterflies",
+   "butterfleis",
+   "buttirflies"
   ]
  },
  {
@@ -2570,9 +2570,9 @@
   "sentence": "Sea otters wrap themselves in kelp.",
   "origin": "Middle English",
   "traps": [
-   "silp",
-   "kilpe",
-   "kellp"
+   "kelpe",
+   "celp",
+   "kilp"
   ]
  },
  {
@@ -2586,9 +2586,9 @@
   "sentence": "The fence marks the edge of our property.",
   "origin": "Latin",
   "traps": [
-   "pruperty",
-   "prupertey",
-   "proppertye"
+   "propperty",
+   "propertye",
+   "pruperty"
   ]
  },
  {
@@ -2604,7 +2604,7 @@
   "traps": [
    "carefuly",
    "carefolly",
-   "carefulley"
+   "cerefully"
   ]
  },
  {
@@ -2618,8 +2618,8 @@
   "sentence": "He was sniffling all through class.",
   "origin": "English",
   "traps": [
-   "sniffleng",
-   "sneflinge",
+   "sneffling",
+   "snifling",
    "snifflinge"
   ]
  },
@@ -2634,9 +2634,9 @@
   "sentence": "The cat slept beneath the table.",
   "origin": "Old English",
   "traps": [
-   "bineathe",
+   "benneath",
    "bineath",
-   "binneathe"
+   "beneeth"
   ]
  },
  {
@@ -2651,7 +2651,7 @@
   "origin": "Latin",
   "traps": [
    "tracter",
-   "tractere",
+   "tractur",
    "trector"
   ]
  },
@@ -2666,9 +2666,9 @@
   "sentence": "You need a permit to fish in this lake.",
   "origin": "Latin",
   "traps": [
-   "pirmite",
+   "permite",
    "permet",
-   "permett"
+   "pirmit"
   ]
  },
  {
@@ -2682,9 +2682,9 @@
   "sentence": "We waited under the awning until the rain stopped.",
   "origin": "English",
   "traps": [
-   "awningg",
-   "awninge",
-   "awneng"
+   "awneng",
+   "awnenge",
+   "awninge"
   ]
  },
  {
@@ -2698,9 +2698,9 @@
   "sentence": "The weather in spring is fickle.",
   "origin": "Old English",
   "traps": [
-   "ficle",
    "fikle",
-   "fikl"
+   "fickl",
+   "feckle"
   ]
  },
  {
@@ -2715,7 +2715,7 @@
   "origin": "Old French",
   "traps": [
    "rellief",
-   "releife",
+   "rilief",
    "reliefe"
   ]
  },
@@ -2730,8 +2730,8 @@
   "sentence": "We watched the lunar eclipse last night.",
   "origin": "Latin",
   "traps": [
-   "lunere",
-   "lonnar",
+   "lonar",
+   "lunare",
    "luner"
   ]
  },
@@ -2746,9 +2746,9 @@
   "sentence": "The students are boycotting the cafeteria's new menu.",
   "origin": "English (from a person's name)",
   "traps": [
-   "boycotinge",
-   "boycoting",
-   "boycoteng"
+   "buycotting",
+   "boycottinge",
+   "boycotteng"
   ]
  },
  {
@@ -2762,8 +2762,8 @@
   "sentence": "Molten lava flowed down the volcano.",
   "origin": "Old English",
   "traps": [
-   "multine",
-   "moltine",
+   "moltin",
+   "multen",
    "moltene"
   ]
  },
@@ -2778,9 +2778,9 @@
   "sentence": "Only elite athletes compete in the Olympics.",
   "origin": "French",
   "traps": [
-   "ellit",
-   "elitte",
-   "elet"
+   "elit",
+   "elete",
+   "ellite"
   ]
  },
  {
@@ -2794,9 +2794,9 @@
   "sentence": "She carried a woven basket.",
   "origin": "Old English",
   "traps": [
-   "wovenn",
-   "wuvenne",
-   "wuvene"
+   "wovin",
+   "wuven",
+   "wovene"
   ]
  },
  {
@@ -2811,7 +2811,7 @@
   "origin": "Latin",
   "traps": [
    "proclaime",
-   "pruclaym",
+   "proclaym",
    "pruclaim"
   ]
  },
@@ -2827,7 +2827,7 @@
   "origin": "Old English",
   "traps": [
    "thimbel",
-   "thimbil",
+   "thimbl",
    "themble"
   ]
  },
@@ -2843,8 +2843,8 @@
   "origin": "Latin",
   "traps": [
    "custudy",
-   "custodeey",
-   "custoddey"
+   "costody",
+   "custoddy"
   ]
  },
  {
@@ -2858,8 +2858,8 @@
   "sentence": "I eat granola with yogurt.",
   "origin": "English",
   "traps": [
-   "grennolae",
-   "grennola",
+   "granula",
+   "grenola",
    "granolae"
   ]
  },
@@ -2875,7 +2875,7 @@
   "origin": "Old French",
   "traps": [
    "warrier",
-   "warreir",
+   "warior",
    "werrior"
   ]
  },
@@ -2890,9 +2890,9 @@
   "sentence": "The board was too rigid to bend.",
   "origin": "Latin",
   "traps": [
-   "regged",
-   "riggide",
-   "reggede"
+   "regid",
+   "riggid",
+   "rigide"
   ]
  },
  {
@@ -2906,8 +2906,8 @@
   "sentence": "The fierce lion roared.",
   "origin": "Old French",
   "traps": [
-   "fierci",
-   "feirs",
+   "fierse",
+   "feirce",
    "fierc"
   ]
  },
@@ -2922,9 +2922,9 @@
   "sentence": "The room filled with laughter.",
   "origin": "Old English",
   "traps": [
-   "laughtire",
-   "laughterre",
-   "laugtir"
+   "laughtere",
+   "laughtor",
+   "laughtir"
   ]
  },
  {
@@ -2938,9 +2938,9 @@
   "sentence": "Her new job has a good salary.",
   "origin": "Latin",
   "traps": [
-   "sellary",
+   "selary",
    "salarye",
-   "selarey"
+   "salarey"
   ]
  },
  {
@@ -2955,8 +2955,8 @@
   "origin": "English",
   "traps": [
    "disappeare",
-   "disappearre",
-   "diseppear"
+   "diseppear",
+   "disappeer"
   ]
  },
  {
@@ -2970,9 +2970,9 @@
   "sentence": "The hurdler cleared every barrier.",
   "origin": "Old English",
   "traps": [
-   "hurdlore",
+   "hordler",
    "hurdlir",
-   "hordlere"
+   "hurdlere"
   ]
  },
  {
@@ -2986,9 +2986,9 @@
   "sentence": "We waited in the hotel lounge.",
   "origin": "English",
   "traps": [
-   "lounnge",
-   "luwng",
-   "lownge"
+   "loung",
+   "lownge",
+   "luunge"
   ]
  },
  {
@@ -3002,9 +3002,9 @@
   "sentence": "The jovial man told jokes all evening.",
   "origin": "Latin",
   "traps": [
-   "jovialle",
-   "jovialil",
-   "jovialel"
+   "joveal",
+   "joviale",
+   "juvial"
   ]
  },
  {
@@ -3018,8 +3018,8 @@
   "sentence": "This cheap glue is inferior to the brand we usually buy.",
   "origin": "Latin",
   "traps": [
-   "inferiere",
-   "infirrior",
+   "infirior",
+   "inferiore",
    "inferier"
   ]
  },
@@ -3034,9 +3034,9 @@
   "sentence": "My birthday is in December.",
   "origin": "Latin",
   "traps": [
-   "Decembere",
-   "Dicembor",
-   "Dicember"
+   "Dicember",
+   "Decembor",
+   "Desember"
   ]
  },
  {
@@ -3050,9 +3050,9 @@
   "sentence": "We stayed inside for the duration of the storm.",
   "origin": "Latin",
   "traps": [
-   "durrattion",
+   "duretion",
    "durration",
-   "durratione"
+   "duratione"
   ]
  },
  {
@@ -3066,9 +3066,9 @@
   "sentence": "Look up the word in the dictionary.",
   "origin": "Latin",
   "traps": [
-   "dictionnery",
-   "dictionery",
-   "dectionarey"
+   "dictionnary",
+   "dictionarye",
+   "dictionery"
   ]
  },
  {
@@ -3082,9 +3082,9 @@
   "sentence": "Her parents run a bakery business.",
   "origin": "Old English",
   "traps": [
-   "businese",
-   "businesse",
-   "busenes"
+   "businness",
+   "busines",
+   "businesse"
   ]
  },
  {
@@ -3098,9 +3098,9 @@
   "sentence": "The team will reinstate the player after his injury heals.",
   "origin": "Latin",
   "traps": [
-   "rienstatte",
-   "rienstatt",
-   "rienstat"
+   "reinstatte",
+   "reinstete",
+   "reinstat"
   ]
  },
  {
@@ -3115,8 +3115,8 @@
   "origin": "Latin",
   "traps": [
    "exammine",
-   "eksammine",
-   "eksamine"
+   "eksamine",
+   "exemine"
   ]
  },
  {
@@ -3130,9 +3130,9 @@
   "sentence": "Tonight's game is Eagles versus Tigers.",
   "origin": "Latin",
   "traps": [
-   "virsuse",
-   "virsoce",
-   "versuce"
+   "versuse",
+   "virsus",
+   "versos"
   ]
  },
  {
@@ -3146,9 +3146,9 @@
   "sentence": "Mom sang a lullaby to my little sister.",
   "origin": "English",
   "traps": [
-   "lulabye",
+   "lullabey",
    "lullabye",
-   "lolaby"
+   "lulleby"
   ]
  },
  {
@@ -3163,8 +3163,8 @@
   "origin": "Latin",
   "traps": [
    "opposete",
-   "oppoccite",
-   "opositte"
+   "oppusite",
+   "oposite"
   ]
  },
  {
@@ -3178,9 +3178,9 @@
   "sentence": "Pass me the tissues, please.",
   "origin": "Old French",
   "traps": [
-   "tisuese",
-   "tesuece",
-   "tessuese"
+   "tisues",
+   "tissuese",
+   "tessues"
   ]
  },
  {
@@ -3194,9 +3194,9 @@
   "sentence": "The fisherman caught a huge marlin.",
   "origin": "English",
   "traps": [
-   "merline",
+   "marline",
    "marlen",
-   "marlenne"
+   "merlin"
   ]
  },
  {
@@ -3210,9 +3210,9 @@
   "sentence": "We went trick-or-treating on Halloween.",
   "origin": "Scottish",
   "traps": [
-   "Haloween",
-   "Heloween",
-   "Hallowean"
+   "Hallowean",
+   "Halluween",
+   "Halloweene"
   ]
  },
  {
@@ -3227,8 +3227,8 @@
   "origin": "French",
   "traps": [
    "complimant",
-   "complimmente",
-   "kompliment"
+   "complimment",
+   "complimente"
   ]
  },
  {
@@ -3242,9 +3242,9 @@
   "sentence": "We made a compromise and shared the last cookie.",
   "origin": "Latin",
   "traps": [
-   "comprommice",
+   "compromis",
    "compromice",
-   "comprommese"
+   "kompromise"
   ]
  },
  {
@@ -3258,9 +3258,9 @@
   "sentence": "The teacher reported the incident on the playground.",
   "origin": "Latin",
   "traps": [
-   "inciddente",
+   "incidant",
    "incidente",
-   "inceddent"
+   "insident"
   ]
  },
  {
@@ -3274,9 +3274,9 @@
   "sentence": "We ate at a Japanese restaurant.",
   "origin": "English (from Japan)",
   "traps": [
-   "Jappanes",
    "Japanes",
-   "Jappanise"
+   "Japanise",
+   "Jappanese"
   ]
  },
  {
@@ -3290,9 +3290,9 @@
   "sentence": "Buying a good bike was a smart investment.",
   "origin": "Latin",
   "traps": [
-   "invistminte",
-   "invistmant",
-   "invvestment"
+   "invistment",
+   "investmant",
+   "investmente"
   ]
  },
  {
@@ -3306,7 +3306,7 @@
   "sentence": "My grandpa wears bifocals to read.",
   "origin": "Latin",
   "traps": [
-   "biffocels",
+   "bifocels",
    "bifucals",
    "biffocals"
   ]
@@ -3324,7 +3324,7 @@
   "traps": [
    "cotlery",
    "cutlerry",
-   "cutlerrye"
+   "cutlerey"
   ]
  },
  {
@@ -3339,8 +3339,8 @@
   "origin": "Old French",
   "traps": [
    "chesel",
-   "chicele",
-   "chiselle"
+   "chisele",
+   "shisel"
   ]
  },
  {
@@ -3355,7 +3355,7 @@
   "origin": "English",
   "traps": [
    "fundraisor",
-   "fundraiccer",
+   "fundraisere",
    "fundraicer"
   ]
  },
@@ -3370,9 +3370,9 @@
   "sentence": "The geologist studied the layers of rock.",
   "origin": "Greek",
   "traps": [
-   "geolloggist",
-   "geollogeste",
-   "geollogest"
+   "geollogist",
+   "geolugist",
+   "geologest"
   ]
  },
  {
@@ -3387,8 +3387,8 @@
   "origin": "Old English",
   "traps": [
    "belluwed",
-   "belluwede",
-   "bilowed"
+   "billowed",
+   "bellowede"
   ]
  },
  {
@@ -3402,9 +3402,9 @@
   "sentence": "A bacterium is a tiny organism.",
   "origin": "Greek",
   "traps": [
-   "organnesme",
-   "organnisme",
-   "orgenesm"
+   "organisme",
+   "organnism",
+   "orgenism"
   ]
  },
  {
@@ -3418,9 +3418,9 @@
   "sentence": "A quail ran across the path.",
   "origin": "Old French",
   "traps": [
-   "quaille",
-   "quailele",
-   "quailel"
+   "quaile",
+   "quayl",
+   "kwail"
   ]
  },
  {
@@ -3434,9 +3434,9 @@
   "sentence": "The party had a cheerful atmosphere.",
   "origin": "Greek",
   "traps": [
-   "atmosfire",
-   "atmusphere",
-   "atmosfirre"
+   "atmosphire",
+   "atmospherre",
+   "atmospher"
   ]
  },
  {
@@ -3451,7 +3451,7 @@
   "origin": "French",
   "traps": [
    "disapointment",
-   "disapointmente",
+   "disappointmant",
    "disappointmente"
   ]
  },
@@ -3466,9 +3466,9 @@
   "sentence": "The truant was caught at the mall.",
   "origin": "Old French",
   "traps": [
-   "truantt",
-   "truent",
-   "truante"
+   "truante",
+   "troant",
+   "truent"
   ]
  },
  {
@@ -3483,8 +3483,8 @@
   "origin": "Latin",
   "traps": [
    "pamphlit",
-   "pamphlett",
-   "pamphlette"
+   "pamphlete",
+   "pamflet"
   ]
  },
  {
@@ -3498,8 +3498,8 @@
   "sentence": "The balloons were filled with helium.",
   "origin": "Greek",
   "traps": [
-   "heleum",
-   "hillium",
+   "hilium",
+   "hellium",
    "heliume"
   ]
  },
@@ -3514,9 +3514,9 @@
   "sentence": "My friend suggested we go to the park.",
   "origin": "Latin",
   "traps": [
-   "sugestede",
-   "sugistede",
-   "sogested"
+   "sugested",
+   "soggested",
+   "suggisted"
   ]
  },
  {
@@ -3530,9 +3530,9 @@
   "sentence": "Chimpanzees use sticks as tools.",
   "origin": "Bantu",
   "traps": [
-   "shimpanzeese",
+   "chimpanzeese",
    "shimpanzees",
-   "chimpanseese"
+   "chimpanzeas"
   ]
  },
  {
@@ -3546,8 +3546,8 @@
   "sentence": "The desperate puppy scratched at the door.",
   "origin": "Latin",
   "traps": [
-   "desperratt",
-   "desperrat",
+   "disperate",
+   "desperat",
    "desperrate"
   ]
  },
@@ -3562,9 +3562,9 @@
   "sentence": "The buzzing fly was an annoyance.",
   "origin": "Old French",
   "traps": [
-   "anoyanse",
-   "annoyanc",
-   "annuyence"
+   "annoyanse",
+   "anoyance",
+   "annoyanc"
   ]
  },
  {
@@ -3578,9 +3578,9 @@
   "sentence": "Sorry for the interruption.",
   "origin": "Latin",
   "traps": [
-   "interruptione",
-   "interruptionne",
-   "interroption"
+   "interroption",
+   "interrupsion",
+   "intirruption"
   ]
  },
  {
@@ -3594,9 +3594,9 @@
   "sentence": "I can't concentrate with the TV on.",
   "origin": "Latin",
   "traps": [
-   "consentratte",
-   "consentrate",
-   "concintratte"
+   "concentratte",
+   "concentrat",
+   "consentrate"
   ]
  },
  {
@@ -3610,9 +3610,9 @@
   "sentence": "We took turns hitting the piñata.",
   "origin": "Spanish",
   "traps": [
-   "peñatae",
+   "piñeta",
    "peñata",
-   "peñattae"
+   "piñatae"
   ]
  },
  {
@@ -3626,9 +3626,9 @@
   "sentence": "The wolves defended their territory.",
   "origin": "Latin",
   "traps": [
-   "teritorye",
-   "terretory",
-   "tiritory"
+   "territury",
+   "teritory",
+   "territtory"
   ]
  },
  {
@@ -3642,9 +3642,9 @@
   "sentence": "The guide waited for the stragglers to catch up.",
   "origin": "English",
   "traps": [
-   "straglirs",
+   "stragglerse",
    "straglers",
-   "stragglirse"
+   "stregglers"
   ]
  },
  {
@@ -3658,8 +3658,8 @@
   "sentence": "The zoo has an albino alligator.",
   "origin": "Portuguese",
   "traps": [
-   "albennoe",
-   "albinnoe",
+   "albinoe",
+   "albeno",
    "albinno"
   ]
  },
@@ -3674,8 +3674,8 @@
   "sentence": "That hat looks ridiculous.",
   "origin": "Latin",
   "traps": [
-   "riddiculious",
-   "ridiculows",
+   "ridiculious",
+   "ridiculus",
    "riddiculous"
   ]
  },
@@ -3690,8 +3690,8 @@
   "sentence": "We rode the monorail at the theme park.",
   "origin": "Greek + Latin",
   "traps": [
-   "monorayle",
-   "monnoraile",
+   "monorayl",
+   "monoraile",
    "monnorail"
   ]
  },
@@ -3707,7 +3707,7 @@
   "origin": "Latin",
   "traps": [
    "explorratory",
-   "explorratorey",
+   "exploratorey",
    "exploratorye"
   ]
  },
@@ -3722,9 +3722,9 @@
   "sentence": "The sky turned indigo after sunset.",
   "origin": "Greek",
   "traps": [
-   "indegoe",
    "indego",
-   "indigu"
+   "indiggo",
+   "indigoe"
   ]
  },
  {
@@ -3739,8 +3739,8 @@
   "origin": "German",
   "traps": [
    "bretwurst",
-   "bretworste",
-   "bretwurste"
+   "bratworst",
+   "bratwurste"
   ]
  },
  {
@@ -3754,9 +3754,9 @@
   "sentence": "Put the names in alphabetical order.",
   "origin": "Greek",
   "traps": [
-   "alphabbettical",
-   "alphabeticale",
-   "alphabbeticale"
+   "alphebetical",
+   "alphabbetical",
+   "alfabetical"
   ]
  },
  {
@@ -3770,9 +3770,9 @@
   "sentence": "She showed integrity by returning the lost money.",
   "origin": "Latin",
   "traps": [
-   "intigritty",
+   "integritey",
    "integrety",
-   "integretey"
+   "integritty"
   ]
  },
  {
@@ -3787,7 +3787,7 @@
   "origin": "uncertain (place name)",
   "traps": [
    "Oregone",
-   "Origone",
+   "Orregon",
    "Oregun"
   ]
  },
@@ -3803,8 +3803,8 @@
   "origin": "Old French",
   "traps": [
    "rebuttel",
-   "rebbuttale",
-   "rebutale"
+   "rebottal",
+   "rebutal"
   ]
  },
  {
@@ -3819,7 +3819,7 @@
   "origin": "Latin",
   "traps": [
    "prejuddice",
-   "prejuddic",
+   "prejudic",
    "prejudise"
   ]
  },
@@ -3834,9 +3834,9 @@
   "sentence": "The workers showed solidarity during the strike.",
   "origin": "French",
   "traps": [
-   "solledarity",
+   "soledarity",
    "soliderity",
-   "sullidarity"
+   "sulidarity"
   ]
  },
  {
@@ -3850,9 +3850,9 @@
   "sentence": "Our calico cat has three colors.",
   "origin": "Indian (from Calicut)",
   "traps": [
-   "calleco",
+   "calicoe",
    "caleco",
-   "kalicoe"
+   "callico"
   ]
  },
  {
@@ -3867,8 +3867,8 @@
   "origin": "Russian",
   "traps": [
    "spotnik",
-   "sputnece",
-   "sputneke"
+   "sputnek",
+   "sputnic"
   ]
  },
  {
@@ -3882,8 +3882,8 @@
   "sentence": "The printer needs a new ink cartridge.",
   "origin": "French",
   "traps": [
-   "kartredg",
-   "cartredg",
+   "cartredge",
+   "kartridge",
    "cartridg"
   ]
  },
@@ -3898,9 +3898,9 @@
   "sentence": "Rosa Parks fought against segregation.",
   "origin": "Latin",
   "traps": [
-   "cegreggation",
+   "cegregation",
    "sigregation",
-   "segreggetion"
+   "segregetion"
   ]
  },
  {
@@ -3915,8 +3915,8 @@
   "origin": "Spanish",
   "traps": [
    "tortillase",
-   "turtilas",
-   "tortilles"
+   "tortilles",
+   "tortilas"
   ]
  },
  {
@@ -3930,9 +3930,9 @@
   "sentence": "The soldier helped a civilian cross the bridge.",
   "origin": "Latin",
   "traps": [
-   "ceviliane",
+   "civillian",
    "cevilian",
-   "cevilliane"
+   "sivilian"
   ]
  },
  {
@@ -3948,9 +3948,9 @@
   "sentence": "Dad spread fertilizer on the lawn.",
   "origin": "Latin",
   "traps": [
-   "fertillizere",
-   "fertilizere",
-   "firtillizer"
+   "fertelizer",
+   "fertillizer",
+   "fertilizere"
   ]
  },
  {
@@ -3964,7 +3964,7 @@
   "sentence": "The apprentice learned how to bake bread.",
   "origin": "Old French",
   "traps": [
-   "aprintice",
+   "apprentece",
    "apprintice",
    "aprentice"
   ]
@@ -3980,9 +3980,9 @@
   "sentence": "The jacket is made of synthetic fabric.",
   "origin": "Greek",
   "traps": [
-   "synthitice",
+   "synthettic",
    "synthitic",
-   "synthittice"
+   "synthetec"
   ]
  },
  {
@@ -3996,9 +3996,9 @@
   "sentence": "Julius Caesar was a famous Roman leader.",
   "origin": "Latin",
   "traps": [
-   "Caesarr",
+   "Caeser",
    "Caesare",
-   "Kaesare"
+   "Kaesar"
   ]
  },
  {
@@ -4012,9 +4012,9 @@
   "sentence": "The actress wore a glamorous gown.",
   "origin": "Scottish",
   "traps": [
-   "glamorious",
-   "glammorious",
-   "glamorows"
+   "glamorows",
+   "glammorous",
+   "glamorus"
   ]
  },
  {
@@ -4028,8 +4028,8 @@
   "sentence": "We found salamanders under the log.",
   "origin": "Greek",
   "traps": [
-   "sallammanderse",
-   "sallamanderse",
+   "salamandirs",
+   "salamanderse",
    "sallamanders"
   ]
  },
@@ -4044,9 +4044,9 @@
   "sentence": "The player got a one-game suspension.",
   "origin": "Latin",
   "traps": [
+   "suspencion",
    "sospension",
-   "suspinsione",
-   "suspintion"
+   "suspensione"
   ]
  },
  {
@@ -4061,7 +4061,7 @@
   "origin": "Old French",
   "traps": [
    "sorceres",
-   "sorseres",
+   "sorcerress",
    "sorceresse"
   ]
  },
@@ -4077,7 +4077,7 @@
   "origin": "Latin",
   "traps": [
    "fictitiious",
-   "fictittiows",
+   "fictitiouse",
    "fictitiows"
   ]
  },
@@ -4092,9 +4092,9 @@
   "sentence": "We drove to the beach in a convertible.",
   "origin": "Latin",
   "traps": [
-   "converteble",
-   "convertabel",
-   "cunvertible"
+   "convirtible",
+   "convertable",
+   "convertibel"
   ]
  },
  {
@@ -4108,9 +4108,9 @@
   "sentence": "Her snarkiness made the conversation tense.",
   "origin": "English",
   "traps": [
+   "snarkeness",
    "snarkines",
-   "snarkinese",
-   "snarkinesse"
+   "snarkinness"
   ]
  },
  {
@@ -4124,9 +4124,9 @@
   "sentence": "The singularity of the design made it stand out.",
   "origin": "Latin",
   "traps": [
-   "singullaritey",
-   "cingularity",
-   "cingullarity"
+   "sengularity",
+   "singullarity",
+   "singularitey"
   ]
  },
  {
@@ -4140,9 +4140,9 @@
   "sentence": "They used their house as collateral.",
   "origin": "Latin",
   "traps": [
-   "colaterale",
-   "kollateral",
-   "colatiral"
+   "colleteral",
+   "colateral",
+   "collatteral"
   ]
  },
  {
@@ -4156,9 +4156,9 @@
   "sentence": "The club held an initiation for new members.",
   "origin": "Latin",
   "traps": [
-   "innetiation",
+   "inetiation",
    "initiatione",
-   "innittiasion"
+   "initiasion"
   ]
  },
  {
@@ -4173,7 +4173,7 @@
   "origin": "Spanish",
   "traps": [
    "mascarae",
-   "mescarae",
+   "mascarra",
    "mescara"
   ]
  },
@@ -4188,9 +4188,9 @@
   "sentence": "The battalion marched into town.",
   "origin": "French",
   "traps": [
-   "batalione",
+   "battallion",
    "batalion",
-   "battallione"
+   "bettalion"
   ]
  },
  {
@@ -4204,9 +4204,9 @@
   "sentence": "The judge's ruling set a precedent.",
   "origin": "Latin",
   "traps": [
-   "presedent",
-   "presedant",
-   "precceddent"
+   "precedente",
+   "pricedent",
+   "precedant"
   ]
  },
  {
@@ -4222,9 +4222,9 @@
   "sentence": "A rabbit seemed to materialize out of the hat.",
   "origin": "Latin",
   "traps": [
-   "materialeze",
-   "metterialize",
-   "meterialize"
+   "meterialize",
+   "materializ",
+   "matirialize"
   ]
  },
  {
@@ -4239,8 +4239,8 @@
   "origin": "Greek",
   "traps": [
    "megnesium",
-   "magnecciume",
-   "magneccium"
+   "magnisium",
+   "magnecium"
   ]
  },
  {
@@ -4255,8 +4255,8 @@
   "origin": "Greek",
   "traps": [
    "pirimeter",
-   "pirimetor",
-   "perrimetor"
+   "perimetor",
+   "peremeter"
   ]
  },
  {
@@ -4270,9 +4270,9 @@
   "sentence": "We had fried haddock for dinner.",
   "origin": "Old French",
   "traps": [
-   "hedock",
+   "haddocc",
    "heddock",
-   "haddoke"
+   "hadduck"
   ]
  },
  {
@@ -4286,9 +4286,9 @@
   "sentence": "The optometrist said I need glasses.",
   "origin": "Greek",
   "traps": [
-   "optommetriste",
-   "optommetrist",
-   "optommitrist"
+   "optometrest",
+   "optumetrist",
+   "optometriste"
   ]
  },
  {
@@ -4304,7 +4304,7 @@
   "traps": [
    "meticulus",
    "meticolous",
-   "meticulouse"
+   "meteculous"
   ]
  },
  {
@@ -4319,7 +4319,7 @@
   "origin": "Greek",
   "traps": [
    "cosmodrom",
-   "cusmodrom",
+   "cosmodromme",
    "cusmodrome"
   ]
  },
@@ -4335,8 +4335,8 @@
   "origin": "Greek",
   "traps": [
    "hypothirmia",
-   "hyppothermia",
-   "hypothirmiae"
+   "hyputhermia",
+   "hypothermiae"
   ]
  },
  {
@@ -4351,8 +4351,8 @@
   "origin": "German",
   "traps": [
    "schnauser",
-   "shnauzzer",
-   "shnauzer"
+   "schnauzir",
+   "schnauzzer"
   ]
  },
  {
@@ -4367,8 +4367,8 @@
   "origin": "Greek + German",
   "traps": [
    "megehertz",
-   "megehertze",
-   "meggaherts"
+   "megahertze",
+   "migahertz"
   ]
  },
  {
@@ -4382,9 +4382,9 @@
   "sentence": "The astronauts left footprints in the lunar regolith.",
   "origin": "Greek",
   "traps": [
-   "reggulith",
+   "regoleth",
    "regulith",
-   "rigolithe"
+   "regolithe"
   ]
  },
  {
@@ -4398,9 +4398,9 @@
   "sentence": "Grandma's arthritis makes her knees sore.",
   "origin": "Greek",
   "traps": [
-   "arthretise",
+   "arthretis",
    "arthrittis",
-   "arthritice"
+   "arthritise"
   ]
  },
  {
@@ -4415,8 +4415,8 @@
   "origin": "Scottish",
   "traps": [
    "pirsnickety",
-   "persnikety",
-   "persniketty"
+   "persnicketty",
+   "persnikety"
   ]
  },
  {
@@ -4430,9 +4430,9 @@
   "sentence": "The army stopped the insurrection.",
   "origin": "Latin",
   "traps": [
-   "insorection",
-   "insurriction",
-   "insurricsion"
+   "insurrectione",
+   "insorrection",
+   "insurrecsion"
   ]
  },
  {
@@ -4446,9 +4446,9 @@
   "sentence": "Pheasants ran across the field.",
   "origin": "Greek",
   "traps": [
-   "feasents",
+   "pheesants",
    "pheasantse",
-   "pheasentse"
+   "feasants"
   ]
  },
  {
@@ -4462,9 +4462,9 @@
   "sentence": "The pentathlete trained in running, swimming and fencing.",
   "origin": "Greek",
   "traps": [
-   "pintathlet",
+   "pentethlete",
    "pintathlete",
-   "pintathlett"
+   "pentathlet"
   ]
  },
  {
@@ -4478,9 +4478,9 @@
   "sentence": "Dakar is the capital of Senegal.",
   "origin": "Wolof (place name)",
   "traps": [
-   "Sennegal",
-   "Cennegal",
-   "Cenegal"
+   "Senegel",
+   "Senegale",
+   "Sinegal"
   ]
  },
  {
@@ -4494,9 +4494,9 @@
   "sentence": "The history class studied fascism in the 1930s.",
   "origin": "Italian",
   "traps": [
-   "fassesm",
-   "fasism",
-   "fassesme"
+   "fassism",
+   "fascisme",
+   "fescism"
   ]
  },
  {
@@ -4510,8 +4510,8 @@
   "sentence": "The flamenco dancer performed with duende.",
   "origin": "Spanish",
   "traps": [
-   "duendde",
-   "duendi",
+   "doende",
+   "duinde",
    "duend"
   ]
  },
@@ -4526,9 +4526,9 @@
   "sentence": "The new principal praised her predecessor.",
   "origin": "Latin",
   "traps": [
-   "predecessur",
-   "preddecessor",
-   "predecesore"
+   "predesessor",
+   "predecesor",
+   "preddecessor"
   ]
  },
  {
@@ -4542,9 +4542,9 @@
   "sentence": "We took a Polaroid at the party.",
   "origin": "English (trademark)",
   "traps": [
-   "Pollaroide",
+   "Polaroide",
    "Pollaroid",
-   "Pullaroid"
+   "Pularoid"
   ]
  },
  {
@@ -4558,9 +4558,9 @@
   "sentence": "The town gets its water from the reservoir.",
   "origin": "French",
   "traps": [
-   "recervoire",
+   "reservoire",
    "recervoir",
-   "reccervoire"
+   "riservoir"
   ]
  },
  {
@@ -4574,9 +4574,9 @@
   "sentence": "The tribe has a matrilineal tradition.",
   "origin": "Latin",
   "traps": [
-   "matrillineael",
-   "matrillineale",
-   "matrilineale"
+   "matrilineale",
+   "matrelineal",
+   "matrillineal"
   ]
  },
  {
@@ -4590,9 +4590,9 @@
   "sentence": "The patient was conscious after the surgery.",
   "origin": "Latin",
   "traps": [
-   "consciows",
+   "consciouse",
    "conscius",
-   "consious"
+   "consciious"
   ]
  },
  {
@@ -4607,8 +4607,8 @@
   "origin": "Latin",
   "traps": [
    "arneca",
-   "arneka",
-   "arnecca"
+   "arnika",
+   "arnicae"
   ]
  },
  {
@@ -4623,7 +4623,7 @@
   "origin": "Old French",
   "traps": [
    "carrione",
-   "carrionn",
+   "carion",
    "cerrion"
   ]
  },
@@ -4639,7 +4639,7 @@
   "origin": "Greek",
   "traps": [
    "glauccoma",
-   "glauccuma",
+   "glaucuma",
    "glaukoma"
   ]
  },
@@ -4655,7 +4655,7 @@
   "origin": "Old French",
   "traps": [
    "piteiously",
-   "pitteouslye",
+   "piteousley",
    "piteouslye"
   ]
  },
@@ -4670,9 +4670,9 @@
   "sentence": "Riding the roller coaster gave me a rush of adrenaline.",
   "origin": "Latin",
   "traps": [
-   "adrennalin",
-   "adrenalin",
-   "adrinnaline"
+   "adrinaline",
+   "adrennaline",
+   "adrenalene"
   ]
  },
  {
@@ -4686,9 +4686,9 @@
   "sentence": "Planets travel in elliptical orbits.",
   "origin": "Greek",
   "traps": [
-   "elipticcal",
+   "eliptical",
    "ellipticcal",
-   "eliptikal"
+   "ellipticale"
   ]
  },
  {
@@ -4702,9 +4702,9 @@
   "sentence": "The piano piece had a staccato rhythm.",
   "origin": "Italian",
   "traps": [
-   "stecato",
+   "stacato",
    "staccatoe",
-   "stackatto"
+   "steccato"
   ]
  },
  {
@@ -4718,9 +4718,9 @@
   "sentence": "Iridium is used in the tips of fountain pens.",
   "origin": "Greek",
   "traps": [
-   "irrediume",
-   "irriddium",
-   "irreddiume"
+   "iredium",
+   "irridium",
+   "iridiume"
   ]
  },
  {
@@ -4735,7 +4735,7 @@
   "origin": "Spanish",
   "traps": [
    "romerilloe",
-   "rumerilo",
+   "romerello",
    "romirillo"
   ]
  },
@@ -4750,9 +4750,9 @@
   "sentence": "Flowers covered the graves in the cemetery.",
   "origin": "Greek",
   "traps": [
-   "cemeterey",
-   "semmetery",
-   "semetery"
+   "cemeterye",
+   "cimetery",
+   "cemeterey"
   ]
  },
  {
@@ -4766,9 +4766,9 @@
   "sentence": "Our dachshund loves to dig.",
   "origin": "German",
   "traps": [
-   "dashshond",
-   "dachchunde",
-   "dashshund"
+   "dashshund",
+   "dechshund",
+   "dachshunde"
   ]
  },
  {
@@ -4782,7 +4782,7 @@
   "sentence": "The friends planned a rendezvous at the park.",
   "origin": "French",
   "traps": [
-   "rendesvious",
+   "rendesvous",
    "rindezvous",
    "rendezvus"
   ]
@@ -4799,7 +4799,7 @@
   "origin": "Greek",
   "traps": [
    "Aeollus",
-   "Aeoluce",
+   "Aeoluse",
    "Aeolos"
   ]
  },
@@ -4814,9 +4814,9 @@
   "sentence": "We spotted a newt in the pond.",
   "origin": "Old English",
   "traps": [
-   "newtt",
    "niwt",
-   "newwt"
+   "niwte",
+   "newte"
   ]
  },
  {
@@ -4831,8 +4831,8 @@
   "origin": "English",
   "traps": [
    "thrommed",
-   "thrommede",
-   "thrumid"
+   "thrummid",
+   "thrummede"
   ]
  },
  {
@@ -4847,8 +4847,8 @@
   "origin": "Old French",
   "traps": [
    "cencers",
-   "sencerse",
-   "senserse"
+   "sensers",
+   "censerse"
   ]
  },
  {
@@ -4862,9 +4862,9 @@
   "sentence": "He pinned a flower to one of his lapels.",
   "origin": "English",
   "traps": [
-   "lepelse",
+   "lappels",
    "lepels",
-   "leppelse"
+   "lapils"
   ]
  },
  {
@@ -4878,9 +4878,9 @@
   "sentence": "We thanked them for their generosity.",
   "origin": "Latin",
   "traps": [
-   "gennerositey",
-   "generocity",
-   "gennerocity"
+   "generusity",
+   "gennerosity",
+   "generositey"
   ]
  },
  {
@@ -4895,8 +4895,8 @@
   "origin": "Old French",
   "traps": [
    "burniched",
-   "burneshede",
-   "burnishid"
+   "burnishid",
+   "burnishede"
   ]
  },
  {
@@ -4911,8 +4911,8 @@
   "origin": "English",
   "traps": [
    "embankmente",
-   "embancmente",
-   "embankmint"
+   "embankmint",
+   "embankmant"
   ]
  },
  {
@@ -4927,8 +4927,8 @@
   "origin": "Latin",
   "traps": [
    "unrelenteng",
-   "unrellentenge",
-   "unrellentinge"
+   "unrelentinge",
+   "unrellenting"
   ]
  },
  {
@@ -4942,9 +4942,9 @@
   "sentence": "The pigs were wallowing in the mud.",
   "origin": "Old English",
   "traps": [
-   "walowinge",
-   "walowing",
-   "welowing"
+   "walluwing",
+   "wallowinge",
+   "wellowing"
   ]
  },
  {
@@ -4958,9 +4958,9 @@
   "sentence": "The imperial palace was huge.",
   "origin": "Latin",
   "traps": [
-   "impirrial",
-   "impiriael",
-   "imperriael"
+   "imperiale",
+   "impirial",
+   "imperrial"
   ]
  },
  {
@@ -4974,9 +4974,9 @@
   "sentence": "The mason spread mortar between the bricks.",
   "origin": "Latin",
   "traps": [
-   "mortor",
-   "mortir",
-   "mortarr"
+   "mortare",
+   "murtar",
+   "morter"
   ]
  },
  {
@@ -4991,8 +4991,8 @@
   "origin": "Latin",
   "traps": [
    "arsunists",
-   "arsunnistse",
-   "arsonnests"
+   "arsonests",
+   "arsonistse"
   ]
  },
  {
@@ -5006,9 +5006,9 @@
   "sentence": "The mewling kittens wanted their mother.",
   "origin": "English",
   "traps": [
-   "mewlling",
-   "miwlinge",
-   "mewlinge"
+   "miwling",
+   "mewlinge",
+   "mewleng"
   ]
  },
  {
@@ -5023,7 +5023,7 @@
   "origin": "Latin",
   "traps": [
    "generatore",
-   "ginnerator",
+   "ginerator",
    "generetor"
   ]
  },
@@ -5038,9 +5038,9 @@
   "sentence": "The persistent puppy kept begging for treats.",
   "origin": "Latin",
   "traps": [
-   "persistante",
-   "persestent",
-   "persestente"
+   "persistant",
+   "percistent",
+   "pirsistent"
   ]
  },
  {
@@ -5054,9 +5054,9 @@
   "sentence": "The principal has the authority to cancel recess.",
   "origin": "Latin",
   "traps": [
-   "authoriteey",
-   "authorritty",
-   "authorrity"
+   "authurity",
+   "authoritey",
+   "authorety"
   ]
  },
  {
@@ -5070,9 +5070,9 @@
   "sentence": "The tower offers a panoramic view of the city.",
   "origin": "Greek",
   "traps": [
-   "pannoramec",
-   "panoramec",
-   "pannuramic"
+   "panuramic",
+   "panoramice",
+   "penoramic"
   ]
  },
  {
@@ -5086,9 +5086,9 @@
   "sentence": "The Doberman guarded the gate.",
   "origin": "German (from a person's name)",
   "traps": [
-   "Dobbermen",
-   "Dobirman",
-   "Dobirmane"
+   "Dobermane",
+   "Dobermen",
+   "Dobberman"
   ]
  },
  {
@@ -5102,8 +5102,8 @@
   "sentence": "The king had dominion over the whole island.",
   "origin": "Latin",
   "traps": [
-   "domminnione",
-   "domminione",
+   "domenion",
+   "dominione",
    "domminion"
   ]
  },
@@ -5118,9 +5118,9 @@
   "sentence": "Our team won decisively.",
   "origin": "Latin",
   "traps": [
-   "deccisiveley",
-   "desisively",
-   "desisivelly"
+   "deccisively",
+   "decisiveley",
+   "decisivelye"
   ]
  },
  {
@@ -5134,9 +5134,9 @@
   "sentence": "The knight wore iron gauntlets.",
   "origin": "Old French",
   "traps": [
-   "gauntlitce",
-   "gauntletss",
-   "gaontlets"
+   "gauntlits",
+   "geuntlets",
+   "gauntletse"
   ]
  },
  {
@@ -5150,9 +5150,9 @@
   "sentence": "A rock is an inanimate object.",
   "origin": "Latin",
   "traps": [
-   "innanimat",
+   "inanimat",
    "innanimate",
-   "innenimate"
+   "inenimate"
   ]
  },
  {
@@ -5167,7 +5167,7 @@
   "origin": "Norwegian",
   "traps": [
    "lemmingse",
-   "limmingse",
+   "lemings",
    "limmings"
   ]
  },
@@ -5182,9 +5182,9 @@
   "sentence": "Music is an auditory experience.",
   "origin": "Latin",
   "traps": [
-   "auddetory",
-   "audetory",
-   "auditoreey"
+   "audditory",
+   "auditorye",
+   "auditury"
   ]
  },
  {
@@ -5199,7 +5199,7 @@
   "origin": "Old French",
   "traps": [
    "appetizinge",
-   "apetezing",
+   "appetising",
    "appetezing"
   ]
  },
@@ -5215,8 +5215,8 @@
   "origin": "Italian",
   "traps": [
    "centinels",
-   "centinelse",
-   "sintinels"
+   "sintinels",
+   "sentinelse"
   ]
  },
  {
@@ -5230,9 +5230,9 @@
   "sentence": "The frequency of storms increases in spring.",
   "origin": "Latin",
   "traps": [
-   "friquencye",
-   "frequenceey",
-   "frekwenceye"
+   "frequencye",
+   "frequencey",
+   "friquency"
   ]
  },
  {
@@ -5246,9 +5246,9 @@
   "sentence": "The farmers were self-sufficient and grew all their food.",
   "origin": "English",
   "traps": [
-   "self-sufficeint",
-   "self-sofficient",
-   "self-sufficiente"
+   "silf-sufficient",
+   "self-sufficiente",
+   "self-suficient"
   ]
  },
  {
@@ -5262,9 +5262,9 @@
   "sentence": "Prospective students toured the campus.",
   "origin": "Latin",
   "traps": [
-   "prospicteve",
-   "prospectev",
-   "prospictev"
+   "prospecteve",
+   "prospectiv",
+   "pruspective"
   ]
  },
  {
@@ -5278,9 +5278,9 @@
   "sentence": "We have a subscription to a science magazine.",
   "origin": "Latin",
   "traps": [
-   "subscriptionne",
-   "subscrepsione",
-   "sobscripsion"
+   "subscripsion",
+   "sobscription",
+   "subscreption"
   ]
  },
  {
@@ -5294,9 +5294,9 @@
   "sentence": "She walked blithely through the puddles.",
   "origin": "Old English",
   "traps": [
-   "blithellye",
-   "blitheley",
-   "blithilly"
+   "blithelye",
+   "blithily",
+   "blitheley"
   ]
  },
  {
@@ -5310,8 +5310,8 @@
   "sentence": "His bright orange hat was conspicuous in the crowd.",
   "origin": "Latin",
   "traps": [
-   "conspiccuous",
-   "cunspicuous",
+   "konspicuous",
+   "conspicuouse",
    "conspicuious"
   ]
  },
@@ -5326,9 +5326,9 @@
   "sentence": "She had a preconception that the movie would be boring.",
   "origin": "Latin",
   "traps": [
-   "prekonception",
-   "preccunception",
-   "precunception"
+   "priconception",
+   "precconception",
+   "preconcepsion"
   ]
  },
  {
@@ -5342,9 +5342,9 @@
   "sentence": "The wedding procession walked down the aisle.",
   "origin": "Latin",
   "traps": [
-   "procesione",
+   "prosession",
    "processione",
-   "procision"
+   "procestion"
   ]
  },
  {
@@ -5359,8 +5359,8 @@
   "origin": "Latin",
   "traps": [
    "tenuows",
-   "tenuius",
-   "tennuus"
+   "tinuous",
+   "tennuous"
   ]
  },
  {
@@ -5375,8 +5375,8 @@
   "origin": "Latin",
   "traps": [
    "perpendikular",
-   "perpendikullar",
-   "pirpendicular"
+   "perpendiccular",
+   "perpendiculer"
   ]
  },
  {
@@ -5390,9 +5390,9 @@
   "sentence": "The United States is in the Northern Hemisphere.",
   "origin": "Greek",
   "traps": [
-   "himmisphere",
-   "himisphere",
-   "hemesfere"
+   "hemisfere",
+   "hemesphere",
+   "hemmisphere"
   ]
  },
  {
@@ -5406,7 +5406,7 @@
   "sentence": "The scientist wrote a seminal paper on genetics.",
   "origin": "Latin",
   "traps": [
-   "simminal",
+   "siminal",
    "seminel",
    "semminal"
   ]
@@ -5423,7 +5423,7 @@
   "origin": "French (from a person's name)",
   "traps": [
    "saxophonne",
-   "saksophonne",
+   "saxofone",
    "saxophon"
   ]
  },
@@ -5438,9 +5438,9 @@
   "sentence": "Torrential rain flooded the roads.",
   "origin": "Latin",
   "traps": [
-   "torentiael",
-   "torentiale",
-   "torrentiall"
+   "torrentiale",
+   "torential",
+   "turrential"
   ]
  },
  {
@@ -5454,9 +5454,9 @@
   "sentence": "She agreed to clean her room with reluctance.",
   "origin": "Latin",
   "traps": [
-   "relluctanc",
+   "reluctence",
    "reluctanc",
-   "rilluctance"
+   "reluctanse"
   ]
  },
  {
@@ -5470,9 +5470,9 @@
   "sentence": "We got our visas at the consulate.",
   "origin": "Latin",
   "traps": [
-   "consullat",
+   "consulat",
    "konsulate",
-   "consullete"
+   "consulete"
   ]
  },
  {
@@ -5486,9 +5486,9 @@
   "sentence": "The horse began to canter around the ring.",
   "origin": "English",
   "traps": [
-   "canterr",
-   "cantir",
-   "kantere"
+   "center",
+   "cantere",
+   "cantir"
   ]
  },
  {
@@ -5502,9 +5502,9 @@
   "sentence": "He sauntered into class five minutes late.",
   "origin": "Middle English",
   "traps": [
-   "sauntirrid",
-   "saunterrede",
-   "sauntirride"
+   "sauntired",
+   "saunterred",
+   "saunterede"
   ]
  },
  {
@@ -5519,8 +5519,8 @@
   "origin": "Latin",
   "traps": [
    "propiller",
-   "proppellor",
-   "propelor"
+   "prupeller",
+   "propeler"
   ]
  },
  {
@@ -5534,9 +5534,9 @@
   "sentence": "She wore a modish new jacket.",
   "origin": "French",
   "traps": [
-   "modiche",
-   "mudish",
-   "mudishe"
+   "moddish",
+   "modich",
+   "mudish"
   ]
  },
  {
@@ -5550,9 +5550,9 @@
   "sentence": "We love Italian cuisine.",
   "origin": "French",
   "traps": [
-   "cuicin",
-   "cuisene",
-   "cuisen"
+   "cuisinne",
+   "cuicine",
+   "cuisene"
   ]
  },
  {
@@ -5567,8 +5567,8 @@
   "origin": "Latin",
   "traps": [
    "junipir",
-   "jonniper",
-   "junnipper"
+   "joniper",
+   "junniper"
   ]
  },
  {
@@ -5582,9 +5582,9 @@
   "sentence": "Grandma sat on the settee by the window.",
   "origin": "English",
   "traps": [
-   "setea",
-   "cettee",
-   "sett"
+   "settea",
+   "setee",
+   "cettee"
   ]
  },
  {
@@ -5599,8 +5599,8 @@
   "origin": "Latin",
   "traps": [
    "unkonscious",
-   "uncunscius",
-   "uncunscious"
+   "unconscius",
+   "unconsciious"
   ]
  },
  {
@@ -5614,9 +5614,9 @@
   "sentence": "She stayed in bed with influenza.",
   "origin": "Italian",
   "traps": [
-   "influensa",
-   "influennza",
-   "inffluenza"
+   "infloenza",
+   "influenzae",
+   "influensa"
   ]
  },
  {
@@ -5630,9 +5630,9 @@
   "sentence": "The tourists visited a palazzo in Venice.",
   "origin": "Italian",
   "traps": [
-   "palazzoe",
-   "pallaszo",
-   "pelazzo"
+   "pelazzo",
+   "pallazzo",
+   "palaszo"
   ]
  },
  {
@@ -5646,7 +5646,7 @@
   "sentence": "She played the piano with finesse.",
   "origin": "French",
   "traps": [
-   "finness",
+   "fenesse",
    "finisse",
    "finese"
   ]
@@ -5663,7 +5663,7 @@
   "origin": "Old French",
   "traps": [
    "folliage",
-   "folliagg",
+   "foliag",
    "fuliage"
   ]
  },
@@ -5681,7 +5681,7 @@
   "origin": "Latin",
   "traps": [
    "oddorant",
-   "oddurant",
+   "odurant",
    "odorante"
   ]
  },
@@ -5696,9 +5696,9 @@
   "sentence": "His comment was irrelevant to the discussion.",
   "origin": "Latin",
   "traps": [
+   "irrellevant",
    "irrelevante",
-   "irrellevante",
-   "irellevant"
+   "irelevant"
   ]
  },
  {
@@ -5712,9 +5712,9 @@
   "sentence": "Coding is part of our curriculum this year.",
   "origin": "Latin",
   "traps": [
-   "curicculum",
+   "curiculum",
    "curricculum",
-   "kuriculum"
+   "curriculume"
   ]
  },
  {
@@ -5728,8 +5728,8 @@
   "sentence": "The dog tilted its head quizzically.",
   "origin": "English",
   "traps": [
-   "quizically",
-   "quizzecally",
+   "quiszically",
+   "quizzikally",
    "quizzicalley"
   ]
  },
@@ -5744,9 +5744,9 @@
   "sentence": "She diplomatically settled the argument.",
   "origin": "Greek",
   "traps": [
-   "diplomaticalye",
-   "diplomatikally",
-   "deplomaticaly"
+   "diplommatically",
+   "diplomaticaly",
+   "diplumatically"
   ]
  },
  {
@@ -5760,9 +5760,9 @@
   "sentence": "The Mona Lisa has an enigmatic smile.",
   "origin": "Greek",
   "traps": [
-   "ennigmattic",
-   "ennegmatice",
-   "ennegmatic"
+   "ennigmatic",
+   "enigmetic",
+   "enegmatic"
   ]
  },
  {
@@ -5776,8 +5776,8 @@
   "sentence": "The ruler is marked in increments of one inch.",
   "origin": "Latin",
   "traps": [
-   "incrimints",
-   "incrimmentse",
+   "incriments",
+   "incremments",
    "incrementse"
   ]
  },
@@ -5792,9 +5792,9 @@
   "sentence": "Grandma crocheted a blanket for the baby.",
   "origin": "French",
   "traps": [
-   "croshetted",
+   "crucheted",
    "crochetede",
-   "cruchetted"
+   "crochited"
   ]
  },
  {
@@ -5808,9 +5808,9 @@
   "sentence": "The scientist had to calibrate the scale.",
   "origin": "Arabic via French",
   "traps": [
-   "callibrat",
-   "calibrat",
-   "callebrate"
+   "kalibrate",
+   "celibrate",
+   "calibrat"
   ]
  },
  {
@@ -5824,9 +5824,9 @@
   "sentence": "Our hypothesis was that plants grow faster with music.",
   "origin": "Greek",
   "traps": [
-   "hypothecsis",
-   "hypothecise",
-   "hypothecis"
+   "hypothisis",
+   "hypothesise",
+   "hypotheses"
   ]
  },
  {
@@ -5840,9 +5840,9 @@
   "sentence": "The nurse gave the nervous patient reassurance.",
   "origin": "Latin",
   "traps": [
-   "reasuranc",
-   "reassuranse",
-   "reesurance"
+   "reassorance",
+   "reasurance",
+   "reassurrance"
   ]
  },
  {
@@ -5856,9 +5856,9 @@
   "sentence": "He was apologetic about breaking the vase.",
   "origin": "Greek",
   "traps": [
-   "appologitic",
    "apologitic",
-   "apologetece"
+   "appologetic",
+   "apologetec"
   ]
  },
  {
@@ -5873,8 +5873,8 @@
   "origin": "Italian",
   "traps": [
    "cridenza",
-   "criddenzae",
-   "creddensa"
+   "credensa",
+   "credenzae"
   ]
  },
  {
@@ -5888,8 +5888,8 @@
   "sentence": "The teacher made the hard lesson comprehensible.",
   "origin": "Latin",
   "traps": [
-   "comprehencible",
-   "komprehensable",
+   "cumprehensible",
+   "comprihensible",
    "comprehenseble"
   ]
  },
@@ -5904,9 +5904,9 @@
   "sentence": "The island was once a British protectorate.",
   "origin": "Latin",
   "traps": [
-   "protectorete",
-   "protictorat",
-   "prottectorrate"
+   "protictorate",
+   "prutectorate",
+   "protectorat"
   ]
  },
  {
@@ -5921,7 +5921,7 @@
   "origin": "English (from a person's name)",
   "traps": [
    "Dellaware",
-   "Delleware",
+   "Deleware",
    "Dilaware"
   ]
  },
@@ -5936,9 +5936,9 @@
   "sentence": "A rainbow is a natural phenomenon.",
   "origin": "Greek",
   "traps": [
+   "phenomenone",
    "phenumenon",
-   "finomenon",
-   "fennomenon"
+   "fenomenon"
   ]
  },
  {
@@ -5952,9 +5952,9 @@
   "sentence": "The critic wrote a trenchant review of the film.",
   "origin": "Old French",
   "traps": [
-   "trenshent",
-   "trinshant",
-   "trenchente"
+   "trenchent",
+   "trinchant",
+   "trenshant"
   ]
  },
  {
@@ -5968,7 +5968,7 @@
   "sentence": "She saw a doctor about a pulmonary infection.",
   "origin": "Latin",
   "traps": [
-   "pulmunnary",
+   "pulmunary",
    "polmonary",
    "pulmonnary"
   ]
@@ -5985,8 +5985,8 @@
   "origin": "Latin",
   "traps": [
    "undulateng",
-   "undollating",
-   "undolating"
+   "undolating",
+   "undulatinge"
   ]
  },
  {
@@ -6000,9 +6000,9 @@
   "sentence": "Ice can alleviate the swelling.",
   "origin": "Latin",
   "traps": [
-   "aliviate",
+   "alleviat",
    "alleviatte",
-   "alleviatt"
+   "aleviate"
   ]
  },
  {
@@ -6017,7 +6017,7 @@
   "origin": "Latin",
   "traps": [
    "despondente",
-   "despundente",
+   "despondant",
    "despundent"
   ]
  },
@@ -6032,9 +6032,9 @@
   "sentence": "Three is an approximation of pi.",
   "origin": "Latin",
   "traps": [
-   "aproximmation",
-   "approximatione",
-   "aproximatione"
+   "aproximation",
+   "appruximation",
+   "approximetion"
   ]
  },
  {
@@ -6048,9 +6048,9 @@
   "sentence": "A phantasmal figure seemed to float in the fog.",
   "origin": "Greek",
   "traps": [
-   "phantasmalel",
-   "phantasmalle",
-   "fantasmalel"
+   "phentasmal",
+   "fantasmal",
+   "phantasmale"
   ]
  },
  {
@@ -6064,9 +6064,9 @@
   "sentence": "The legation met with the foreign minister.",
   "origin": "Latin",
   "traps": [
-   "legetion",
-   "legesion",
-   "leggasion"
+   "legasion",
+   "ligation",
+   "leggation"
   ]
  },
  {
@@ -6080,9 +6080,9 @@
   "sentence": "Bats use echolocation to hunt in the dark.",
   "origin": "Greek + Latin",
   "traps": [
-   "eshollocation",
-   "echulocation",
-   "echolocasion"
+   "echollocation",
+   "echolocasion",
+   "echolocatione"
   ]
  },
  {
@@ -6098,8 +6098,8 @@
   "sentence": "The soap is made with glycerin.",
   "origin": "Greek",
   "traps": [
-   "glycirine",
-   "glycerren",
+   "glyceren",
+   "glyserin",
    "glycerrin"
   ]
  },
@@ -6116,9 +6116,9 @@
   "sentence": "The guards warmed their hands over a brazier.",
   "origin": "French",
   "traps": [
-   "brazior",
-   "brazeire",
-   "brezier"
+   "braziere",
+   "brazzier",
+   "brazior"
   ]
  },
  {
@@ -6132,9 +6132,9 @@
   "sentence": "Her diffidence kept her from raising her hand.",
   "origin": "Latin",
   "traps": [
+   "diffidince",
    "difidence",
-   "difiddence",
-   "diffidance"
+   "diffiddence"
   ]
  },
  {
@@ -6149,7 +6149,7 @@
   "origin": "Latin",
   "traps": [
    "conflagratione",
-   "cunflagrattion",
+   "konflagration",
    "conflegration"
   ]
  },
@@ -6164,9 +6164,9 @@
   "sentence": "The statue was carved from alabaster.",
   "origin": "Greek",
   "traps": [
-   "alebastor",
-   "allabbaster",
-   "allabaster"
+   "alabastere",
+   "alebaster",
+   "alabastor"
   ]
  },
  {
@@ -6180,9 +6180,9 @@
   "sentence": "A scorpion is an arachnid, not an insect.",
   "origin": "Greek",
   "traps": [
-   "arrachnide",
-   "arrachnid",
-   "arrachned"
+   "arechnid",
+   "arachnide",
+   "arachned"
   ]
  },
  {
@@ -6197,8 +6197,8 @@
   "origin": "Latin",
   "traps": [
    "butene",
-   "botan",
-   "buttanne"
+   "butan",
+   "buttane"
   ]
  },
  {
@@ -6212,9 +6212,9 @@
   "sentence": "The worms showed thermotaxis by crawling toward the warm side.",
   "origin": "Greek",
   "traps": [
-   "thermotaxes",
-   "thirmottaxis",
-   "thermotexis"
+   "thermotaxise",
+   "thermottaxis",
+   "thermotaksis"
   ]
  },
  {
@@ -6228,8 +6228,8 @@
   "sentence": "She topped the pizza with arugula.",
   "origin": "Italian",
   "traps": [
-   "arroggula",
-   "arrogula",
+   "arugulae",
+   "arogula",
    "arrugula"
   ]
  },
@@ -6244,7 +6244,7 @@
   "sentence": "He was pathologically afraid of heights.",
   "origin": "Greek",
   "traps": [
-   "pathologecally",
+   "pathollogically",
    "pathologicaly",
    "pathulogically"
   ]
@@ -6261,7 +6261,7 @@
   "origin": "Greek",
   "traps": [
    "cattaract",
-   "cettaract",
+   "cetaract",
    "kataract"
   ]
  },
@@ -6276,9 +6276,9 @@
   "sentence": "The city will inaugurate the new bridge tomorrow.",
   "origin": "Latin",
   "traps": [
-   "innaugurete",
+   "inaugurete",
    "inaugurat",
-   "inauguret"
+   "innaugurate"
   ]
  },
  {
@@ -6292,7 +6292,7 @@
   "sentence": "The engineer used a vibrometer to test the bridge.",
   "origin": "Latin + Greek",
   "traps": [
-   "vibrommiter",
+   "vibromiter",
    "vibrumeter",
    "vibrommeter"
   ]
@@ -6308,9 +6308,9 @@
   "sentence": "The twins have affinities for the same music.",
   "origin": "Latin",
   "traps": [
-   "affinnitties",
-   "affenities",
-   "affinnitiese"
+   "affinitiese",
+   "afinities",
+   "affiniteis"
   ]
  },
  {
@@ -6324,9 +6324,9 @@
   "sentence": "We had spinach quiche for brunch.",
   "origin": "French",
   "traps": [
-   "kwish",
-   "quish",
-   "cwish"
+   "kwiche",
+   "quich",
+   "quishe"
   ]
  },
  {
@@ -6340,9 +6340,9 @@
   "sentence": "The waves glowed blue with bioluminescence.",
   "origin": "Greek + Latin",
   "traps": [
+   "bioluminescenc",
    "biolluminescence",
-   "bioluminesence",
-   "bioluminescenc"
+   "bioluminescance"
   ]
  },
  {
@@ -6358,7 +6358,7 @@
   "traps": [
    "mayunnaise",
    "mayonaise",
-   "mayonaice"
+   "mayonnais"
   ]
  },
  {
@@ -6372,8 +6372,8 @@
   "sentence": "She is the embodiment of kindness.",
   "origin": "English",
   "traps": [
-   "embuddiment",
-   "emboddimment",
+   "embudiment",
+   "emboddiment",
    "embodimant"
   ]
  },
@@ -6388,9 +6388,9 @@
   "sentence": "\"Passed away\" is a euphemism for \"died.\"",
   "origin": "Greek",
   "traps": [
-   "euphimmism",
-   "euphemesm",
-   "eufemisme"
+   "euphimism",
+   "eufemism",
+   "euphemesm"
   ]
  },
  {
@@ -6404,9 +6404,9 @@
   "sentence": "A chickadee landed on the bird feeder.",
   "origin": "English",
   "traps": [
-   "chicadee",
+   "shickadee",
    "chiccadee",
-   "chickadde"
+   "chickade"
   ]
  },
  {
@@ -6420,9 +6420,9 @@
   "sentence": "The doctor tested a sample of sputum.",
   "origin": "Latin",
   "traps": [
-   "spotome",
-   "spottum",
-   "spputum"
+   "sputtum",
+   "sputume",
+   "spotum"
   ]
  },
  {
@@ -6437,8 +6437,8 @@
   "origin": "Old French",
   "traps": [
    "purpoises",
-   "porpoicsese",
-   "porpoicese"
+   "porpoisis",
+   "porpoices"
   ]
  },
  {
@@ -6453,8 +6453,8 @@
   "origin": "Greek",
   "traps": [
    "akolyte",
-   "aculyt",
-   "accollyte"
+   "acolyt",
+   "accolyte"
   ]
  },
  {
@@ -6469,8 +6469,8 @@
   "origin": "Greek",
   "traps": [
    "asymmitric",
-   "asymetricc",
-   "asymetrec"
+   "asymmetrec",
+   "asymmetrice"
   ]
  },
  {
@@ -6484,9 +6484,9 @@
   "sentence": "The cerulean sea sparkled in the sun.",
   "origin": "Latin",
   "traps": [
-   "serrulean",
+   "serulean",
    "ceruleen",
-   "cirrulean"
+   "cirulean"
   ]
  },
  {
@@ -6500,9 +6500,9 @@
   "sentence": "Stress can have psychological effects.",
   "origin": "Greek",
   "traps": [
-   "psychologecal",
-   "psychollogecal",
-   "psychulogical"
+   "psychollogical",
+   "psychologicale",
+   "psychologikal"
   ]
  },
  {
@@ -6516,8 +6516,8 @@
   "sentence": "The snake looked scary but was innocuous.",
   "origin": "Latin",
   "traps": [
-   "innocuus",
-   "inocuus",
+   "innocuows",
+   "innokuous",
    "innocuouse"
   ]
  },
@@ -6533,7 +6533,7 @@
   "origin": "Chinese",
   "traps": [
    "sharpeie",
-   "sharpi",
+   "sharpie",
    "sherpei"
   ]
  },
@@ -6549,7 +6549,7 @@
   "origin": "French",
   "traps": [
    "kul-de-sac",
-   "kul-de-sace",
+   "cul-di-sac",
    "cul-de-sec"
   ]
  },
@@ -6564,9 +6564,9 @@
   "sentence": "The museum displayed an assemblage of old tools.",
   "origin": "French",
   "traps": [
-   "asemblege",
+   "ascemblage",
    "assimblage",
-   "assimblagge"
+   "assemblege"
   ]
  },
  {
@@ -6580,9 +6580,9 @@
   "sentence": "Tripoli is on the coast of the Mediterranean Sea.",
   "origin": "Greek (place name)",
   "traps": [
-   "Trippolli",
-   "Tripulie",
-   "Treppoli"
+   "Trippoli",
+   "Tripuli",
+   "Trepoli"
   ]
  },
  {
@@ -6597,8 +6597,8 @@
   "origin": "Greek",
   "traps": [
    "endothirmy",
-   "enduthermye",
-   "endothermeey"
+   "endothermye",
+   "endothermey"
   ]
  },
  {
@@ -6612,9 +6612,9 @@
   "sentence": "Sports drinks replace electrolytes lost in sweat.",
   "origin": "Greek",
   "traps": [
-   "elictrolytese",
+   "ellectrolytes",
    "electrulytes",
-   "ellectrollytese"
+   "elictrolytes"
   ]
  },
  {
@@ -6628,9 +6628,9 @@
   "sentence": "Leprosy can now be cured with medicine.",
   "origin": "Greek",
   "traps": [
-   "leprusye",
-   "leproseey",
-   "liproseye"
+   "leprosye",
+   "leprosey",
+   "leprusy"
   ]
  },
  {
@@ -6644,8 +6644,8 @@
   "sentence": "The doctor ran neurological tests.",
   "origin": "Greek",
   "traps": [
-   "neurrulogical",
-   "neurrollogical",
+   "neurulogical",
+   "neurrological",
    "neurologicale"
   ]
  },
@@ -6660,9 +6660,9 @@
   "sentence": "I bought a chocolate éclair at the bakery.",
   "origin": "French",
   "traps": [
-   "écleyrre",
-   "éclayre",
-   "écclair"
+   "éclaire",
+   "éclayr",
+   "écleir"
   ]
  },
  {
@@ -6676,9 +6676,9 @@
   "sentence": "Some medicines are ototoxic.",
   "origin": "Greek",
   "traps": [
-   "ottotoxice",
-   "ototoxice",
-   "ottotoxec"
+   "ottotoxic",
+   "ototoksic",
+   "otutoxic"
   ]
  },
  {
@@ -6692,8 +6692,8 @@
   "sentence": "\"Eureka!\" shouted the scientist.",
   "origin": "Greek",
   "traps": [
-   "eurrikae",
-   "eurreca",
+   "eureca",
+   "eurekae",
    "eurreka"
   ]
  },
@@ -6708,9 +6708,9 @@
   "sentence": "Blue whales and humpbacks are mysticetes.",
   "origin": "Greek",
   "traps": [
-   "mysticcettes",
-   "mysticcetes",
-   "mystisettes"
+   "mystisetes",
+   "mysticites",
+   "mysticetese"
   ]
  },
  {
@@ -6724,8 +6724,8 @@
   "sentence": "His irascibility made him hard to work with.",
   "origin": "Latin",
   "traps": [
-   "irrascebility",
-   "irasibility",
+   "irescibility",
+   "irrascibility",
    "irascibilitey"
   ]
  },
@@ -6740,9 +6740,9 @@
   "sentence": "Aphrodite was said to rise from the sea.",
   "origin": "Greek",
   "traps": [
+   "Afrodite",
    "Aphrodete",
-   "Afrodit",
-   "Aphrodditte"
+   "Aphroddite"
   ]
  },
  {
@@ -6756,9 +6756,9 @@
   "sentence": "Earthworms and leeches are annelids.",
   "origin": "French",
   "traps": [
-   "annellidse",
    "annilids",
-   "annillids"
+   "annellids",
+   "anneleds"
   ]
  },
  {
@@ -6772,9 +6772,9 @@
   "sentence": "Asmara is the capital of Eritrea.",
   "origin": "Italian (from Greek; place name)",
   "traps": [
-   "Eretreae",
-   "Erritreae",
-   "Eritreee"
+   "Eritreae",
+   "Erritrea",
+   "Eretrea"
   ]
  },
  {
@@ -6788,9 +6788,9 @@
   "sentence": "The choir sang the song a cappella.",
   "origin": "Italian",
   "traps": [
-   "a capela",
+   "a capella",
    "a cappellae",
-   "a kapella"
+   "a kappella"
   ]
  },
  {
@@ -6804,9 +6804,9 @@
   "sentence": "Each bogong moth flies hundreds of miles to cool caves.",
   "origin": "Australian Aboriginal + English",
   "traps": [
-   "buggong moth",
+   "bogong mothe",
    "boggong moth",
-   "bugong mothe"
+   "bogongmoth"
   ]
  },
  {
@@ -6822,9 +6822,9 @@
   "sentence": "The old lamp burns kerosene.",
   "origin": "Greek",
   "traps": [
-   "kerrosen",
+   "kerosen",
    "kerocene",
-   "cerrosene"
+   "cerosene"
   ]
  },
  {
@@ -6838,9 +6838,9 @@
   "sentence": "The forsythia bloomed before the trees had leaves.",
   "origin": "Latin (from a person's name)",
   "traps": [
-   "forsythea",
+   "fursythia",
    "forsithia",
-   "fursythiae"
+   "forsythiae"
   ]
  },
  {
@@ -6855,8 +6855,8 @@
   "origin": "Amharic",
   "traps": [
    "Amharec",
-   "Amharrece",
-   "Amharrice"
+   "Amharice",
+   "Amharric"
   ]
  },
  {
@@ -6870,9 +6870,9 @@
   "sentence": "The movie was about the yakuza.",
   "origin": "Japanese",
   "traps": [
-   "yakuzzae",
+   "yakuzza",
    "yakuzae",
-   "yekuzza"
+   "yacuza"
   ]
  },
  {
@@ -6886,9 +6886,9 @@
   "sentence": "Philadelphia is a city in Pennsylvania.",
   "origin": "Latin (from a person's name)",
   "traps": [
-   "Pennsylvannia",
-   "Pensylvenia",
-   "Pinnsylvania"
+   "Pennsylvaniae",
+   "Pennsylvenia",
+   "Pennsylvannia"
   ]
  },
  {
@@ -6902,9 +6902,9 @@
   "sentence": "The face wash contains salicylic acid.",
   "origin": "French + Latin",
   "traps": [
-   "sallicylic acide",
+   "salicylic acide",
    "salicylic asid",
-   "sallecylic acid"
+   "salecylic acid"
   ]
  },
  {
@@ -6918,9 +6918,9 @@
   "sentence": "Gloucester is famous for its cathedral.",
   "origin": "Old English (place name)",
   "traps": [
-   "Glouccestor",
+   "Glouccester",
    "Gloucestor",
-   "Glouccister"
+   "Gloucestere"
   ]
  },
  {
@@ -6935,8 +6935,8 @@
   "origin": "Latin",
   "traps": [
    "sensila",
-   "sensela",
-   "censilla"
+   "censilla",
+   "sinsilla"
   ]
  },
  {
@@ -6950,9 +6950,9 @@
   "sentence": "The priest kept holy oil in an ampulla.",
   "origin": "Latin",
   "traps": [
-   "ampulle",
-   "ampolae",
-   "ampulae"
+   "ampullae",
+   "ampolla",
+   "ampula"
   ]
  },
  {
@@ -6966,9 +6966,9 @@
   "sentence": "Stomatopods can punch with amazing speed.",
   "origin": "Greek",
   "traps": [
-   "stometopodse",
+   "stommatopods",
    "stumatopods",
-   "stommattopodse"
+   "stometopods"
   ]
  },
  {
@@ -6983,7 +6983,7 @@
   "origin": "Italian",
   "traps": [
    "prosciuttoe",
-   "prusciuttoe",
+   "prosciuto",
    "prusciutto"
   ]
  },
@@ -6999,7 +6999,7 @@
   "origin": "Greek",
   "traps": [
    "epponymous",
-   "epponymus",
+   "eponymus",
    "eponymious"
   ]
  },
@@ -7015,7 +7015,7 @@
   "origin": "Greek",
   "traps": [
    "sollenodon",
-   "sullenodon",
+   "sulenodon",
    "solinodon"
   ]
  },
@@ -7030,9 +7030,9 @@
   "sentence": "The room smelled of frankincense.",
   "origin": "Old French",
   "traps": [
-   "frenkincense",
-   "frankinsense",
-   "frankinsens"
+   "frankincinse",
+   "frankincens",
+   "frankinsense"
   ]
  },
  {
@@ -7046,9 +7046,9 @@
   "sentence": "Beetles have chitinous wings.",
   "origin": "Greek",
   "traps": [
+   "chittinous",
    "chitinus",
-   "chittinus",
-   "chitinouse"
+   "chitinious"
   ]
  },
  {
@@ -7062,9 +7062,9 @@
   "sentence": "They go to the Presbyterian church on Main Street.",
   "origin": "Greek",
   "traps": [
-   "Presbyterriane",
-   "Prisbytirriane",
-   "Prisbyteriane"
+   "Presbyterrian",
+   "Presbyteriane",
+   "Prisbyterian"
   ]
  },
  {
@@ -7078,9 +7078,9 @@
   "sentence": "Freetown is the capital of Sierra Leone.",
   "origin": "Portuguese (place name)",
   "traps": [
-   "Seirra leone",
-   "Siera leon",
-   "Cierra leone"
+   "Sierre leone",
+   "Siera leone",
+   "Sierra leonne"
   ]
  },
  {
@@ -7094,9 +7094,9 @@
   "sentence": "The spider's trichobothria detect a fly's wingbeats.",
   "origin": "Greek",
   "traps": [
-   "trechobbothria",
    "trishobothria",
-   "trishobothriae"
+   "trichubothria",
+   "trichobothriae"
   ]
  },
  {
@@ -7112,7 +7112,7 @@
   "traps": [
    "Krioe",
    "Crio",
-   "Crioe"
+   "Kreo"
   ]
  },
  {
@@ -7127,8 +7127,8 @@
   "origin": "Latin",
   "traps": [
    "lactobasillus",
-   "lactobacelus",
-   "lectobacillus"
+   "lactobacilluse",
+   "lactobbacillus"
   ]
  },
  {
@@ -7142,7 +7142,7 @@
   "sentence": "The book is a Bildungsroman about a girl in Iowa.",
   "origin": "German",
   "traps": [
-   "Bildongsromman",
+   "Bildungsruman",
    "Bildongsroman",
    "Bildungsromman"
   ]
@@ -7158,9 +7158,9 @@
   "sentence": "We rode a hot-air balloon over Cappadocia.",
   "origin": "Greek (place name)",
   "traps": [
-   "Kappadocia",
-   "Cepadocia",
-   "Cappaducia"
+   "Cappadosia",
+   "Capadocia",
+   "Cappaddocia"
   ]
  },
  {
@@ -7174,8 +7174,8 @@
   "sentence": "Addis Ababa is high in the mountains.",
   "origin": "Amharic (place name)",
   "traps": [
-   "Addis abbabba",
-   "Adis abbaba",
+   "Addisababa",
+   "Adis ababa",
    "Addis abbaba"
   ]
  },
@@ -7191,8 +7191,8 @@
   "origin": "Latin",
   "traps": [
    "spes phthesica",
-   "spes phthisicca",
-   "spesphthisica"
+   "spes phthisika",
+   "spes phthicica"
   ]
  },
  {
@@ -7206,9 +7206,9 @@
   "sentence": "A cat uses its vibrissae to feel its way in the dark.",
   "origin": "Latin",
   "traps": [
-   "vebressae",
+   "vibrissa",
    "vebrissae",
-   "vebressa"
+   "vibrisae"
   ]
  }
 ]

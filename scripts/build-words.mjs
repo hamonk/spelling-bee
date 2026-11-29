@@ -74,18 +74,19 @@ function traps(word, alternates) {
   const valid = new Set([word, ...alternates].map(norm));
   const cands = [];
   const add = (c) => {
-    if (c && !valid.has(norm(c)) && !cands.some((x) => norm(x) === norm(c))) cands.push(c);
+    if (c && Math.abs(c.length - word.length) <= 2 && c.length > 1 && !valid.has(norm(c)) && !cands.some((x) => norm(x) === norm(c))) cands.push(c);
   };
   for (const [re, rep] of RULES) add(lower.replace(re, rep));
-  for (const [re, rep] of RULES) for (const c of [...cands]) add(c.replace(re, rep));
+  const ruleCount = cands.length;
   const swaps = { a: "e", e: "i", i: "e", o: "u", u: "o", y: "i" };
   for (let i = 1; i < lower.length; i++) {
     const ch = lower[i];
     if (swaps[ch]) add(lower.slice(0, i) + swaps[ch] + lower.slice(i + 1));
-    else if (/[a-z]/.test(ch) && ch !== lower[i - 1] && ch !== lower[i + 1]) add(lower.slice(0, i) + ch + lower.slice(i));
+    else if (/[lrtnspcmfgd]/.test(ch) && /[aeiou]/.test(lower[i - 1]) && /[aeiouy]/.test(lower[i + 1] ?? "")) add(lower.slice(0, i) + ch + lower.slice(i));
   }
+  if (cands.length < 3) for (const [re, rep] of RULES) for (const c of [...cands]) add(c.replace(re, rep));
   const h = hash(word);
-  const first = cands.slice(0, Math.min(cands.length, 12));
+  const first = cands.slice(0, Math.max(3, Math.min(ruleCount, 12)));
   const picked = [];
   for (let i = 0; picked.length < 3 && i < first.length * 3; i++) {
     const c = first[(h + i * 7) % first.length];
