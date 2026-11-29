@@ -1,0 +1,7214 @@
+[
+ {
+  "id": "ran",
+  "word": "ran",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "moved quickly on foot (past tense of run)",
+  "sentence": "We ran to the bus stop so we wouldn't miss it.",
+  "origin": "Old English",
+  "traps": [
+   "ren",
+   "ranne",
+   "rane"
+  ]
+ },
+ {
+  "id": "wind",
+  "word": "wind",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "air that moves across the earth",
+  "sentence": "The wind blew my hat off my head.",
+  "origin": "Old English",
+  "traps": [
+   "winde",
+   "wend",
+   "wende"
+  ]
+ },
+ {
+  "id": "leg",
+  "word": "leg",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the body part you stand and walk on",
+  "sentence": "She hurt her leg playing soccer.",
+  "origin": "Old Norse",
+  "traps": [
+   "lig",
+   "legge",
+   "lege"
+  ]
+ },
+ {
+  "id": "dirt",
+  "word": "dirt",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "loose earth or soil",
+  "sentence": "The dog dug a hole and got dirt all over the porch.",
+  "origin": "Old Norse",
+  "traps": [
+   "dirte",
+   "dert",
+   "derte"
+  ]
+ },
+ {
+  "id": "rod",
+  "word": "rod",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a long, thin, straight stick or bar",
+  "sentence": "Grandpa gave me a fishing rod for my birthday.",
+  "origin": "Old English",
+  "traps": [
+   "rode",
+   "rud",
+   "rodde"
+  ]
+ },
+ {
+  "id": "good",
+  "word": "good",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "of high quality, or pleasing",
+  "sentence": "That was a really good movie.",
+  "origin": "Old English",
+  "traps": [
+   "guod",
+   "goode",
+   "gud"
+  ]
+ },
+ {
+  "id": "most",
+  "word": "most",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "the greatest amount or number",
+  "sentence": "Most of the class finished the test early.",
+  "origin": "Old English",
+  "traps": [
+   "moste",
+   "must",
+   "muste"
+  ]
+ },
+ {
+  "id": "hurt",
+  "word": "hurt",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to cause pain or injury",
+  "sentence": "Be careful not to hurt yourself on the slide.",
+  "origin": "Old French",
+  "traps": [
+   "hort",
+   "horte",
+   "hurte"
+  ]
+ },
+ {
+  "id": "shy",
+  "word": "shy",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "nervous or quiet around other people",
+  "sentence": "The shy kitten hid under the bed.",
+  "origin": "Old English",
+  "traps": [
+   "shye",
+   "chy",
+   "shey"
+  ]
+ },
+ {
+  "id": "bunny",
+  "word": "bunny",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a rabbit, especially a young one",
+  "sentence": "A little bunny hopped across the lawn.",
+  "origin": "English",
+  "traps": [
+   "bonny",
+   "bunnye",
+   "bunney"
+  ]
+ },
+ {
+  "id": "down",
+  "word": "down",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "toward a lower place",
+  "sentence": "The ball rolled down the hill.",
+  "origin": "Old English",
+  "traps": [
+   "duwne",
+   "downe",
+   "duwn"
+  ]
+ },
+ {
+  "id": "steps",
+  "word": "steps",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "stairs, or movements made by lifting the foot",
+  "sentence": "He climbed the steps to the front door.",
+  "origin": "Old English",
+  "traps": [
+   "stipse",
+   "stepse",
+   "stips"
+  ]
+ },
+ {
+  "id": "drink",
+  "word": "drink",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to swallow a liquid",
+  "sentence": "Remember to drink water after practice.",
+  "origin": "Old English",
+  "traps": [
+   "drinke",
+   "drinc",
+   "drenk"
+  ]
+ },
+ {
+  "id": "silly",
+  "word": "silly",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "funny in a foolish way",
+  "sentence": "My little brother made a silly face.",
+  "origin": "Old English",
+  "traps": [
+   "sily",
+   "sillye",
+   "selly"
+  ]
+ },
+ {
+  "id": "sick",
+  "word": "sick",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not well; ill",
+  "sentence": "She stayed home because she was sick.",
+  "origin": "Old English",
+  "traps": [
+   "sicc",
+   "sik",
+   "cick"
+  ]
+ },
+ {
+  "id": "path",
+  "word": "path",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a narrow way for walking",
+  "sentence": "We followed the path through the woods.",
+  "origin": "Old English",
+  "traps": [
+   "pethe",
+   "pathe",
+   "peth"
+  ]
+ },
+ {
+  "id": "mist",
+  "word": "mist",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a thin fog of tiny water drops",
+  "sentence": "Mist covered the lake in the early morning.",
+  "origin": "Old English",
+  "traps": [
+   "meste",
+   "miste",
+   "mest"
+  ]
+ },
+ {
+  "id": "stars",
+  "word": "stars",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "bright points of light in the night sky",
+  "sentence": "We counted the stars from the backyard.",
+  "origin": "Old English",
+  "traps": [
+   "sterse",
+   "starse",
+   "sters"
+  ]
+ },
+ {
+  "id": "truck",
+  "word": "truck",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large vehicle for carrying loads",
+  "sentence": "A garbage truck comes down our street every Monday.",
+  "origin": "Latin",
+  "traps": [
+   "truk",
+   "trock",
+   "trucc"
+  ]
+ },
+ {
+  "id": "fire",
+  "word": "fire",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the heat and flames made by something burning",
+  "sentence": "We roasted marshmallows over the fire.",
+  "origin": "Old English",
+  "traps": [
+   "firre",
+   "fir",
+   "fere"
+  ]
+ },
+ {
+  "id": "still",
+  "word": "still",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not moving",
+  "sentence": "Please sit still while I take the picture.",
+  "origin": "Old English",
+  "traps": [
+   "stell",
+   "stil",
+   "stille"
+  ]
+ },
+ {
+  "id": "hello",
+  "word": "hello",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "interjection",
+  "definition": "a word used as a greeting",
+  "sentence": "She waved and said hello to her new neighbor.",
+  "origin": "English",
+  "traps": [
+   "helo",
+   "helloe",
+   "hillo"
+  ]
+ },
+ {
+  "id": "bush",
+  "word": "bush",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a low, thick plant with many branches",
+  "sentence": "A rabbit hid behind the bush.",
+  "origin": "Old English",
+  "traps": [
+   "buch",
+   "bosh",
+   "bushe"
+  ]
+ },
+ {
+  "id": "late",
+  "word": "late",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "arriving after the expected time",
+  "sentence": "The train was late because of the snow.",
+  "origin": "Old English",
+  "traps": [
+   "latte",
+   "lat",
+   "lete"
+  ]
+ },
+ {
+  "id": "pump",
+  "word": "pump",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a machine that pushes air or liquid",
+  "sentence": "We used a pump to fill the bike tires.",
+  "origin": "Middle Dutch",
+  "traps": [
+   "pumpe",
+   "pomp",
+   "pompe"
+  ]
+ },
+ {
+  "id": "shell",
+  "word": "shell",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a hard outer covering",
+  "sentence": "We found a pink shell on the beach.",
+  "origin": "Old English",
+  "traps": [
+   "shelle",
+   "shel",
+   "shill"
+  ]
+ },
+ {
+  "id": "yarn",
+  "word": "yarn",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "long twisted thread used for knitting",
+  "sentence": "Grandma bought red yarn to knit a scarf.",
+  "origin": "Old English",
+  "traps": [
+   "yerne",
+   "yarne",
+   "yern"
+  ]
+ },
+ {
+  "id": "wings",
+  "word": "wings",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the parts a bird or insect uses to fly",
+  "sentence": "The butterfly opened its colorful wings.",
+  "origin": "Old Norse",
+  "traps": [
+   "wengs",
+   "wengse",
+   "wingse"
+  ]
+ },
+ {
+  "id": "sharp",
+  "word": "sharp",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having a thin edge or point that cuts easily",
+  "sentence": "Be careful, that knife is sharp.",
+  "origin": "Old English",
+  "traps": [
+   "sharpe",
+   "charp",
+   "sherp"
+  ]
+ },
+ {
+  "id": "easy",
+  "word": "easy",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not hard to do",
+  "sentence": "The first question on the quiz was easy.",
+  "origin": "Old French",
+  "traps": [
+   "easey",
+   "easye",
+   "eesy"
+  ]
+ },
+ {
+  "id": "body",
+  "word": "body",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the whole physical form of a person or animal",
+  "sentence": "Exercise keeps your body strong.",
+  "origin": "Old English",
+  "traps": [
+   "bodey",
+   "boddy",
+   "budy"
+  ]
+ },
+ {
+  "id": "house",
+  "word": "house",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a building where people live",
+  "sentence": "Their house has a red door.",
+  "origin": "Old English",
+  "traps": [
+   "hous",
+   "houce",
+   "howse"
+  ]
+ },
+ {
+  "id": "rich",
+  "word": "rich",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having a lot of money or something valuable",
+  "sentence": "The rich king lived in a huge castle.",
+  "origin": "Old English",
+  "traps": [
+   "riche",
+   "rish",
+   "rech"
+  ]
+ },
+ {
+  "id": "shift",
+  "word": "shift",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to move from one place or position to another",
+  "sentence": "He had to shift his chair to see the board.",
+  "origin": "Old English",
+  "traps": [
+   "shifte",
+   "chift",
+   "sheft"
+  ]
+ },
+ {
+  "id": "heart",
+  "word": "heart",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the organ that pumps blood through the body",
+  "sentence": "Your heart beats faster when you run.",
+  "origin": "Old English",
+  "traps": [
+   "heert",
+   "hiart",
+   "hearte"
+  ]
+ },
+ {
+  "id": "tusk",
+  "word": "tusk",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a long pointed tooth, like an elephant's",
+  "sentence": "The elephant's tusk was made of ivory.",
+  "origin": "Old English",
+  "traps": [
+   "tusc",
+   "tosk",
+   "tuske"
+  ]
+ },
+ {
+  "id": "shoot",
+  "word": "shoot",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to send something quickly toward a target",
+  "sentence": "She will shoot the ball at the basket.",
+  "origin": "Old English",
+  "traps": [
+   "choot",
+   "shut",
+   "shoote"
+  ]
+ },
+ {
+  "id": "seal",
+  "word": "seal",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a sea animal with flippers that lives in cold waters",
+  "sentence": "A seal was sunning itself on the rocks.",
+  "origin": "Old English",
+  "traps": [
+   "seale",
+   "ceal",
+   "seel"
+  ]
+ },
+ {
+  "id": "even",
+  "word": "even",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "flat and smooth, or equal",
+  "sentence": "Make sure the two piles are even.",
+  "origin": "Old English",
+  "traps": [
+   "evin",
+   "evenne",
+   "evene"
+  ]
+ },
+ {
+  "id": "dive",
+  "word": "dive",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to jump headfirst into water",
+  "sentence": "He likes to dive into the deep end of the pool.",
+  "origin": "Old English",
+  "traps": [
+   "divi",
+   "div",
+   "deve"
+  ]
+ },
+ {
+  "id": "claws",
+  "word": "claws",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "sharp curved nails on an animal's foot",
+  "sentence": "The cat scratched the post with its claws.",
+  "origin": "Old English",
+  "traps": [
+   "clewse",
+   "clawse",
+   "clews"
+  ]
+ },
+ {
+  "id": "crack",
+  "word": "crack",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a thin line where something has broken",
+  "sentence": "There's a crack in my phone screen.",
+  "origin": "Old English",
+  "traps": [
+   "cracke",
+   "crak",
+   "creck"
+  ]
+ },
+ {
+  "id": "come",
+  "word": "come",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to move toward someone or something",
+  "sentence": "Can you come to my party on Saturday?",
+  "origin": "Old English",
+  "traps": [
+   "com",
+   "comme",
+   "cume"
+  ]
+ },
+ {
+  "id": "fine",
+  "word": "fine",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "good or acceptable",
+  "sentence": "I feel fine now that I've had some rest.",
+  "origin": "Old French",
+  "traps": [
+   "finne",
+   "fin",
+   "fene"
+  ]
+ },
+ {
+  "id": "winter",
+  "word": "winter",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the coldest season of the year",
+  "sentence": "We go sledding every winter.",
+  "origin": "Old English",
+  "traps": [
+   "wintor",
+   "wintir",
+   "wenter"
+  ]
+ },
+ {
+  "id": "apple",
+  "word": "apple",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a round fruit with red, green or yellow skin",
+  "sentence": "She packed an apple in her lunch.",
+  "origin": "Old English",
+  "traps": [
+   "appl",
+   "aple",
+   "appel"
+  ]
+ },
+ {
+  "id": "sound",
+  "word": "sound",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "something that you hear",
+  "sentence": "I heard a strange sound in the attic.",
+  "origin": "Latin",
+  "traps": [
+   "sounde",
+   "sownd",
+   "suund"
+  ]
+ },
+ {
+  "id": "mossy",
+  "word": "mossy",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "covered with moss",
+  "sentence": "The mossy rocks were slippery.",
+  "origin": "Old English",
+  "traps": [
+   "mossye",
+   "mossey",
+   "mosy"
+  ]
+ },
+ {
+  "id": "yellow",
+  "word": "yellow",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "the color of a lemon or the sun",
+  "sentence": "She wore a bright yellow raincoat.",
+  "origin": "Old English",
+  "traps": [
+   "yellowe",
+   "yelow",
+   "yelluw"
+  ]
+ },
+ {
+  "id": "shine",
+  "word": "shine",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to give off or reflect light",
+  "sentence": "The stars shine brightly on a clear night.",
+  "origin": "Old English",
+  "traps": [
+   "shinne",
+   "shene",
+   "chine"
+  ]
+ },
+ {
+  "id": "chips",
+  "word": "chips",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "thin, crispy slices of fried potato",
+  "sentence": "We ate chips and salsa at the party.",
+  "origin": "Old English",
+  "traps": [
+   "ships",
+   "cheps",
+   "chipse"
+  ]
+ },
+ {
+  "id": "beans",
+  "word": "beans",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "seeds of certain plants, eaten as food",
+  "sentence": "We had rice and beans for dinner.",
+  "origin": "Old English",
+  "traps": [
+   "beanse",
+   "beens",
+   "bians"
+  ]
+ },
+ {
+  "id": "mouth",
+  "word": "mouth",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the opening in the face used for eating and speaking",
+  "sentence": "Don't talk with your mouth full.",
+  "origin": "Old English",
+  "traps": [
+   "mowth",
+   "muuth",
+   "mouthe"
+  ]
+ },
+ {
+  "id": "spray",
+  "word": "spray",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to scatter liquid in tiny drops",
+  "sentence": "Dad will spray the plants with water.",
+  "origin": "Middle Dutch",
+  "traps": [
+   "spraey",
+   "spraye",
+   "sprey"
+  ]
+ },
+ {
+  "id": "year",
+  "word": "year",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a period of twelve months",
+  "sentence": "My sister is starting school next year.",
+  "origin": "Old English",
+  "traps": [
+   "yeare",
+   "yiar",
+   "yeer"
+  ]
+ },
+ {
+  "id": "truth",
+  "word": "truth",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "what is real or actually happened",
+  "sentence": "Always tell the truth.",
+  "origin": "Old English",
+  "traps": [
+   "truthe",
+   "troth",
+   "trothe"
+  ]
+ },
+ {
+  "id": "paper",
+  "word": "paper",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "thin sheets for writing or printing on",
+  "sentence": "Write your name at the top of the paper.",
+  "origin": "Greek",
+  "traps": [
+   "papir",
+   "papper",
+   "papere"
+  ]
+ },
+ {
+  "id": "rabbit",
+  "word": "rabbit",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small furry animal with long ears",
+  "sentence": "The rabbit nibbled on a carrot.",
+  "origin": "Middle Dutch",
+  "traps": [
+   "rabbite",
+   "rabit",
+   "rebbit"
+  ]
+ },
+ {
+  "id": "feed",
+  "word": "feed",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to give food to",
+  "sentence": "It's my turn to feed the fish.",
+  "origin": "Old English",
+  "traps": [
+   "feede",
+   "fead",
+   "fied"
+  ]
+ },
+ {
+  "id": "tallest",
+  "word": "tallest",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "the most tall",
+  "sentence": "He is the tallest boy in our class.",
+  "origin": "Middle English",
+  "traps": [
+   "tallist",
+   "talleste",
+   "talest"
+  ]
+ },
+ {
+  "id": "inside",
+  "word": "inside",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in or into a room or building",
+  "sentence": "Let's go inside before it rains.",
+  "origin": "Old English",
+  "traps": [
+   "insid",
+   "insidde",
+   "insede"
+  ]
+ },
+ {
+  "id": "frozen",
+  "word": "frozen",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "turned to ice by cold",
+  "sentence": "The pond was frozen solid.",
+  "origin": "Old English",
+  "traps": [
+   "frozin",
+   "frozzen",
+   "frosen"
+  ]
+ },
+ {
+  "id": "speak",
+  "word": "speak",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to say words out loud",
+  "sentence": "Please speak clearly into the microphone.",
+  "origin": "Old English",
+  "traps": [
+   "speake",
+   "speac",
+   "speek"
+  ]
+ },
+ {
+  "id": "cliffs",
+  "word": "cliffs",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "steep, high walls of rock",
+  "sentence": "Birds nest on the cliffs above the sea.",
+  "origin": "Old English",
+  "traps": [
+   "cliffse",
+   "cleffs",
+   "clifs"
+  ]
+ },
+ {
+  "id": "whale",
+  "word": "whale",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a very large sea mammal",
+  "sentence": "We saw a whale spout water near the boat.",
+  "origin": "Old English",
+  "traps": [
+   "whalle",
+   "whal",
+   "whele"
+  ]
+ },
+ {
+  "id": "market",
+  "word": "market",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a place where people buy and sell goods",
+  "sentence": "We bought fresh peaches at the market.",
+  "origin": "Latin",
+  "traps": [
+   "marcet",
+   "markete",
+   "merket"
+  ]
+ },
+ {
+  "id": "flock",
+  "word": "flock",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a group of birds or sheep",
+  "sentence": "A flock of geese flew south.",
+  "origin": "Old English",
+  "traps": [
+   "flocc",
+   "flocke",
+   "flok"
+  ]
+ },
+ {
+  "id": "crunch",
+  "word": "crunch",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to crush food noisily with your teeth",
+  "sentence": "I love to crunch on fresh carrots.",
+  "origin": "English",
+  "traps": [
+   "crunsh",
+   "cronch",
+   "crunche"
+  ]
+ },
+ {
+  "id": "lizard",
+  "word": "lizard",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small reptile with four legs and a long tail",
+  "sentence": "A lizard sunned itself on the warm rock.",
+  "origin": "Latin",
+  "traps": [
+   "lizzard",
+   "lisard",
+   "lizerd"
+  ]
+ },
+ {
+  "id": "beware",
+  "word": "beware",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to be careful of something dangerous",
+  "sentence": "Beware of the dog!",
+  "origin": "Old English",
+  "traps": [
+   "bewar",
+   "bewarre",
+   "bewere"
+  ]
+ },
+ {
+  "id": "sparkle",
+  "word": "sparkle",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to shine with small flashes of light",
+  "sentence": "Her new shoes sparkle in the sunlight.",
+  "origin": "Middle English",
+  "traps": [
+   "sparkl",
+   "sparkel",
+   "sperkle"
+  ]
+ },
+ {
+  "id": "sweater",
+  "word": "sweater",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a warm knitted top",
+  "sentence": "Wear a sweater, it's chilly outside.",
+  "origin": "English",
+  "traps": [
+   "sweatere",
+   "sweatir",
+   "sweator"
+  ]
+ },
+ {
+  "id": "nurse",
+  "word": "nurse",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person trained to care for sick people",
+  "sentence": "The nurse took my temperature.",
+  "origin": "Latin",
+  "traps": [
+   "nurs",
+   "nurce",
+   "norse"
+  ]
+ },
+ {
+  "id": "wrong",
+  "word": "wrong",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not correct",
+  "sentence": "I got the last answer wrong.",
+  "origin": "Old Norse",
+  "traps": [
+   "wronge",
+   "wrung",
+   "wrunge"
+  ]
+ },
+ {
+  "id": "hopped",
+  "word": "hopped",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "jumped on one foot or with small jumps",
+  "sentence": "The frog hopped onto the lily pad.",
+  "origin": "Old English",
+  "traps": [
+   "hoppede",
+   "hoped",
+   "hupped"
+  ]
+ },
+ {
+  "id": "money",
+  "word": "money",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "coins and paper bills used to buy things",
+  "sentence": "I saved my money to buy a new game.",
+  "origin": "Latin",
+  "traps": [
+   "monney",
+   "moneye",
+   "muney"
+  ]
+ },
+ {
+  "id": "cabin",
+  "word": "cabin",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small, simple wooden house",
+  "sentence": "We stayed in a cabin by the lake.",
+  "origin": "Latin",
+  "traps": [
+   "cebin",
+   "cabine",
+   "caben"
+  ]
+ },
+ {
+  "id": "darkness",
+  "word": "darkness",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the state of having little or no light",
+  "sentence": "The room was in complete darkness.",
+  "origin": "Old English",
+  "traps": [
+   "darknes",
+   "darcness",
+   "derkness"
+  ]
+ },
+ {
+  "id": "always",
+  "word": "always",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "at all times; every time",
+  "sentence": "She always walks the dog after school.",
+  "origin": "Old English",
+  "traps": [
+   "alwais",
+   "alwayse",
+   "alweys"
+  ]
+ },
+ {
+  "id": "sprout",
+  "word": "sprout",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to begin to grow",
+  "sentence": "The seeds will sprout in a few days.",
+  "origin": "Old English",
+  "traps": [
+   "spruut",
+   "sproute",
+   "sprowt"
+  ]
+ },
+ {
+  "id": "carve",
+  "word": "carve",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to cut something into a shape",
+  "sentence": "We carve pumpkins every October.",
+  "origin": "Old English",
+  "traps": [
+   "carv",
+   "karve",
+   "cerve"
+  ]
+ },
+ {
+  "id": "shadows",
+  "word": "shadows",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "dark shapes made when something blocks light",
+  "sentence": "The trees cast long shadows in the evening.",
+  "origin": "Old English",
+  "traps": [
+   "chadows",
+   "shaduws",
+   "shadowse"
+  ]
+ },
+ {
+  "id": "morning",
+  "word": "morning",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the early part of the day",
+  "sentence": "I eat breakfast every morning.",
+  "origin": "Old English",
+  "traps": [
+   "morninge",
+   "morneng",
+   "murning"
+  ]
+ },
+ {
+  "id": "alive",
+  "word": "alive",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "living; not dead",
+  "sentence": "The plant is still alive even after the frost.",
+  "origin": "Old English",
+  "traps": [
+   "aliv",
+   "aleve",
+   "allive"
+  ]
+ },
+ {
+  "id": "earth",
+  "word": "earth",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the planet we live on, or soil",
+  "sentence": "We planted the seeds in the earth.",
+  "origin": "Old English",
+  "traps": [
+   "earthe",
+   "eerth",
+   "eerthe"
+  ]
+ },
+ {
+  "id": "friend",
+  "word": "friend",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person you like and trust",
+  "sentence": "My best friend lives next door.",
+  "origin": "Old English",
+  "traps": [
+   "freind",
+   "friende",
+   "freend"
+  ]
+ },
+ {
+  "id": "lovely",
+  "word": "lovely",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "beautiful or very pleasant",
+  "sentence": "What a lovely garden!",
+  "origin": "Old English",
+  "traps": [
+   "loveley",
+   "lovily",
+   "lovelly"
+  ]
+ },
+ {
+  "id": "return",
+  "word": "return",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to come or go back",
+  "sentence": "Please return the book to the library.",
+  "origin": "Old French",
+  "traps": [
+   "retorn",
+   "riturn",
+   "returne"
+  ]
+ },
+ {
+  "id": "half",
+  "word": "half",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "one of two equal parts",
+  "sentence": "I ate half of the sandwich.",
+  "origin": "Old English",
+  "traps": [
+   "halfe",
+   "helf",
+   "helfe"
+  ]
+ },
+ {
+  "id": "swift",
+  "word": "swift",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very fast",
+  "sentence": "The swift runner won the race.",
+  "origin": "Old English",
+  "traps": [
+   "swefte",
+   "swifte",
+   "sweft"
+  ]
+ },
+ {
+  "id": "grandfather",
+  "word": "grandfather",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the father of your mother or father",
+  "sentence": "My grandfather tells great stories.",
+  "origin": "English",
+  "traps": [
+   "grendfather",
+   "grandfathir",
+   "grandfathere"
+  ]
+ },
+ {
+  "id": "footprints",
+  "word": "footprints",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "marks left by feet",
+  "sentence": "We followed the footprints in the snow.",
+  "origin": "English",
+  "traps": [
+   "futprints",
+   "footprents",
+   "footprintse"
+  ]
+ },
+ {
+  "id": "fear",
+  "word": "fear",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the feeling of being afraid",
+  "sentence": "She has a fear of spiders.",
+  "origin": "Old English",
+  "traps": [
+   "feare",
+   "fiar",
+   "feer"
+  ]
+ },
+ {
+  "id": "thirsty",
+  "word": "thirsty",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "needing something to drink",
+  "sentence": "I was thirsty after the soccer game.",
+  "origin": "Old English",
+  "traps": [
+   "thirstye",
+   "thersty",
+   "thirstey"
+  ]
+ },
+ {
+  "id": "peer",
+  "word": "peer",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to look closely or with difficulty",
+  "sentence": "We had to peer through the fog to see the road.",
+  "origin": "Middle English",
+  "traps": [
+   "pear",
+   "peor",
+   "peere"
+  ]
+ },
+ {
+  "id": "gentle",
+  "word": "gentle",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "kind, soft and careful",
+  "sentence": "Be gentle with the baby chicks.",
+  "origin": "Old French",
+  "traps": [
+   "gintle",
+   "gentel",
+   "gentl"
+  ]
+ },
+ {
+  "id": "riddle",
+  "word": "riddle",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a tricky question or puzzle",
+  "sentence": "Can you solve this riddle?",
+  "origin": "Old English",
+  "traps": [
+   "reddle",
+   "riddl",
+   "riddel"
+  ]
+ },
+ {
+  "id": "voice",
+  "word": "voice",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the sound you make when you speak or sing",
+  "sentence": "She has a beautiful singing voice.",
+  "origin": "Latin",
+  "traps": [
+   "voicce",
+   "voic",
+   "voise"
+  ]
+ },
+ {
+  "id": "peach",
+  "word": "peach",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a soft, sweet, fuzzy fruit",
+  "sentence": "This peach is so juicy.",
+  "origin": "Latin",
+  "traps": [
+   "peech",
+   "peache",
+   "peash"
+  ]
+ },
+ {
+  "id": "pancake",
+  "word": "pancake",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a flat cake cooked in a pan",
+  "sentence": "I had a pancake with syrup for breakfast.",
+  "origin": "English",
+  "traps": [
+   "pancak",
+   "pencake",
+   "pancace"
+  ]
+ },
+ {
+  "id": "illness",
+  "word": "illness",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a sickness or disease",
+  "sentence": "He missed a week of school because of an illness.",
+  "origin": "Old Norse",
+  "traps": [
+   "ilness",
+   "illnesse",
+   "illniss"
+  ]
+ },
+ {
+  "id": "lead",
+  "word": "lead",
+  "level": 1,
+  "alternates": [],
+  "sayAs": "led",
+  "partOfSpeech": "noun",
+  "definition": "a soft, heavy gray metal",
+  "sentence": "Old pipes were sometimes made of lead.",
+  "origin": "Old English",
+  "traps": [
+   "leade",
+   "leed",
+   "liad"
+  ]
+ },
+ {
+  "id": "groan",
+  "word": "groan",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to make a long, low sound of pain or complaint",
+  "sentence": "The students groan when they hear about homework.",
+  "origin": "Old English",
+  "traps": [
+   "gruan",
+   "groen",
+   "groane"
+  ]
+ },
+ {
+  "id": "sloth",
+  "word": "sloth",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a slow-moving animal that hangs from trees",
+  "sentence": "The sloth hung upside down from a branch.",
+  "origin": "Old English",
+  "traps": [
+   "sluth",
+   "sluthe",
+   "slothe"
+  ]
+ },
+ {
+  "id": "knit",
+  "word": "knit",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to make cloth by looping yarn with needles",
+  "sentence": "My aunt likes to knit warm socks.",
+  "origin": "Old English",
+  "traps": [
+   "cnit",
+   "knite",
+   "knet"
+  ]
+ },
+ {
+  "id": "cloak",
+  "word": "cloak",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a loose coat without sleeves",
+  "sentence": "The wizard wore a long black cloak.",
+  "origin": "Old French",
+  "traps": [
+   "cluak",
+   "cloake",
+   "cloac"
+  ]
+ },
+ {
+  "id": "parade",
+  "word": "parade",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a line of people or floats moving through the streets",
+  "sentence": "We watched the parade on the Fourth of July.",
+  "origin": "French",
+  "traps": [
+   "parrade",
+   "parad",
+   "perade"
+  ]
+ },
+ {
+  "id": "whistle",
+  "word": "whistle",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small device that makes a high sound when you blow into it",
+  "sentence": "The coach blew the whistle to start the game.",
+  "origin": "Old English",
+  "traps": [
+   "whistl",
+   "whistel",
+   "whestle"
+  ]
+ },
+ {
+  "id": "total",
+  "word": "total",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the whole amount",
+  "sentence": "The total came to ten dollars.",
+  "origin": "Latin",
+  "traps": [
+   "totale",
+   "tottal",
+   "tutal"
+  ]
+ },
+ {
+  "id": "indoors",
+  "word": "indoors",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "inside a building",
+  "sentence": "We played games indoors because of the rain.",
+  "origin": "English",
+  "traps": [
+   "indurs",
+   "induors",
+   "indoorse"
+  ]
+ },
+ {
+  "id": "trouble",
+  "word": "trouble",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a problem or difficulty",
+  "sentence": "We had trouble finding the address.",
+  "origin": "Old French",
+  "traps": [
+   "troubel",
+   "troubl",
+   "trowble"
+  ]
+ },
+ {
+  "id": "relax",
+  "word": "relax",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to rest and become less tense",
+  "sentence": "I like to relax with a good book.",
+  "origin": "Latin",
+  "traps": [
+   "relex",
+   "relaxe",
+   "rilax"
+  ]
+ },
+ {
+  "id": "finish",
+  "word": "finish",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to come to the end of something",
+  "sentence": "Finish your homework before dinner.",
+  "origin": "Old French",
+  "traps": [
+   "finich",
+   "finishe",
+   "finnish"
+  ]
+ },
+ {
+  "id": "holiday",
+  "word": "holiday",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a special day of celebration or rest",
+  "sentence": "Thanksgiving is my favorite holiday.",
+  "origin": "Old English",
+  "traps": [
+   "holeday",
+   "holidey",
+   "huliday"
+  ]
+ },
+ {
+  "id": "safety",
+  "word": "safety",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "being safe from harm",
+  "sentence": "Wear a helmet for safety.",
+  "origin": "Old French",
+  "traps": [
+   "safetye",
+   "sefety",
+   "safetey"
+  ]
+ },
+ {
+  "id": "stout",
+  "word": "stout",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "thick, sturdy or a little heavy",
+  "sentence": "The stout old tree survived the storm.",
+  "origin": "Old French",
+  "traps": [
+   "stowt",
+   "stuut",
+   "stoute"
+  ]
+ },
+ {
+  "id": "spiders",
+  "word": "spiders",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small creatures with eight legs that spin webs",
+  "sentence": "Spiders spun webs in the corner of the garage.",
+  "origin": "Old English",
+  "traps": [
+   "spiderse",
+   "spidders",
+   "spidirs"
+  ]
+ },
+ {
+  "id": "entire",
+  "word": "entire",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "whole; complete",
+  "sentence": "He ate the entire pizza by himself.",
+  "origin": "Old French",
+  "traps": [
+   "entere",
+   "entirre",
+   "entir"
+  ]
+ },
+ {
+  "id": "library",
+  "word": "library",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a place where books are kept to read or borrow",
+  "sentence": "I borrowed three books from the library.",
+  "origin": "Latin",
+  "traps": [
+   "librery",
+   "librarey",
+   "lebrary"
+  ]
+ },
+ {
+  "id": "guide",
+  "word": "guide",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person who shows the way",
+  "sentence": "Our guide led us through the museum.",
+  "origin": "Old French",
+  "traps": [
+   "guid",
+   "goide",
+   "guidde"
+  ]
+ },
+ {
+  "id": "hospital",
+  "word": "hospital",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a place where sick or hurt people are treated",
+  "sentence": "She was born in this hospital.",
+  "origin": "Latin",
+  "traps": [
+   "huspital",
+   "hospitale",
+   "hospitel"
+  ]
+ },
+ {
+  "id": "mustard",
+  "word": "mustard",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a yellow, spicy sauce for food",
+  "sentence": "I like mustard on my hot dog.",
+  "origin": "Old French",
+  "traps": [
+   "musterd",
+   "mostard",
+   "mustarde"
+  ]
+ },
+ {
+  "id": "company",
+  "word": "company",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a business, or being with other people",
+  "sentence": "My mom works for a big company.",
+  "origin": "Old French",
+  "traps": [
+   "compeny",
+   "cumpany",
+   "companny"
+  ]
+ },
+ {
+  "id": "ginger",
+  "word": "ginger",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a spicy root used in cooking",
+  "sentence": "Ginger cookies are my favorite.",
+  "origin": "Greek",
+  "traps": [
+   "gingere",
+   "gingor",
+   "gingir"
+  ]
+ },
+ {
+  "id": "narrow",
+  "word": "narrow",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not wide",
+  "sentence": "The path was too narrow for two bikes.",
+  "origin": "Old English",
+  "traps": [
+   "nerrow",
+   "narrowe",
+   "narow"
+  ]
+ },
+ {
+  "id": "medium",
+  "word": "medium",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "in the middle; not big or small",
+  "sentence": "I'd like a medium drink, please.",
+  "origin": "Latin",
+  "traps": [
+   "meddium",
+   "mediume",
+   "midium"
+  ]
+ },
+ {
+  "id": "pennies",
+  "word": "pennies",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "coins worth one cent each",
+  "sentence": "I found three pennies under the couch.",
+  "origin": "Old English",
+  "traps": [
+   "penneis",
+   "penies",
+   "pinnies"
+  ]
+ },
+ {
+  "id": "hiking",
+  "word": "hiking",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "taking long walks in nature",
+  "sentence": "We went hiking in the mountains.",
+  "origin": "English",
+  "traps": [
+   "hikinge",
+   "hicing",
+   "heking"
+  ]
+ },
+ {
+  "id": "foolish",
+  "word": "foolish",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not wise; silly",
+  "sentence": "It was foolish to go out without a coat.",
+  "origin": "Old French",
+  "traps": [
+   "foolesh",
+   "foolishe",
+   "fulish"
+  ]
+ },
+ {
+  "id": "afraid",
+  "word": "afraid",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "feeling fear",
+  "sentence": "My dog is afraid of thunder.",
+  "origin": "Old French",
+  "traps": [
+   "afreid",
+   "afraide",
+   "afrayd"
+  ]
+ },
+ {
+  "id": "remember",
+  "word": "remember",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to keep something in your mind",
+  "sentence": "Remember to bring your lunch.",
+  "origin": "Old French",
+  "traps": [
+   "remembere",
+   "remembor",
+   "remmember"
+  ]
+ },
+ {
+  "id": "result",
+  "word": "result",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "what happens because of something else",
+  "sentence": "The result of the game was a tie.",
+  "origin": "Latin",
+  "traps": [
+   "resulte",
+   "risult",
+   "resolt"
+  ]
+ },
+ {
+  "id": "charming",
+  "word": "charming",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very pleasant and delightful",
+  "sentence": "They live in a charming little town.",
+  "origin": "Old French",
+  "traps": [
+   "charminge",
+   "cherming",
+   "charmeng"
+  ]
+ },
+ {
+  "id": "source",
+  "word": "source",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "where something comes from",
+  "sentence": "The sun is a source of energy.",
+  "origin": "Old French",
+  "traps": [
+   "sowrce",
+   "sourc",
+   "sourse"
+  ]
+ },
+ {
+  "id": "pearls",
+  "word": "pearls",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "smooth, round gems made inside oysters",
+  "sentence": "Her necklace was made of pearls.",
+  "origin": "Latin",
+  "traps": [
+   "piarls",
+   "pearlse",
+   "peerls"
+  ]
+ },
+ {
+  "id": "tangy",
+  "word": "tangy",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having a sharp, strong taste",
+  "sentence": "Lemonade is sweet and tangy.",
+  "origin": "English",
+  "traps": [
+   "tangye",
+   "tengy",
+   "tangey"
+  ]
+ },
+ {
+  "id": "beasts",
+  "word": "beasts",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "large or wild animals",
+  "sentence": "The forest was full of wild beasts.",
+  "origin": "Latin",
+  "traps": [
+   "biasts",
+   "beastse",
+   "beests"
+  ]
+ },
+ {
+  "id": "shivering",
+  "word": "shivering",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "shaking because of cold or fear",
+  "sentence": "We were shivering at the bus stop.",
+  "origin": "Middle English",
+  "traps": [
+   "shevering",
+   "shiverring",
+   "chivering"
+  ]
+ },
+ {
+  "id": "barge",
+  "word": "barge",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a long, flat boat for carrying goods",
+  "sentence": "A barge carried coal down the river.",
+  "origin": "Old French",
+  "traps": [
+   "berge",
+   "bargi",
+   "barg"
+  ]
+ },
+ {
+  "id": "grumpily",
+  "word": "grumpily",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a bad-tempered way",
+  "sentence": "He answered grumpily when we woke him up.",
+  "origin": "English",
+  "traps": [
+   "grumpely",
+   "grumpilly",
+   "grumpilye"
+  ]
+ },
+ {
+  "id": "smoothly",
+  "word": "smoothly",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "without problems or bumps",
+  "sentence": "The plane landed smoothly.",
+  "origin": "Old English",
+  "traps": [
+   "smoothley",
+   "smoothlye",
+   "smuthly"
+  ]
+ },
+ {
+  "id": "cottage",
+  "word": "cottage",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small, cozy house, often in the country",
+  "sentence": "They rented a cottage by the sea.",
+  "origin": "Old French",
+  "traps": [
+   "cottag",
+   "kottage",
+   "cottege"
+  ]
+ },
+ {
+  "id": "humble",
+  "word": "humble",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not proud; modest",
+  "sentence": "She stayed humble even after winning.",
+  "origin": "Latin",
+  "traps": [
+   "humbl",
+   "homble",
+   "humbel"
+  ]
+ },
+ {
+  "id": "seventy",
+  "word": "seventy",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the number 70",
+  "sentence": "My grandmother just turned seventy.",
+  "origin": "Old English",
+  "traps": [
+   "seventye",
+   "seventey",
+   "siventy"
+  ]
+ },
+ {
+  "id": "dangle",
+  "word": "dangle",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to hang loosely and swing",
+  "sentence": "My feet dangle when I sit on the tall stool.",
+  "origin": "Scandinavian",
+  "traps": [
+   "dengle",
+   "dangel",
+   "dangl"
+  ]
+ },
+ {
+  "id": "distance",
+  "word": "distance",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "how far apart two places are",
+  "sentence": "What is the distance from here to school?",
+  "origin": "Latin",
+  "traps": [
+   "distanse",
+   "distanc",
+   "distence"
+  ]
+ },
+ {
+  "id": "breeze",
+  "word": "breeze",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a light, gentle wind",
+  "sentence": "A cool breeze came off the ocean.",
+  "origin": "Spanish",
+  "traps": [
+   "breaze",
+   "breez",
+   "breezze"
+  ]
+ },
+ {
+  "id": "soared",
+  "word": "soared",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "flew high in the air",
+  "sentence": "The eagle soared above the mountains.",
+  "origin": "Old French",
+  "traps": [
+   "soarred",
+   "soarede",
+   "soarid"
+  ]
+ },
+ {
+  "id": "frazzled",
+  "word": "frazzled",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very tired and stressed",
+  "sentence": "Mom was frazzled after the long day.",
+  "origin": "English",
+  "traps": [
+   "frazzlid",
+   "frazled",
+   "fraszled"
+  ]
+ },
+ {
+  "id": "bamboo",
+  "word": "bamboo",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a tall tropical grass with hollow, woody stems",
+  "sentence": "Pandas love to eat bamboo.",
+  "origin": "Malay",
+  "traps": [
+   "bambu",
+   "bemboo",
+   "bambooe"
+  ]
+ },
+ {
+  "id": "buttons",
+  "word": "buttons",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small discs used to fasten clothes, or keys you press",
+  "sentence": "My coat has four big buttons.",
+  "origin": "Old French",
+  "traps": [
+   "buttuns",
+   "buttonse",
+   "butons"
+  ]
+ },
+ {
+  "id": "cuddle",
+  "word": "cuddle",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to hold someone close in your arms",
+  "sentence": "I like to cuddle with my puppy.",
+  "origin": "English",
+  "traps": [
+   "kuddle",
+   "cudle",
+   "cuddl"
+  ]
+ },
+ {
+  "id": "puffy",
+  "word": "puffy",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "swollen or soft and round",
+  "sentence": "Her eyes were puffy after crying.",
+  "origin": "English",
+  "traps": [
+   "puffey",
+   "pufy",
+   "poffy"
+  ]
+ },
+ {
+  "id": "tiptoed",
+  "word": "tiptoed",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "walked quietly on the tips of the toes",
+  "sentence": "We tiptoed past the sleeping baby.",
+  "origin": "English",
+  "traps": [
+   "teptoed",
+   "tiptued",
+   "tiptoede"
+  ]
+ },
+ {
+  "id": "clever",
+  "word": "clever",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "quick to learn and understand; smart",
+  "sentence": "The clever fox found a way into the henhouse.",
+  "origin": "English",
+  "traps": [
+   "cliver",
+   "clevor",
+   "clevere"
+  ]
+ },
+ {
+  "id": "basement",
+  "word": "basement",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a room or floor below ground level",
+  "sentence": "We store old toys in the basement.",
+  "origin": "English",
+  "traps": [
+   "basemente",
+   "bacement",
+   "basiment"
+  ]
+ },
+ {
+  "id": "burlap",
+  "word": "burlap",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a rough, heavy cloth made from plant fibers",
+  "sentence": "The potatoes came in a burlap sack.",
+  "origin": "English",
+  "traps": [
+   "burlape",
+   "burlep",
+   "borlap"
+  ]
+ },
+ {
+  "id": "wetlands",
+  "word": "wetlands",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "land that is covered with shallow water, like a marsh",
+  "sentence": "Frogs and herons live in the wetlands.",
+  "origin": "English",
+  "traps": [
+   "witlands",
+   "wetlends",
+   "wetlandse"
+  ]
+ },
+ {
+  "id": "invite",
+  "word": "invite",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to ask someone to come to an event",
+  "sentence": "I want to invite the whole class to my party.",
+  "origin": "Latin",
+  "traps": [
+   "invete",
+   "invitte",
+   "invit"
+  ]
+ },
+ {
+  "id": "butterflies",
+  "word": "butterflies",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "insects with large, colorful wings",
+  "sentence": "Butterflies landed on the purple flowers.",
+  "origin": "Old English",
+  "traps": [
+   "botterflies",
+   "butterfleis",
+   "buttirflies"
+  ]
+ },
+ {
+  "id": "kelp",
+  "word": "kelp",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large brown seaweed",
+  "sentence": "Sea otters wrap themselves in kelp.",
+  "origin": "Middle English",
+  "traps": [
+   "kelpe",
+   "celp",
+   "kilp"
+  ]
+ },
+ {
+  "id": "property",
+  "word": "property",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "something owned, such as land or a building",
+  "sentence": "The fence marks the edge of our property.",
+  "origin": "Latin",
+  "traps": [
+   "propperty",
+   "propertye",
+   "pruperty"
+  ]
+ },
+ {
+  "id": "carefully",
+  "word": "carefully",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "with close attention, to avoid mistakes",
+  "sentence": "She carefully carried the full glass.",
+  "origin": "Old English",
+  "traps": [
+   "carefuly",
+   "carefolly",
+   "cerefully"
+  ]
+ },
+ {
+  "id": "sniffling",
+  "word": "sniffling",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "breathing in noisily through the nose, often from a cold",
+  "sentence": "He was sniffling all through class.",
+  "origin": "English",
+  "traps": [
+   "sneffling",
+   "snifling",
+   "snifflinge"
+  ]
+ },
+ {
+  "id": "beneath",
+  "word": "beneath",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "preposition",
+  "definition": "under; below",
+  "sentence": "The cat slept beneath the table.",
+  "origin": "Old English",
+  "traps": [
+   "benneath",
+   "bineath",
+   "beneeth"
+  ]
+ },
+ {
+  "id": "tractor",
+  "word": "tractor",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a powerful vehicle used on farms",
+  "sentence": "The farmer drove the tractor across the field.",
+  "origin": "Latin",
+  "traps": [
+   "tracter",
+   "tractur",
+   "trector"
+  ]
+ },
+ {
+  "id": "permit",
+  "word": "permit",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an official paper that allows you to do something",
+  "sentence": "You need a permit to fish in this lake.",
+  "origin": "Latin",
+  "traps": [
+   "permite",
+   "permet",
+   "pirmit"
+  ]
+ },
+ {
+  "id": "awning",
+  "word": "awning",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a cloth cover that gives shade over a window or door",
+  "sentence": "We waited under the awning until the rain stopped.",
+  "origin": "English",
+  "traps": [
+   "awneng",
+   "awnenge",
+   "awninge"
+  ]
+ },
+ {
+  "id": "fickle",
+  "word": "fickle",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "changing your mind often",
+  "sentence": "The weather in spring is fickle.",
+  "origin": "Old English",
+  "traps": [
+   "fikle",
+   "fickl",
+   "feckle"
+  ]
+ },
+ {
+  "id": "relief",
+  "word": "relief",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the good feeling when worry or pain goes away",
+  "sentence": "It was a relief to find my lost wallet.",
+  "origin": "Old French",
+  "traps": [
+   "rellief",
+   "rilief",
+   "reliefe"
+  ]
+ },
+ {
+  "id": "lunar",
+  "word": "lunar",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with the moon",
+  "sentence": "We watched the lunar eclipse last night.",
+  "origin": "Latin",
+  "traps": [
+   "lonar",
+   "lunare",
+   "luner"
+  ]
+ },
+ {
+  "id": "boycotting",
+  "word": "boycotting",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "refusing to buy or use something as a protest",
+  "sentence": "The students are boycotting the cafeteria's new menu.",
+  "origin": "English (from a person's name)",
+  "traps": [
+   "buycotting",
+   "boycottinge",
+   "boycotteng"
+  ]
+ },
+ {
+  "id": "molten",
+  "word": "molten",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "melted by great heat",
+  "sentence": "Molten lava flowed down the volcano.",
+  "origin": "Old English",
+  "traps": [
+   "moltin",
+   "multen",
+   "moltene"
+  ]
+ },
+ {
+  "id": "elite",
+  "word": "elite",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "the best of a group",
+  "sentence": "Only elite athletes compete in the Olympics.",
+  "origin": "French",
+  "traps": [
+   "elit",
+   "elete",
+   "ellite"
+  ]
+ },
+ {
+  "id": "woven",
+  "word": "woven",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "made by crossing threads over and under",
+  "sentence": "She carried a woven basket.",
+  "origin": "Old English",
+  "traps": [
+   "wovin",
+   "wuven",
+   "wovene"
+  ]
+ },
+ {
+  "id": "proclaim",
+  "word": "proclaim",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to announce publicly and proudly",
+  "sentence": "The mayor will proclaim Friday a holiday.",
+  "origin": "Latin",
+  "traps": [
+   "proclaime",
+   "proclaym",
+   "pruclaim"
+  ]
+ },
+ {
+  "id": "thimble",
+  "word": "thimble",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small cap worn on the finger when sewing",
+  "sentence": "Grandma uses a silver thimble to push the needle.",
+  "origin": "Old English",
+  "traps": [
+   "thimbel",
+   "thimbl",
+   "themble"
+  ]
+ },
+ {
+  "id": "custody",
+  "word": "custody",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the right or duty to take care of someone or something",
+  "sentence": "The lost dog is in the custody of the animal shelter.",
+  "origin": "Latin",
+  "traps": [
+   "custudy",
+   "costody",
+   "custoddy"
+  ]
+ },
+ {
+  "id": "granola",
+  "word": "granola",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a breakfast food of toasted oats, nuts and dried fruit",
+  "sentence": "I eat granola with yogurt.",
+  "origin": "English",
+  "traps": [
+   "granula",
+   "grenola",
+   "granolae"
+  ]
+ },
+ {
+  "id": "warrior",
+  "word": "warrior",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a brave fighter",
+  "sentence": "The warrior defended the castle.",
+  "origin": "Old French",
+  "traps": [
+   "warrier",
+   "warior",
+   "werrior"
+  ]
+ },
+ {
+  "id": "rigid",
+  "word": "rigid",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "stiff and not able to bend",
+  "sentence": "The board was too rigid to bend.",
+  "origin": "Latin",
+  "traps": [
+   "regid",
+   "riggid",
+   "rigide"
+  ]
+ },
+ {
+  "id": "fierce",
+  "word": "fierce",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "wild, strong and scary",
+  "sentence": "The fierce lion roared.",
+  "origin": "Old French",
+  "traps": [
+   "fierse",
+   "feirce",
+   "fierc"
+  ]
+ },
+ {
+  "id": "laughter",
+  "word": "laughter",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the sound of laughing",
+  "sentence": "The room filled with laughter.",
+  "origin": "Old English",
+  "traps": [
+   "laughtere",
+   "laughtor",
+   "laughtir"
+  ]
+ },
+ {
+  "id": "salary",
+  "word": "salary",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "money someone is paid regularly for their job",
+  "sentence": "Her new job has a good salary.",
+  "origin": "Latin",
+  "traps": [
+   "selary",
+   "salarye",
+   "salarey"
+  ]
+ },
+ {
+  "id": "disappear",
+  "word": "disappear",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to go out of sight",
+  "sentence": "The magician made the coin disappear.",
+  "origin": "English",
+  "traps": [
+   "disappeare",
+   "diseppear",
+   "disappeer"
+  ]
+ },
+ {
+  "id": "hurdler",
+  "word": "hurdler",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a runner who jumps over barriers in a race",
+  "sentence": "The hurdler cleared every barrier.",
+  "origin": "Old English",
+  "traps": [
+   "hordler",
+   "hurdlir",
+   "hurdlere"
+  ]
+ },
+ {
+  "id": "lounge",
+  "word": "lounge",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a comfortable room for relaxing",
+  "sentence": "We waited in the hotel lounge.",
+  "origin": "English",
+  "traps": [
+   "loung",
+   "lownge",
+   "luunge"
+  ]
+ },
+ {
+  "id": "jovial",
+  "word": "jovial",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "cheerful and friendly",
+  "sentence": "The jovial man told jokes all evening.",
+  "origin": "Latin",
+  "traps": [
+   "joveal",
+   "joviale",
+   "juvial"
+  ]
+ },
+ {
+  "id": "inferior",
+  "word": "inferior",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "lower in quality or rank",
+  "sentence": "This cheap glue is inferior to the brand we usually buy.",
+  "origin": "Latin",
+  "traps": [
+   "infirior",
+   "inferiore",
+   "inferier"
+  ]
+ },
+ {
+  "id": "december",
+  "word": "December",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the twelfth month of the year",
+  "sentence": "My birthday is in December.",
+  "origin": "Latin",
+  "traps": [
+   "Dicember",
+   "Decembor",
+   "Desember"
+  ]
+ },
+ {
+  "id": "duration",
+  "word": "duration",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "how long something lasts",
+  "sentence": "We stayed inside for the duration of the storm.",
+  "origin": "Latin",
+  "traps": [
+   "duretion",
+   "durration",
+   "duratione"
+  ]
+ },
+ {
+  "id": "dictionary",
+  "word": "dictionary",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a book that lists words and their meanings",
+  "sentence": "Look up the word in the dictionary.",
+  "origin": "Latin",
+  "traps": [
+   "dictionnary",
+   "dictionarye",
+   "dictionery"
+  ]
+ },
+ {
+  "id": "business",
+  "word": "business",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a company, or the work of buying and selling",
+  "sentence": "Her parents run a bakery business.",
+  "origin": "Old English",
+  "traps": [
+   "businness",
+   "busines",
+   "businesse"
+  ]
+ },
+ {
+  "id": "reinstate",
+  "word": "reinstate",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to put someone back in a position they had before",
+  "sentence": "The team will reinstate the player after his injury heals.",
+  "origin": "Latin",
+  "traps": [
+   "reinstatte",
+   "reinstete",
+   "reinstat"
+  ]
+ },
+ {
+  "id": "examine",
+  "word": "examine",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to look at something closely and carefully",
+  "sentence": "The doctor will examine your throat.",
+  "origin": "Latin",
+  "traps": [
+   "exammine",
+   "eksamine",
+   "exemine"
+  ]
+ },
+ {
+  "id": "versus",
+  "word": "versus",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "preposition",
+  "definition": "against, as in a game or contest",
+  "sentence": "Tonight's game is Eagles versus Tigers.",
+  "origin": "Latin",
+  "traps": [
+   "versuse",
+   "virsus",
+   "versos"
+  ]
+ },
+ {
+  "id": "lullaby",
+  "word": "lullaby",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a soft song sung to help a baby sleep",
+  "sentence": "Mom sang a lullaby to my little sister.",
+  "origin": "English",
+  "traps": [
+   "lullabey",
+   "lullabye",
+   "lulleby"
+  ]
+ },
+ {
+  "id": "opposite",
+  "word": "opposite",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "completely different, or on the other side",
+  "sentence": "Hot is the opposite of cold.",
+  "origin": "Latin",
+  "traps": [
+   "opposete",
+   "oppusite",
+   "oposite"
+  ]
+ },
+ {
+  "id": "tissues",
+  "word": "tissues",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "soft, thin papers for blowing your nose",
+  "sentence": "Pass me the tissues, please.",
+  "origin": "Old French",
+  "traps": [
+   "tisues",
+   "tissuese",
+   "tessues"
+  ]
+ },
+ {
+  "id": "marlin",
+  "word": "marlin",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large ocean fish with a long pointed snout",
+  "sentence": "The fisherman caught a huge marlin.",
+  "origin": "English",
+  "traps": [
+   "marline",
+   "marlen",
+   "merlin"
+  ]
+ },
+ {
+  "id": "halloween",
+  "word": "Halloween",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the holiday on October 31 when people dress in costumes",
+  "sentence": "We went trick-or-treating on Halloween.",
+  "origin": "Scottish",
+  "traps": [
+   "Hallowean",
+   "Halluween",
+   "Halloweene"
+  ]
+ },
+ {
+  "id": "compliment",
+  "word": "compliment",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "something nice said to praise someone",
+  "sentence": "She gave me a compliment on my drawing.",
+  "origin": "French",
+  "traps": [
+   "complimant",
+   "complimment",
+   "complimente"
+  ]
+ },
+ {
+  "id": "compromise",
+  "word": "compromise",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an agreement where each side gives up something",
+  "sentence": "We made a compromise and shared the last cookie.",
+  "origin": "Latin",
+  "traps": [
+   "compromis",
+   "compromice",
+   "kompromise"
+  ]
+ },
+ {
+  "id": "incident",
+  "word": "incident",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an event or happening, often an unusual one",
+  "sentence": "The teacher reported the incident on the playground.",
+  "origin": "Latin",
+  "traps": [
+   "incidant",
+   "incidente",
+   "insident"
+  ]
+ },
+ {
+  "id": "japanese",
+  "word": "Japanese",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "from or having to do with Japan",
+  "sentence": "We ate at a Japanese restaurant.",
+  "origin": "English (from Japan)",
+  "traps": [
+   "Japanes",
+   "Japanise",
+   "Jappanese"
+  ]
+ },
+ {
+  "id": "investment",
+  "word": "investment",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "money or time put into something to get more back later",
+  "sentence": "Buying a good bike was a smart investment.",
+  "origin": "Latin",
+  "traps": [
+   "invistment",
+   "investmant",
+   "investmente"
+  ]
+ },
+ {
+  "id": "bifocals",
+  "word": "bifocals",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "glasses with lenses for both near and far seeing",
+  "sentence": "My grandpa wears bifocals to read.",
+  "origin": "Latin",
+  "traps": [
+   "bifocels",
+   "bifucals",
+   "biffocals"
+  ]
+ },
+ {
+  "id": "cutlery",
+  "word": "cutlery",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "knives, forks and spoons",
+  "sentence": "Please set the cutlery on the table.",
+  "origin": "Old French",
+  "traps": [
+   "cotlery",
+   "cutlerry",
+   "cutlerey"
+  ]
+ },
+ {
+  "id": "chisel",
+  "word": "chisel",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a tool with a sharp flat edge for cutting wood or stone",
+  "sentence": "The artist used a chisel to shape the statue.",
+  "origin": "Old French",
+  "traps": [
+   "chesel",
+   "chisele",
+   "shisel"
+  ]
+ },
+ {
+  "id": "fundraiser",
+  "word": "fundraiser",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an event held to raise money for a cause",
+  "sentence": "Our school had a bake sale fundraiser.",
+  "origin": "English",
+  "traps": [
+   "fundraisor",
+   "fundraisere",
+   "fundraicer"
+  ]
+ },
+ {
+  "id": "geologist",
+  "word": "geologist",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a scientist who studies rocks and the earth",
+  "sentence": "The geologist studied the layers of rock.",
+  "origin": "Greek",
+  "traps": [
+   "geollogist",
+   "geolugist",
+   "geologest"
+  ]
+ },
+ {
+  "id": "bellowed",
+  "word": "bellowed",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "shouted in a deep, loud voice",
+  "sentence": "The coach bellowed at us to run faster.",
+  "origin": "Old English",
+  "traps": [
+   "belluwed",
+   "billowed",
+   "bellowede"
+  ]
+ },
+ {
+  "id": "organism",
+  "word": "organism",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a living thing",
+  "sentence": "A bacterium is a tiny organism.",
+  "origin": "Greek",
+  "traps": [
+   "organisme",
+   "organnism",
+   "orgenism"
+  ]
+ },
+ {
+  "id": "quail",
+  "word": "quail",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small, plump bird",
+  "sentence": "A quail ran across the path.",
+  "origin": "Old French",
+  "traps": [
+   "quaile",
+   "quayl",
+   "kwail"
+  ]
+ },
+ {
+  "id": "atmosphere",
+  "word": "atmosphere",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the layer of air around the earth, or the mood of a place",
+  "sentence": "The party had a cheerful atmosphere.",
+  "origin": "Greek",
+  "traps": [
+   "atmosphire",
+   "atmospherre",
+   "atmospher"
+  ]
+ },
+ {
+  "id": "disappointment",
+  "word": "disappointment",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the sad feeling when something doesn't turn out as hoped",
+  "sentence": "Losing the game was a big disappointment.",
+  "origin": "French",
+  "traps": [
+   "disapointment",
+   "disappointmant",
+   "disappointmente"
+  ]
+ },
+ {
+  "id": "truant",
+  "word": "truant",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a student who stays away from school without permission",
+  "sentence": "The truant was caught at the mall.",
+  "origin": "Old French",
+  "traps": [
+   "truante",
+   "troant",
+   "truent"
+  ]
+ },
+ {
+  "id": "pamphlet",
+  "word": "pamphlet",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small booklet with information",
+  "sentence": "The nurse gave us a pamphlet about healthy eating.",
+  "origin": "Latin",
+  "traps": [
+   "pamphlit",
+   "pamphlete",
+   "pamflet"
+  ]
+ },
+ {
+  "id": "helium",
+  "word": "helium",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a very light gas used to fill balloons",
+  "sentence": "The balloons were filled with helium.",
+  "origin": "Greek",
+  "traps": [
+   "hilium",
+   "hellium",
+   "heliume"
+  ]
+ },
+ {
+  "id": "suggested",
+  "word": "suggested",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "offered an idea",
+  "sentence": "My friend suggested we go to the park.",
+  "origin": "Latin",
+  "traps": [
+   "sugested",
+   "soggested",
+   "suggisted"
+  ]
+ },
+ {
+  "id": "chimpanzees",
+  "word": "chimpanzees",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "intelligent African apes",
+  "sentence": "Chimpanzees use sticks as tools.",
+  "origin": "Bantu",
+  "traps": [
+   "chimpanzeese",
+   "shimpanzees",
+   "chimpanzeas"
+  ]
+ },
+ {
+  "id": "desperate",
+  "word": "desperate",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "feeling hopeless and willing to try anything",
+  "sentence": "The desperate puppy scratched at the door.",
+  "origin": "Latin",
+  "traps": [
+   "disperate",
+   "desperat",
+   "desperrate"
+  ]
+ },
+ {
+  "id": "annoyance",
+  "word": "annoyance",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the feeling of being bothered",
+  "sentence": "The buzzing fly was an annoyance.",
+  "origin": "Old French",
+  "traps": [
+   "annoyanse",
+   "anoyance",
+   "annoyanc"
+  ]
+ },
+ {
+  "id": "interruption",
+  "word": "interruption",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "something that stops an activity for a while",
+  "sentence": "Sorry for the interruption.",
+  "origin": "Latin",
+  "traps": [
+   "interroption",
+   "interrupsion",
+   "intirruption"
+  ]
+ },
+ {
+  "id": "concentrate",
+  "word": "concentrate",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to focus all your attention on something",
+  "sentence": "I can't concentrate with the TV on.",
+  "origin": "Latin",
+  "traps": [
+   "concentratte",
+   "concentrat",
+   "consentrate"
+  ]
+ },
+ {
+  "id": "pinata",
+  "word": "piñata",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a decorated container filled with candy that is broken at parties",
+  "sentence": "We took turns hitting the piñata.",
+  "origin": "Spanish",
+  "traps": [
+   "piñeta",
+   "peñata",
+   "piñatae"
+  ]
+ },
+ {
+  "id": "territory",
+  "word": "territory",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an area of land that belongs to someone",
+  "sentence": "The wolves defended their territory.",
+  "origin": "Latin",
+  "traps": [
+   "territury",
+   "teritory",
+   "territtory"
+  ]
+ },
+ {
+  "id": "stragglers",
+  "word": "stragglers",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "people who fall behind the group",
+  "sentence": "The guide waited for the stragglers to catch up.",
+  "origin": "English",
+  "traps": [
+   "stragglerse",
+   "straglers",
+   "stregglers"
+  ]
+ },
+ {
+  "id": "albino",
+  "word": "albino",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person or animal with very pale skin and hair, born without normal coloring",
+  "sentence": "The zoo has an albino alligator.",
+  "origin": "Portuguese",
+  "traps": [
+   "albinoe",
+   "albeno",
+   "albinno"
+  ]
+ },
+ {
+  "id": "ridiculous",
+  "word": "ridiculous",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very silly or unreasonable",
+  "sentence": "That hat looks ridiculous.",
+  "origin": "Latin",
+  "traps": [
+   "ridiculious",
+   "ridiculus",
+   "riddiculous"
+  ]
+ },
+ {
+  "id": "monorail",
+  "word": "monorail",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a train that runs on a single rail",
+  "sentence": "We rode the monorail at the theme park.",
+  "origin": "Greek + Latin",
+  "traps": [
+   "monorayl",
+   "monoraile",
+   "monnorail"
+  ]
+ },
+ {
+  "id": "exploratory",
+  "word": "exploratory",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "done to find out more about something",
+  "sentence": "The scientists went on an exploratory trip to the cave.",
+  "origin": "Latin",
+  "traps": [
+   "explorratory",
+   "exploratorey",
+   "exploratorye"
+  ]
+ },
+ {
+  "id": "indigo",
+  "word": "indigo",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a deep blue-purple color",
+  "sentence": "The sky turned indigo after sunset.",
+  "origin": "Greek",
+  "traps": [
+   "indego",
+   "indiggo",
+   "indigoe"
+  ]
+ },
+ {
+  "id": "bratwurst",
+  "word": "bratwurst",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a kind of German sausage",
+  "sentence": "We grilled bratwurst at the picnic.",
+  "origin": "German",
+  "traps": [
+   "bretwurst",
+   "bratworst",
+   "bratwurste"
+  ]
+ },
+ {
+  "id": "alphabetical",
+  "word": "alphabetical",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "arranged in the order of the letters of the alphabet",
+  "sentence": "Put the names in alphabetical order.",
+  "origin": "Greek",
+  "traps": [
+   "alphebetical",
+   "alphabbetical",
+   "alfabetical"
+  ]
+ },
+ {
+  "id": "integrity",
+  "word": "integrity",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "being honest and having strong morals",
+  "sentence": "She showed integrity by returning the lost money.",
+  "origin": "Latin",
+  "traps": [
+   "integritey",
+   "integrety",
+   "integritty"
+  ]
+ },
+ {
+  "id": "oregon",
+  "word": "Oregon",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a state in the northwestern United States",
+  "sentence": "My cousins live in Oregon.",
+  "origin": "uncertain (place name)",
+  "traps": [
+   "Oregone",
+   "Orregon",
+   "Oregun"
+  ]
+ },
+ {
+  "id": "rebuttal",
+  "word": "rebuttal",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an answer that argues against something",
+  "sentence": "The debater gave a strong rebuttal.",
+  "origin": "Old French",
+  "traps": [
+   "rebuttel",
+   "rebottal",
+   "rebutal"
+  ]
+ },
+ {
+  "id": "prejudice",
+  "word": "prejudice",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an unfair opinion formed without knowing the facts",
+  "sentence": "It is wrong to judge people with prejudice.",
+  "origin": "Latin",
+  "traps": [
+   "prejuddice",
+   "prejudic",
+   "prejudise"
+  ]
+ },
+ {
+  "id": "solidarity",
+  "word": "solidarity",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "standing together and supporting each other",
+  "sentence": "The workers showed solidarity during the strike.",
+  "origin": "French",
+  "traps": [
+   "soledarity",
+   "soliderity",
+   "sulidarity"
+  ]
+ },
+ {
+  "id": "calico",
+  "word": "calico",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having patches of white, black and orange, like a cat's coat",
+  "sentence": "Our calico cat has three colors.",
+  "origin": "Indian (from Calicut)",
+  "traps": [
+   "calicoe",
+   "caleco",
+   "callico"
+  ]
+ },
+ {
+  "id": "sputnik",
+  "word": "sputnik",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the first man-made satellite, launched by the Soviet Union in 1957",
+  "sentence": "The launch of Sputnik began the space race.",
+  "origin": "Russian",
+  "traps": [
+   "spotnik",
+   "sputnek",
+   "sputnic"
+  ]
+ },
+ {
+  "id": "cartridge",
+  "word": "cartridge",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small case holding ink or film that fits into a machine",
+  "sentence": "The printer needs a new ink cartridge.",
+  "origin": "French",
+  "traps": [
+   "cartredge",
+   "kartridge",
+   "cartridg"
+  ]
+ },
+ {
+  "id": "segregation",
+  "word": "segregation",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "keeping people apart, especially by race",
+  "sentence": "Rosa Parks fought against segregation.",
+  "origin": "Latin",
+  "traps": [
+   "cegregation",
+   "sigregation",
+   "segregetion"
+  ]
+ },
+ {
+  "id": "tortillas",
+  "word": "tortillas",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "thin, round flatbreads made from corn or flour",
+  "sentence": "We wrapped the beans in warm tortillas.",
+  "origin": "Spanish",
+  "traps": [
+   "tortillase",
+   "tortilles",
+   "tortilas"
+  ]
+ },
+ {
+  "id": "civilian",
+  "word": "civilian",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person who is not in the military",
+  "sentence": "The soldier helped a civilian cross the bridge.",
+  "origin": "Latin",
+  "traps": [
+   "civillian",
+   "cevilian",
+   "sivilian"
+  ]
+ },
+ {
+  "id": "fertilizer",
+  "word": "fertilizer",
+  "level": 2,
+  "alternates": [
+   "fertiliser"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a substance added to soil to help plants grow",
+  "sentence": "Dad spread fertilizer on the lawn.",
+  "origin": "Latin",
+  "traps": [
+   "fertelizer",
+   "fertillizer",
+   "fertilizere"
+  ]
+ },
+ {
+  "id": "apprentice",
+  "word": "apprentice",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person who learns a trade by working with an expert",
+  "sentence": "The apprentice learned how to bake bread.",
+  "origin": "Old French",
+  "traps": [
+   "apprentece",
+   "apprintice",
+   "aprentice"
+  ]
+ },
+ {
+  "id": "synthetic",
+  "word": "synthetic",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "made by people instead of found in nature",
+  "sentence": "The jacket is made of synthetic fabric.",
+  "origin": "Greek",
+  "traps": [
+   "synthettic",
+   "synthitic",
+   "synthetec"
+  ]
+ },
+ {
+  "id": "caesar",
+  "word": "Caesar",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the family name of Julius, a famous Roman leader, later used as a title for Roman emperors",
+  "sentence": "Julius Caesar was a famous Roman leader.",
+  "origin": "Latin",
+  "traps": [
+   "Caeser",
+   "Caesare",
+   "Kaesar"
+  ]
+ },
+ {
+  "id": "glamorous",
+  "word": "glamorous",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very attractive and exciting in a fancy way",
+  "sentence": "The actress wore a glamorous gown.",
+  "origin": "Scottish",
+  "traps": [
+   "glamorows",
+   "glammorous",
+   "glamorus"
+  ]
+ },
+ {
+  "id": "salamanders",
+  "word": "salamanders",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small animals like lizards with smooth, moist skin",
+  "sentence": "We found salamanders under the log.",
+  "origin": "Greek",
+  "traps": [
+   "salamandirs",
+   "salamanderse",
+   "sallamanders"
+  ]
+ },
+ {
+  "id": "suspension",
+  "word": "suspension",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a temporary ban, or the parts that soften a car's ride",
+  "sentence": "The player got a one-game suspension.",
+  "origin": "Latin",
+  "traps": [
+   "suspencion",
+   "sospension",
+   "suspensione"
+  ]
+ },
+ {
+  "id": "sorceress",
+  "word": "sorceress",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a woman who uses magic",
+  "sentence": "The sorceress cast a spell on the prince.",
+  "origin": "Old French",
+  "traps": [
+   "sorceres",
+   "sorcerress",
+   "sorceresse"
+  ]
+ },
+ {
+  "id": "fictitious",
+  "word": "fictitious",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "made up; not real",
+  "sentence": "The story is about a fictitious town.",
+  "origin": "Latin",
+  "traps": [
+   "fictitiious",
+   "fictitiouse",
+   "fictitiows"
+  ]
+ },
+ {
+  "id": "convertible",
+  "word": "convertible",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a car with a roof that folds down",
+  "sentence": "We drove to the beach in a convertible.",
+  "origin": "Latin",
+  "traps": [
+   "convirtible",
+   "convertable",
+   "convertibel"
+  ]
+ },
+ {
+  "id": "snarkiness",
+  "word": "snarkiness",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a sarcastic, mocking attitude",
+  "sentence": "Her snarkiness made the conversation tense.",
+  "origin": "English",
+  "traps": [
+   "snarkeness",
+   "snarkines",
+   "snarkinness"
+  ]
+ },
+ {
+  "id": "singularity",
+  "word": "singularity",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the state of being unusual or one of a kind",
+  "sentence": "The singularity of the design made it stand out.",
+  "origin": "Latin",
+  "traps": [
+   "sengularity",
+   "singullarity",
+   "singularitey"
+  ]
+ },
+ {
+  "id": "collateral",
+  "word": "collateral",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "something valuable promised in exchange for a loan",
+  "sentence": "They used their house as collateral.",
+  "origin": "Latin",
+  "traps": [
+   "colleteral",
+   "colateral",
+   "collatteral"
+  ]
+ },
+ {
+  "id": "initiation",
+  "word": "initiation",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a ceremony to welcome someone into a group",
+  "sentence": "The club held an initiation for new members.",
+  "origin": "Latin",
+  "traps": [
+   "inetiation",
+   "initiatione",
+   "initiasion"
+  ]
+ },
+ {
+  "id": "mascara",
+  "word": "mascara",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "makeup used to darken eyelashes",
+  "sentence": "She put on mascara before the play.",
+  "origin": "Spanish",
+  "traps": [
+   "mascarae",
+   "mascarra",
+   "mescara"
+  ]
+ },
+ {
+  "id": "battalion",
+  "word": "battalion",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large group of soldiers",
+  "sentence": "The battalion marched into town.",
+  "origin": "French",
+  "traps": [
+   "battallion",
+   "batalion",
+   "bettalion"
+  ]
+ },
+ {
+  "id": "precedent",
+  "word": "precedent",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an earlier event that sets an example for later ones",
+  "sentence": "The judge's ruling set a precedent.",
+  "origin": "Latin",
+  "traps": [
+   "precedente",
+   "pricedent",
+   "precedant"
+  ]
+ },
+ {
+  "id": "materialize",
+  "word": "materialize",
+  "level": 2,
+  "alternates": [
+   "materialise"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to appear suddenly, or to become real",
+  "sentence": "A rabbit seemed to materialize out of the hat.",
+  "origin": "Latin",
+  "traps": [
+   "meterialize",
+   "materializ",
+   "matirialize"
+  ]
+ },
+ {
+  "id": "magnesium",
+  "word": "magnesium",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a light, silver-white metal",
+  "sentence": "Magnesium burns with a bright white flame.",
+  "origin": "Greek",
+  "traps": [
+   "megnesium",
+   "magnisium",
+   "magnecium"
+  ]
+ },
+ {
+  "id": "perimeter",
+  "word": "perimeter",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the distance around the edge of a shape",
+  "sentence": "Find the perimeter of the rectangle.",
+  "origin": "Greek",
+  "traps": [
+   "pirimeter",
+   "perimetor",
+   "peremeter"
+  ]
+ },
+ {
+  "id": "haddock",
+  "word": "haddock",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a fish of the North Atlantic, often eaten",
+  "sentence": "We had fried haddock for dinner.",
+  "origin": "Old French",
+  "traps": [
+   "haddocc",
+   "heddock",
+   "hadduck"
+  ]
+ },
+ {
+  "id": "optometrist",
+  "word": "optometrist",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a professional who examines eyes and prescribes glasses",
+  "sentence": "The optometrist said I need glasses.",
+  "origin": "Greek",
+  "traps": [
+   "optometrest",
+   "optumetrist",
+   "optometriste"
+  ]
+ },
+ {
+  "id": "meticulous",
+  "word": "meticulous",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "paying careful attention to every detail",
+  "sentence": "He is meticulous about keeping his room neat.",
+  "origin": "Latin",
+  "traps": [
+   "meticulus",
+   "meticolous",
+   "meteculous"
+  ]
+ },
+ {
+  "id": "cosmodrome",
+  "word": "cosmodrome",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a launch site for spacecraft, especially in Russia",
+  "sentence": "The rocket lifted off from the cosmodrome.",
+  "origin": "Greek",
+  "traps": [
+   "cosmodrom",
+   "cosmodromme",
+   "cusmodrome"
+  ]
+ },
+ {
+  "id": "hypothermia",
+  "word": "hypothermia",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a dangerously low body temperature",
+  "sentence": "The hikers got hypothermia in the freezing rain.",
+  "origin": "Greek",
+  "traps": [
+   "hypothirmia",
+   "hyputhermia",
+   "hypothermiae"
+  ]
+ },
+ {
+  "id": "schnauzer",
+  "word": "schnauzer",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a dog breed with a wiry coat and a beard",
+  "sentence": "Our schnauzer barks at the mail carrier.",
+  "origin": "German",
+  "traps": [
+   "schnauser",
+   "schnauzir",
+   "schnauzzer"
+  ]
+ },
+ {
+  "id": "megahertz",
+  "word": "megahertz",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a unit of frequency equal to one million cycles per second",
+  "sentence": "The radio station broadcasts at 98 megahertz.",
+  "origin": "Greek + German",
+  "traps": [
+   "megehertz",
+   "megahertze",
+   "migahertz"
+  ]
+ },
+ {
+  "id": "regolith",
+  "word": "regolith",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "loose rock and dust covering solid rock, as on the moon",
+  "sentence": "The astronauts left footprints in the lunar regolith.",
+  "origin": "Greek",
+  "traps": [
+   "regoleth",
+   "regulith",
+   "regolithe"
+  ]
+ },
+ {
+  "id": "arthritis",
+  "word": "arthritis",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a disease that causes painful, stiff joints",
+  "sentence": "Grandma's arthritis makes her knees sore.",
+  "origin": "Greek",
+  "traps": [
+   "arthretis",
+   "arthrittis",
+   "arthritise"
+  ]
+ },
+ {
+  "id": "persnickety",
+  "word": "persnickety",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very fussy about small details",
+  "sentence": "My persnickety aunt straightens every picture frame.",
+  "origin": "Scottish",
+  "traps": [
+   "pirsnickety",
+   "persnicketty",
+   "persnikety"
+  ]
+ },
+ {
+  "id": "insurrection",
+  "word": "insurrection",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a violent uprising against a government",
+  "sentence": "The army stopped the insurrection.",
+  "origin": "Latin",
+  "traps": [
+   "insurrectione",
+   "insorrection",
+   "insurrecsion"
+  ]
+ },
+ {
+  "id": "pheasants",
+  "word": "pheasants",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "large birds with long tails, often hunted",
+  "sentence": "Pheasants ran across the field.",
+  "origin": "Greek",
+  "traps": [
+   "pheesants",
+   "pheasantse",
+   "feasants"
+  ]
+ },
+ {
+  "id": "pentathlete",
+  "word": "pentathlete",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an athlete who competes in a contest with five events",
+  "sentence": "The pentathlete trained in running, swimming and fencing.",
+  "origin": "Greek",
+  "traps": [
+   "pentethlete",
+   "pintathlete",
+   "pentathlet"
+  ]
+ },
+ {
+  "id": "senegal",
+  "word": "Senegal",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a country in West Africa",
+  "sentence": "Dakar is the capital of Senegal.",
+  "origin": "Wolof (place name)",
+  "traps": [
+   "Senegel",
+   "Senegale",
+   "Sinegal"
+  ]
+ },
+ {
+  "id": "fascism",
+  "word": "fascism",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a form of government led by a dictator with total power",
+  "sentence": "The history class studied fascism in the 1930s.",
+  "origin": "Italian",
+  "traps": [
+   "fassism",
+   "fascisme",
+   "fescism"
+  ]
+ },
+ {
+  "id": "duende",
+  "word": "duende",
+  "level": 2,
+  "alternates": [],
+  "sayAs": "doo en day",
+  "partOfSpeech": "noun",
+  "definition": "a special power to deeply move people, especially through art",
+  "sentence": "The flamenco dancer performed with duende.",
+  "origin": "Spanish",
+  "traps": [
+   "doende",
+   "duinde",
+   "duend"
+  ]
+ },
+ {
+  "id": "predecessor",
+  "word": "predecessor",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person who had a job or position before someone else",
+  "sentence": "The new principal praised her predecessor.",
+  "origin": "Latin",
+  "traps": [
+   "predesessor",
+   "predecesor",
+   "preddecessor"
+  ]
+ },
+ {
+  "id": "polaroid",
+  "word": "Polaroid",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a camera that prints photos instantly",
+  "sentence": "We took a Polaroid at the party.",
+  "origin": "English (trademark)",
+  "traps": [
+   "Polaroide",
+   "Pollaroid",
+   "Pularoid"
+  ]
+ },
+ {
+  "id": "reservoir",
+  "word": "reservoir",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a lake used to store water for a town",
+  "sentence": "The town gets its water from the reservoir.",
+  "origin": "French",
+  "traps": [
+   "reservoire",
+   "recervoir",
+   "riservoir"
+  ]
+ },
+ {
+  "id": "matrilineal",
+  "word": "matrilineal",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "tracing family through the mother's side",
+  "sentence": "The tribe has a matrilineal tradition.",
+  "origin": "Latin",
+  "traps": [
+   "matrilineale",
+   "matrelineal",
+   "matrillineal"
+  ]
+ },
+ {
+  "id": "conscious",
+  "word": "conscious",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "awake and aware",
+  "sentence": "The patient was conscious after the surgery.",
+  "origin": "Latin",
+  "traps": [
+   "consciouse",
+   "conscius",
+   "consciious"
+  ]
+ },
+ {
+  "id": "arnica",
+  "word": "arnica",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a plant whose flowers are used in creams for bruises",
+  "sentence": "She rubbed arnica cream on her bruise.",
+  "origin": "Latin",
+  "traps": [
+   "arneca",
+   "arnika",
+   "arnicae"
+  ]
+ },
+ {
+  "id": "carrion",
+  "word": "carrion",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the rotting flesh of dead animals",
+  "sentence": "Vultures feed on carrion.",
+  "origin": "Old French",
+  "traps": [
+   "carrione",
+   "carion",
+   "cerrion"
+  ]
+ },
+ {
+  "id": "glaucoma",
+  "word": "glaucoma",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an eye disease that can damage vision",
+  "sentence": "The eye doctor tested my grandpa for glaucoma.",
+  "origin": "Greek",
+  "traps": [
+   "glauccoma",
+   "glaucuma",
+   "glaukoma"
+  ]
+ },
+ {
+  "id": "piteously",
+  "word": "piteously",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a way that makes people feel pity",
+  "sentence": "The lost kitten meowed piteously.",
+  "origin": "Old French",
+  "traps": [
+   "piteiously",
+   "piteousley",
+   "piteouslye"
+  ]
+ },
+ {
+  "id": "adrenaline",
+  "word": "adrenaline",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a hormone that gives you a burst of energy when excited or scared",
+  "sentence": "Riding the roller coaster gave me a rush of adrenaline.",
+  "origin": "Latin",
+  "traps": [
+   "adrinaline",
+   "adrennaline",
+   "adrenalene"
+  ]
+ },
+ {
+  "id": "elliptical",
+  "word": "elliptical",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "shaped like an oval",
+  "sentence": "Planets travel in elliptical orbits.",
+  "origin": "Greek",
+  "traps": [
+   "eliptical",
+   "ellipticcal",
+   "ellipticale"
+  ]
+ },
+ {
+  "id": "staccato",
+  "word": "staccato",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "with each note played short and separate",
+  "sentence": "The piano piece had a staccato rhythm.",
+  "origin": "Italian",
+  "traps": [
+   "stacato",
+   "staccatoe",
+   "steccato"
+  ]
+ },
+ {
+  "id": "iridium",
+  "word": "iridium",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a very hard, heavy, silvery metal",
+  "sentence": "Iridium is used in the tips of fountain pens.",
+  "origin": "Greek",
+  "traps": [
+   "iredium",
+   "irridium",
+   "iridiume"
+  ]
+ },
+ {
+  "id": "romerillo",
+  "word": "romerillo",
+  "level": 2,
+  "alternates": [],
+  "sayAs": "roh meh ree yoh",
+  "partOfSpeech": "noun",
+  "definition": "a plant with small white flowers that grows in warm places like Cuba",
+  "sentence": "Butterflies gathered on the romerillo by the road.",
+  "origin": "Spanish",
+  "traps": [
+   "romerilloe",
+   "romerello",
+   "romirillo"
+  ]
+ },
+ {
+  "id": "cemetery",
+  "word": "cemetery",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a place where dead people are buried",
+  "sentence": "Flowers covered the graves in the cemetery.",
+  "origin": "Greek",
+  "traps": [
+   "cemeterye",
+   "cimetery",
+   "cemeterey"
+  ]
+ },
+ {
+  "id": "dachshund",
+  "word": "dachshund",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a dog with a long body and short legs",
+  "sentence": "Our dachshund loves to dig.",
+  "origin": "German",
+  "traps": [
+   "dashshund",
+   "dechshund",
+   "dachshunde"
+  ]
+ },
+ {
+  "id": "rendezvous",
+  "word": "rendezvous",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a planned meeting at a certain time and place",
+  "sentence": "The friends planned a rendezvous at the park.",
+  "origin": "French",
+  "traps": [
+   "rendesvous",
+   "rindezvous",
+   "rendezvus"
+  ]
+ },
+ {
+  "id": "aeolus",
+  "word": "Aeolus",
+  "level": 2,
+  "alternates": [],
+  "sayAs": "ee uh lus",
+  "partOfSpeech": "noun",
+  "definition": "in Greek myths, the keeper of the winds",
+  "sentence": "Aeolus gave Odysseus a bag full of winds.",
+  "origin": "Greek",
+  "traps": [
+   "Aeollus",
+   "Aeoluse",
+   "Aeolos"
+  ]
+ },
+ {
+  "id": "newt",
+  "word": "newt",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small animal like a salamander that lives on land and in water",
+  "sentence": "We spotted a newt in the pond.",
+  "origin": "Old English",
+  "traps": [
+   "niwt",
+   "niwte",
+   "newte"
+  ]
+ },
+ {
+  "id": "thrummed",
+  "word": "thrummed",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "made a steady humming or strumming sound",
+  "sentence": "The guitar strings thrummed softly.",
+  "origin": "English",
+  "traps": [
+   "thrommed",
+   "thrummid",
+   "thrummede"
+  ]
+ },
+ {
+  "id": "censers",
+  "word": "censers",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "containers in which incense is burned",
+  "sentence": "The priests carried censers in the procession.",
+  "origin": "Old French",
+  "traps": [
+   "cencers",
+   "sensers",
+   "censerse"
+  ]
+ },
+ {
+  "id": "lapels",
+  "word": "lapels",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the folded-back front edges of a jacket collar",
+  "sentence": "He pinned a flower to one of his lapels.",
+  "origin": "English",
+  "traps": [
+   "lappels",
+   "lepels",
+   "lapils"
+  ]
+ },
+ {
+  "id": "generosity",
+  "word": "generosity",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the quality of giving freely to others",
+  "sentence": "We thanked them for their generosity.",
+  "origin": "Latin",
+  "traps": [
+   "generusity",
+   "gennerosity",
+   "generositey"
+  ]
+ },
+ {
+  "id": "burnished",
+  "word": "burnished",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "polished until shiny",
+  "sentence": "The burnished trophy gleamed on the shelf.",
+  "origin": "Old French",
+  "traps": [
+   "burniched",
+   "burnishid",
+   "burnishede"
+  ]
+ },
+ {
+  "id": "embankment",
+  "word": "embankment",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a raised bank of earth or stone, as along a river or road",
+  "sentence": "The car slid down the embankment.",
+  "origin": "English",
+  "traps": [
+   "embankmente",
+   "embankmint",
+   "embankmant"
+  ]
+ },
+ {
+  "id": "unrelenting",
+  "word": "unrelenting",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not stopping or easing up",
+  "sentence": "The unrelenting rain flooded the streets.",
+  "origin": "Latin",
+  "traps": [
+   "unrelenteng",
+   "unrelentinge",
+   "unrellenting"
+  ]
+ },
+ {
+  "id": "wallowing",
+  "word": "wallowing",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "rolling around in mud or water",
+  "sentence": "The pigs were wallowing in the mud.",
+  "origin": "Old English",
+  "traps": [
+   "walluwing",
+   "wallowinge",
+   "wellowing"
+  ]
+ },
+ {
+  "id": "imperial",
+  "word": "imperial",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with an empire or emperor",
+  "sentence": "The imperial palace was huge.",
+  "origin": "Latin",
+  "traps": [
+   "imperiale",
+   "impirial",
+   "imperrial"
+  ]
+ },
+ {
+  "id": "mortar",
+  "word": "mortar",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a paste used to hold bricks together",
+  "sentence": "The mason spread mortar between the bricks.",
+  "origin": "Latin",
+  "traps": [
+   "mortare",
+   "murtar",
+   "morter"
+  ]
+ },
+ {
+  "id": "arsonists",
+  "word": "arsonists",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "people who set fires on purpose to destroy property",
+  "sentence": "Police arrested the arsonists who burned the barn.",
+  "origin": "Latin",
+  "traps": [
+   "arsunists",
+   "arsonests",
+   "arsonistse"
+  ]
+ },
+ {
+  "id": "mewling",
+  "word": "mewling",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "crying weakly, like a kitten",
+  "sentence": "The mewling kittens wanted their mother.",
+  "origin": "English",
+  "traps": [
+   "miwling",
+   "mewlinge",
+   "mewleng"
+  ]
+ },
+ {
+  "id": "generator",
+  "word": "generator",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a machine that makes electricity",
+  "sentence": "We used a generator when the power went out.",
+  "origin": "Latin",
+  "traps": [
+   "generatore",
+   "ginerator",
+   "generetor"
+  ]
+ },
+ {
+  "id": "persistent",
+  "word": "persistent",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "continuing firmly and not giving up",
+  "sentence": "The persistent puppy kept begging for treats.",
+  "origin": "Latin",
+  "traps": [
+   "persistant",
+   "percistent",
+   "pirsistent"
+  ]
+ },
+ {
+  "id": "authority",
+  "word": "authority",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the power to give orders or make decisions",
+  "sentence": "The principal has the authority to cancel recess.",
+  "origin": "Latin",
+  "traps": [
+   "authurity",
+   "authoritey",
+   "authorety"
+  ]
+ },
+ {
+  "id": "panoramic",
+  "word": "panoramic",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "showing a wide view in every direction",
+  "sentence": "The tower offers a panoramic view of the city.",
+  "origin": "Greek",
+  "traps": [
+   "panuramic",
+   "panoramice",
+   "penoramic"
+  ]
+ },
+ {
+  "id": "doberman",
+  "word": "Doberman",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large, sleek dog breed often used as a guard dog",
+  "sentence": "The Doberman guarded the gate.",
+  "origin": "German (from a person's name)",
+  "traps": [
+   "Dobermane",
+   "Dobermen",
+   "Dobberman"
+  ]
+ },
+ {
+  "id": "dominion",
+  "word": "dominion",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "power to rule, or the land that is ruled",
+  "sentence": "The king had dominion over the whole island.",
+  "origin": "Latin",
+  "traps": [
+   "domenion",
+   "dominione",
+   "domminion"
+  ]
+ },
+ {
+  "id": "decisively",
+  "word": "decisively",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a quick, firm way that settles something",
+  "sentence": "Our team won decisively.",
+  "origin": "Latin",
+  "traps": [
+   "deccisively",
+   "decisiveley",
+   "decisivelye"
+  ]
+ },
+ {
+  "id": "gauntlets",
+  "word": "gauntlets",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "heavy protective gloves",
+  "sentence": "The knight wore iron gauntlets.",
+  "origin": "Old French",
+  "traps": [
+   "gauntlits",
+   "geuntlets",
+   "gauntletse"
+  ]
+ },
+ {
+  "id": "inanimate",
+  "word": "inanimate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not alive",
+  "sentence": "A rock is an inanimate object.",
+  "origin": "Latin",
+  "traps": [
+   "inanimat",
+   "innanimate",
+   "inenimate"
+  ]
+ },
+ {
+  "id": "lemmings",
+  "word": "lemmings",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small furry rodents that live in the Arctic",
+  "sentence": "Lemmings live in burrows under the snow.",
+  "origin": "Norwegian",
+  "traps": [
+   "lemmingse",
+   "lemings",
+   "limmings"
+  ]
+ },
+ {
+  "id": "auditory",
+  "word": "auditory",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with hearing",
+  "sentence": "Music is an auditory experience.",
+  "origin": "Latin",
+  "traps": [
+   "audditory",
+   "auditorye",
+   "auditury"
+  ]
+ },
+ {
+  "id": "appetizing",
+  "word": "appetizing",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "looking or smelling good to eat",
+  "sentence": "The pie smelled very appetizing.",
+  "origin": "Old French",
+  "traps": [
+   "appetizinge",
+   "appetising",
+   "appetezing"
+  ]
+ },
+ {
+  "id": "sentinels",
+  "word": "sentinels",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "guards who keep watch",
+  "sentence": "Sentinels stood at the castle gates.",
+  "origin": "Italian",
+  "traps": [
+   "centinels",
+   "sintinels",
+   "sentinelse"
+  ]
+ },
+ {
+  "id": "frequency",
+  "word": "frequency",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "how often something happens",
+  "sentence": "The frequency of storms increases in spring.",
+  "origin": "Latin",
+  "traps": [
+   "frequencye",
+   "frequencey",
+   "friquency"
+  ]
+ },
+ {
+  "id": "self-sufficient",
+  "word": "self-sufficient",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "able to take care of yourself without help",
+  "sentence": "The farmers were self-sufficient and grew all their food.",
+  "origin": "English",
+  "traps": [
+   "silf-sufficient",
+   "self-sufficiente",
+   "self-suficient"
+  ]
+ },
+ {
+  "id": "prospective",
+  "word": "prospective",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "likely to happen or become something in the future",
+  "sentence": "Prospective students toured the campus.",
+  "origin": "Latin",
+  "traps": [
+   "prospecteve",
+   "prospectiv",
+   "pruspective"
+  ]
+ },
+ {
+  "id": "subscription",
+  "word": "subscription",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an arrangement to receive something regularly by paying in advance",
+  "sentence": "We have a subscription to a science magazine.",
+  "origin": "Latin",
+  "traps": [
+   "subscripsion",
+   "sobscription",
+   "subscreption"
+  ]
+ },
+ {
+  "id": "blithely",
+  "word": "blithely",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a happy, carefree way",
+  "sentence": "She walked blithely through the puddles.",
+  "origin": "Old English",
+  "traps": [
+   "blithelye",
+   "blithily",
+   "blitheley"
+  ]
+ },
+ {
+  "id": "conspicuous",
+  "word": "conspicuous",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "easy to notice; standing out",
+  "sentence": "His bright orange hat was conspicuous in the crowd.",
+  "origin": "Latin",
+  "traps": [
+   "konspicuous",
+   "conspicuouse",
+   "conspicuious"
+  ]
+ },
+ {
+  "id": "preconception",
+  "word": "preconception",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an opinion formed before having enough information",
+  "sentence": "She had a preconception that the movie would be boring.",
+  "origin": "Latin",
+  "traps": [
+   "priconception",
+   "precconception",
+   "preconcepsion"
+  ]
+ },
+ {
+  "id": "procession",
+  "word": "procession",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a group moving forward in an orderly line",
+  "sentence": "The wedding procession walked down the aisle.",
+  "origin": "Latin",
+  "traps": [
+   "prosession",
+   "processione",
+   "procestion"
+  ]
+ },
+ {
+  "id": "tenuous",
+  "word": "tenuous",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very weak or thin",
+  "sentence": "The kitten had a tenuous grip on the branch.",
+  "origin": "Latin",
+  "traps": [
+   "tenuows",
+   "tinuous",
+   "tennuous"
+  ]
+ },
+ {
+  "id": "perpendicular",
+  "word": "perpendicular",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "meeting another line at a right angle",
+  "sentence": "The two streets are perpendicular to each other.",
+  "origin": "Latin",
+  "traps": [
+   "perpendikular",
+   "perpendiccular",
+   "perpendiculer"
+  ]
+ },
+ {
+  "id": "hemisphere",
+  "word": "hemisphere",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "half of the earth",
+  "sentence": "The United States is in the Northern Hemisphere.",
+  "origin": "Greek",
+  "traps": [
+   "hemisfere",
+   "hemesphere",
+   "hemmisphere"
+  ]
+ },
+ {
+  "id": "seminal",
+  "word": "seminal",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "strongly influencing later work or ideas",
+  "sentence": "The scientist wrote a seminal paper on genetics.",
+  "origin": "Latin",
+  "traps": [
+   "siminal",
+   "seminel",
+   "semminal"
+  ]
+ },
+ {
+  "id": "saxophone",
+  "word": "saxophone",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a curved brass instrument played with a reed",
+  "sentence": "He plays the saxophone in the jazz band.",
+  "origin": "French (from a person's name)",
+  "traps": [
+   "saxophonne",
+   "saxofone",
+   "saxophon"
+  ]
+ },
+ {
+  "id": "torrential",
+  "word": "torrential",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "falling or flowing in large, rushing amounts",
+  "sentence": "Torrential rain flooded the roads.",
+  "origin": "Latin",
+  "traps": [
+   "torrentiale",
+   "torential",
+   "turrential"
+  ]
+ },
+ {
+  "id": "reluctance",
+  "word": "reluctance",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "unwillingness to do something",
+  "sentence": "She agreed to clean her room with reluctance.",
+  "origin": "Latin",
+  "traps": [
+   "reluctence",
+   "reluctanc",
+   "reluctanse"
+  ]
+ },
+ {
+  "id": "consulate",
+  "word": "consulate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the office of a country's official in a foreign city",
+  "sentence": "We got our visas at the consulate.",
+  "origin": "Latin",
+  "traps": [
+   "consulat",
+   "konsulate",
+   "consulete"
+  ]
+ },
+ {
+  "id": "canter",
+  "word": "canter",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to run at a medium speed, like a horse",
+  "sentence": "The horse began to canter around the ring.",
+  "origin": "English",
+  "traps": [
+   "center",
+   "cantere",
+   "cantir"
+  ]
+ },
+ {
+  "id": "sauntered",
+  "word": "sauntered",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "walked in a slow, relaxed way",
+  "sentence": "He sauntered into class five minutes late.",
+  "origin": "Middle English",
+  "traps": [
+   "sauntired",
+   "saunterred",
+   "saunterede"
+  ]
+ },
+ {
+  "id": "propeller",
+  "word": "propeller",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "spinning blades that move a boat or plane",
+  "sentence": "The boat's propeller churned the water.",
+  "origin": "Latin",
+  "traps": [
+   "propiller",
+   "prupeller",
+   "propeler"
+  ]
+ },
+ {
+  "id": "modish",
+  "word": "modish",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "fashionable and stylish",
+  "sentence": "She wore a modish new jacket.",
+  "origin": "French",
+  "traps": [
+   "moddish",
+   "modich",
+   "mudish"
+  ]
+ },
+ {
+  "id": "cuisine",
+  "word": "cuisine",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a style of cooking",
+  "sentence": "We love Italian cuisine.",
+  "origin": "French",
+  "traps": [
+   "cuisinne",
+   "cuicine",
+   "cuisene"
+  ]
+ },
+ {
+  "id": "juniper",
+  "word": "juniper",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an evergreen shrub with blue berries",
+  "sentence": "The juniper bushes smelled fresh after the rain.",
+  "origin": "Latin",
+  "traps": [
+   "junipir",
+   "joniper",
+   "junniper"
+  ]
+ },
+ {
+  "id": "settee",
+  "word": "settee",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small sofa",
+  "sentence": "Grandma sat on the settee by the window.",
+  "origin": "English",
+  "traps": [
+   "settea",
+   "setee",
+   "cettee"
+  ]
+ },
+ {
+  "id": "unconscious",
+  "word": "unconscious",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not awake or aware",
+  "sentence": "The boxer was knocked unconscious.",
+  "origin": "Latin",
+  "traps": [
+   "unkonscious",
+   "unconscius",
+   "unconsciious"
+  ]
+ },
+ {
+  "id": "influenza",
+  "word": "influenza",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an illness with fever and aches; the flu",
+  "sentence": "She stayed in bed with influenza.",
+  "origin": "Italian",
+  "traps": [
+   "infloenza",
+   "influenzae",
+   "influensa"
+  ]
+ },
+ {
+  "id": "palazzo",
+  "word": "palazzo",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large, grand building, especially in Italy",
+  "sentence": "The tourists visited a palazzo in Venice.",
+  "origin": "Italian",
+  "traps": [
+   "pelazzo",
+   "pallazzo",
+   "palaszo"
+  ]
+ },
+ {
+  "id": "finesse",
+  "word": "finesse",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "skill and delicacy in doing something",
+  "sentence": "She played the piano with finesse.",
+  "origin": "French",
+  "traps": [
+   "fenesse",
+   "finisse",
+   "finese"
+  ]
+ },
+ {
+  "id": "foliage",
+  "word": "foliage",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the leaves of plants or trees",
+  "sentence": "The fall foliage was red and gold.",
+  "origin": "Old French",
+  "traps": [
+   "folliage",
+   "foliag",
+   "fuliage"
+  ]
+ },
+ {
+  "id": "odorant",
+  "word": "odorant",
+  "level": 3,
+  "alternates": [
+   "odourant"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a substance that gives off a smell",
+  "sentence": "Gas companies add an odorant so leaks can be smelled.",
+  "origin": "Latin",
+  "traps": [
+   "oddorant",
+   "odurant",
+   "odorante"
+  ]
+ },
+ {
+  "id": "irrelevant",
+  "word": "irrelevant",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not connected to the topic",
+  "sentence": "His comment was irrelevant to the discussion.",
+  "origin": "Latin",
+  "traps": [
+   "irrellevant",
+   "irrelevante",
+   "irelevant"
+  ]
+ },
+ {
+  "id": "curriculum",
+  "word": "curriculum",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the subjects taught at a school",
+  "sentence": "Coding is part of our curriculum this year.",
+  "origin": "Latin",
+  "traps": [
+   "curiculum",
+   "curricculum",
+   "curriculume"
+  ]
+ },
+ {
+  "id": "quizzically",
+  "word": "quizzically",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a puzzled, questioning way",
+  "sentence": "The dog tilted its head quizzically.",
+  "origin": "English",
+  "traps": [
+   "quiszically",
+   "quizzikally",
+   "quizzicalley"
+  ]
+ },
+ {
+  "id": "diplomatically",
+  "word": "diplomatically",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a tactful way that avoids upsetting people",
+  "sentence": "She diplomatically settled the argument.",
+  "origin": "Greek",
+  "traps": [
+   "diplommatically",
+   "diplomaticaly",
+   "diplumatically"
+  ]
+ },
+ {
+  "id": "enigmatic",
+  "word": "enigmatic",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "mysterious and hard to understand",
+  "sentence": "The Mona Lisa has an enigmatic smile.",
+  "origin": "Greek",
+  "traps": [
+   "ennigmatic",
+   "enigmetic",
+   "enegmatic"
+  ]
+ },
+ {
+  "id": "increments",
+  "word": "increments",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small steps by which something increases",
+  "sentence": "The ruler is marked in increments of one inch.",
+  "origin": "Latin",
+  "traps": [
+   "incriments",
+   "incremments",
+   "incrementse"
+  ]
+ },
+ {
+  "id": "crocheted",
+  "word": "crocheted",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "made cloth by looping yarn with a hooked needle",
+  "sentence": "Grandma crocheted a blanket for the baby.",
+  "origin": "French",
+  "traps": [
+   "crucheted",
+   "crochetede",
+   "crochited"
+  ]
+ },
+ {
+  "id": "calibrate",
+  "word": "calibrate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to adjust an instrument so it measures correctly",
+  "sentence": "The scientist had to calibrate the scale.",
+  "origin": "Arabic via French",
+  "traps": [
+   "kalibrate",
+   "celibrate",
+   "calibrat"
+  ]
+ },
+ {
+  "id": "hypothesis",
+  "word": "hypothesis",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an idea that can be tested by experiment",
+  "sentence": "Our hypothesis was that plants grow faster with music.",
+  "origin": "Greek",
+  "traps": [
+   "hypothisis",
+   "hypothesise",
+   "hypotheses"
+  ]
+ },
+ {
+  "id": "reassurance",
+  "word": "reassurance",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "words or actions that remove someone's fears",
+  "sentence": "The nurse gave the nervous patient reassurance.",
+  "origin": "Latin",
+  "traps": [
+   "reassorance",
+   "reasurance",
+   "reassurrance"
+  ]
+ },
+ {
+  "id": "apologetic",
+  "word": "apologetic",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "showing that you are sorry",
+  "sentence": "He was apologetic about breaking the vase.",
+  "origin": "Greek",
+  "traps": [
+   "apologitic",
+   "appologetic",
+   "apologetec"
+  ]
+ },
+ {
+  "id": "credenza",
+  "word": "credenza",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a long, low cabinet",
+  "sentence": "The printer sits on the credenza in the office.",
+  "origin": "Italian",
+  "traps": [
+   "cridenza",
+   "credensa",
+   "credenzae"
+  ]
+ },
+ {
+  "id": "comprehensible",
+  "word": "comprehensible",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "able to be understood",
+  "sentence": "The teacher made the hard lesson comprehensible.",
+  "origin": "Latin",
+  "traps": [
+   "cumprehensible",
+   "comprihensible",
+   "comprehenseble"
+  ]
+ },
+ {
+  "id": "protectorate",
+  "word": "protectorate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a country controlled and protected by a stronger one",
+  "sentence": "The island was once a British protectorate.",
+  "origin": "Latin",
+  "traps": [
+   "protictorate",
+   "prutectorate",
+   "protectorat"
+  ]
+ },
+ {
+  "id": "delaware",
+  "word": "Delaware",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small state on the East Coast of the United States",
+  "sentence": "Delaware was the first state to approve the Constitution.",
+  "origin": "English (from a person's name)",
+  "traps": [
+   "Dellaware",
+   "Deleware",
+   "Dilaware"
+  ]
+ },
+ {
+  "id": "phenomenon",
+  "word": "phenomenon",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an event or fact that can be observed, especially an unusual one",
+  "sentence": "A rainbow is a natural phenomenon.",
+  "origin": "Greek",
+  "traps": [
+   "phenomenone",
+   "phenumenon",
+   "fenomenon"
+  ]
+ },
+ {
+  "id": "trenchant",
+  "word": "trenchant",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "sharp and clear in a forceful way",
+  "sentence": "The critic wrote a trenchant review of the film.",
+  "origin": "Old French",
+  "traps": [
+   "trenchent",
+   "trinchant",
+   "trenshant"
+  ]
+ },
+ {
+  "id": "pulmonary",
+  "word": "pulmonary",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with the lungs",
+  "sentence": "She saw a doctor about a pulmonary infection.",
+  "origin": "Latin",
+  "traps": [
+   "pulmunary",
+   "polmonary",
+   "pulmonnary"
+  ]
+ },
+ {
+  "id": "undulating",
+  "word": "undulating",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "moving or shaped in smooth waves",
+  "sentence": "We drove over undulating hills.",
+  "origin": "Latin",
+  "traps": [
+   "undulateng",
+   "undolating",
+   "undulatinge"
+  ]
+ },
+ {
+  "id": "alleviate",
+  "word": "alleviate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to make pain or a problem less severe",
+  "sentence": "Ice can alleviate the swelling.",
+  "origin": "Latin",
+  "traps": [
+   "alleviat",
+   "alleviatte",
+   "aleviate"
+  ]
+ },
+ {
+  "id": "despondent",
+  "word": "despondent",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "very sad and without hope",
+  "sentence": "He was despondent after losing the championship.",
+  "origin": "Latin",
+  "traps": [
+   "despondente",
+   "despondant",
+   "despundent"
+  ]
+ },
+ {
+  "id": "approximation",
+  "word": "approximation",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a guess or value that is close but not exact",
+  "sentence": "Three is an approximation of pi.",
+  "origin": "Latin",
+  "traps": [
+   "aproximation",
+   "appruximation",
+   "approximetion"
+  ]
+ },
+ {
+  "id": "phantasmal",
+  "word": "phantasmal",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "ghostly or dreamlike",
+  "sentence": "A phantasmal figure seemed to float in the fog.",
+  "origin": "Greek",
+  "traps": [
+   "phentasmal",
+   "fantasmal",
+   "phantasmale"
+  ]
+ },
+ {
+  "id": "legation",
+  "word": "legation",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a group of officials sent to represent their government abroad",
+  "sentence": "The legation met with the foreign minister.",
+  "origin": "Latin",
+  "traps": [
+   "legasion",
+   "ligation",
+   "leggation"
+  ]
+ },
+ {
+  "id": "echolocation",
+  "word": "echolocation",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "finding objects by sending out sounds and listening for echoes",
+  "sentence": "Bats use echolocation to hunt in the dark.",
+  "origin": "Greek + Latin",
+  "traps": [
+   "echollocation",
+   "echolocasion",
+   "echolocatione"
+  ]
+ },
+ {
+  "id": "glycerin",
+  "word": "glycerin",
+  "level": 3,
+  "alternates": [
+   "glycerine"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a thick, sweet, clear liquid used in soaps and lotions",
+  "sentence": "The soap is made with glycerin.",
+  "origin": "Greek",
+  "traps": [
+   "glyceren",
+   "glyserin",
+   "glycerrin"
+  ]
+ },
+ {
+  "id": "brazier",
+  "word": "brazier",
+  "level": 3,
+  "alternates": [
+   "brasier"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a metal container for holding burning coals",
+  "sentence": "The guards warmed their hands over a brazier.",
+  "origin": "French",
+  "traps": [
+   "braziere",
+   "brazzier",
+   "brazior"
+  ]
+ },
+ {
+  "id": "diffidence",
+  "word": "diffidence",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "shyness from a lack of self-confidence",
+  "sentence": "Her diffidence kept her from raising her hand.",
+  "origin": "Latin",
+  "traps": [
+   "diffidince",
+   "difidence",
+   "diffiddence"
+  ]
+ },
+ {
+  "id": "conflagration",
+  "word": "conflagration",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a large, destructive fire",
+  "sentence": "The conflagration destroyed several buildings.",
+  "origin": "Latin",
+  "traps": [
+   "conflagratione",
+   "konflagration",
+   "conflegration"
+  ]
+ },
+ {
+  "id": "alabaster",
+  "word": "alabaster",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a smooth, white stone used for carving",
+  "sentence": "The statue was carved from alabaster.",
+  "origin": "Greek",
+  "traps": [
+   "alabastere",
+   "alebaster",
+   "alabastor"
+  ]
+ },
+ {
+  "id": "arachnid",
+  "word": "arachnid",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an animal with eight legs, like a spider or scorpion",
+  "sentence": "A scorpion is an arachnid, not an insect.",
+  "origin": "Greek",
+  "traps": [
+   "arechnid",
+   "arachnide",
+   "arachned"
+  ]
+ },
+ {
+  "id": "butane",
+  "word": "butane",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a gas used as fuel in lighters and camp stoves",
+  "sentence": "The camp stove runs on butane.",
+  "origin": "Latin",
+  "traps": [
+   "butene",
+   "butan",
+   "buttane"
+  ]
+ },
+ {
+  "id": "thermotaxis",
+  "word": "thermotaxis",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "movement of a living thing toward or away from heat",
+  "sentence": "The worms showed thermotaxis by crawling toward the warm side.",
+  "origin": "Greek",
+  "traps": [
+   "thermotaxise",
+   "thermottaxis",
+   "thermotaksis"
+  ]
+ },
+ {
+  "id": "arugula",
+  "word": "arugula",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a leafy green plant with a peppery taste, eaten in salads",
+  "sentence": "She topped the pizza with arugula.",
+  "origin": "Italian",
+  "traps": [
+   "arugulae",
+   "arogula",
+   "arrugula"
+  ]
+ },
+ {
+  "id": "pathologically",
+  "word": "pathologically",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "in a way caused by disease, or extremely and uncontrollably",
+  "sentence": "He was pathologically afraid of heights.",
+  "origin": "Greek",
+  "traps": [
+   "pathollogically",
+   "pathologicaly",
+   "pathulogically"
+  ]
+ },
+ {
+  "id": "cataract",
+  "word": "cataract",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a cloudy area in the eye's lens, or a large waterfall",
+  "sentence": "Grandpa had surgery to remove a cataract.",
+  "origin": "Greek",
+  "traps": [
+   "cattaract",
+   "cetaract",
+   "kataract"
+  ]
+ },
+ {
+  "id": "inaugurate",
+  "word": "inaugurate",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verb",
+  "definition": "to officially begin something or put someone in office",
+  "sentence": "The city will inaugurate the new bridge tomorrow.",
+  "origin": "Latin",
+  "traps": [
+   "inaugurete",
+   "inaugurat",
+   "innaugurate"
+  ]
+ },
+ {
+  "id": "vibrometer",
+  "word": "vibrometer",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an instrument that measures vibration",
+  "sentence": "The engineer used a vibrometer to test the bridge.",
+  "origin": "Latin + Greek",
+  "traps": [
+   "vibromiter",
+   "vibrumeter",
+   "vibrommeter"
+  ]
+ },
+ {
+  "id": "affinities",
+  "word": "affinities",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "natural likings or connections",
+  "sentence": "The twins have affinities for the same music.",
+  "origin": "Latin",
+  "traps": [
+   "affinitiese",
+   "afinities",
+   "affiniteis"
+  ]
+ },
+ {
+  "id": "quiche",
+  "word": "quiche",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a pie filled with eggs, cheese and other ingredients",
+  "sentence": "We had spinach quiche for brunch.",
+  "origin": "French",
+  "traps": [
+   "kwiche",
+   "quich",
+   "quishe"
+  ]
+ },
+ {
+  "id": "bioluminescence",
+  "word": "bioluminescence",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "light given off by living things",
+  "sentence": "The waves glowed blue with bioluminescence.",
+  "origin": "Greek + Latin",
+  "traps": [
+   "bioluminescenc",
+   "biolluminescence",
+   "bioluminescance"
+  ]
+ },
+ {
+  "id": "mayonnaise",
+  "word": "mayonnaise",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a creamy sauce made of egg yolks and oil",
+  "sentence": "I put mayonnaise on my sandwich.",
+  "origin": "French",
+  "traps": [
+   "mayunnaise",
+   "mayonaise",
+   "mayonnais"
+  ]
+ },
+ {
+  "id": "embodiment",
+  "word": "embodiment",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a person or thing that perfectly represents an idea",
+  "sentence": "She is the embodiment of kindness.",
+  "origin": "English",
+  "traps": [
+   "embudiment",
+   "emboddiment",
+   "embodimant"
+  ]
+ },
+ {
+  "id": "euphemism",
+  "word": "euphemism",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a gentle word used instead of a harsh one",
+  "sentence": "\"Passed away\" is a euphemism for \"died.\"",
+  "origin": "Greek",
+  "traps": [
+   "euphimism",
+   "eufemism",
+   "euphemesm"
+  ]
+ },
+ {
+  "id": "chickadee",
+  "word": "chickadee",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small gray bird with a black cap",
+  "sentence": "A chickadee landed on the bird feeder.",
+  "origin": "English",
+  "traps": [
+   "shickadee",
+   "chiccadee",
+   "chickade"
+  ]
+ },
+ {
+  "id": "sputum",
+  "word": "sputum",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "mucus coughed up from the lungs",
+  "sentence": "The doctor tested a sample of sputum.",
+  "origin": "Latin",
+  "traps": [
+   "sputtum",
+   "sputume",
+   "spotum"
+  ]
+ },
+ {
+  "id": "porpoises",
+  "word": "porpoises",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "small sea mammals related to dolphins",
+  "sentence": "We saw porpoises swimming beside the ferry.",
+  "origin": "Old French",
+  "traps": [
+   "purpoises",
+   "porpoisis",
+   "porpoices"
+  ]
+ },
+ {
+  "id": "acolyte",
+  "word": "acolyte",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a helper in a religious service, or a devoted follower",
+  "sentence": "The acolyte lit the candles before the service.",
+  "origin": "Greek",
+  "traps": [
+   "akolyte",
+   "acolyt",
+   "accolyte"
+  ]
+ },
+ {
+  "id": "asymmetric",
+  "word": "asymmetric",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "not the same on both sides",
+  "sentence": "The modern building has an asymmetric shape.",
+  "origin": "Greek",
+  "traps": [
+   "asymmitric",
+   "asymmetrec",
+   "asymmetrice"
+  ]
+ },
+ {
+  "id": "cerulean",
+  "word": "cerulean",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "deep sky blue",
+  "sentence": "The cerulean sea sparkled in the sun.",
+  "origin": "Latin",
+  "traps": [
+   "serulean",
+   "ceruleen",
+   "cirulean"
+  ]
+ },
+ {
+  "id": "psychological",
+  "word": "psychological",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with the mind",
+  "sentence": "Stress can have psychological effects.",
+  "origin": "Greek",
+  "traps": [
+   "psychollogical",
+   "psychologicale",
+   "psychologikal"
+  ]
+ },
+ {
+  "id": "innocuous",
+  "word": "innocuous",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "harmless",
+  "sentence": "The snake looked scary but was innocuous.",
+  "origin": "Latin",
+  "traps": [
+   "innocuows",
+   "innokuous",
+   "innocuouse"
+  ]
+ },
+ {
+  "id": "sharpei",
+  "word": "sharpei",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a dog breed with loose, wrinkly skin",
+  "sentence": "The sharpei puppy was covered in wrinkles.",
+  "origin": "Chinese",
+  "traps": [
+   "sharpeie",
+   "sharpie",
+   "sherpei"
+  ]
+ },
+ {
+  "id": "cul-de-sac",
+  "word": "cul-de-sac",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a street closed at one end",
+  "sentence": "We live on a quiet cul-de-sac.",
+  "origin": "French",
+  "traps": [
+   "kul-de-sac",
+   "cul-di-sac",
+   "cul-de-sec"
+  ]
+ },
+ {
+  "id": "assemblage",
+  "word": "assemblage",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a collection of things or people gathered together",
+  "sentence": "The museum displayed an assemblage of old tools.",
+  "origin": "French",
+  "traps": [
+   "ascemblage",
+   "assimblage",
+   "assemblege"
+  ]
+ },
+ {
+  "id": "tripoli",
+  "word": "Tripoli",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the capital city of Libya",
+  "sentence": "Tripoli is on the coast of the Mediterranean Sea.",
+  "origin": "Greek (place name)",
+  "traps": [
+   "Trippoli",
+   "Tripuli",
+   "Trepoli"
+  ]
+ },
+ {
+  "id": "endothermy",
+  "word": "endothermy",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the ability of an animal to keep its body warm on its own",
+  "sentence": "Birds and mammals have endothermy.",
+  "origin": "Greek",
+  "traps": [
+   "endothirmy",
+   "endothermye",
+   "endothermey"
+  ]
+ },
+ {
+  "id": "electrolytes",
+  "word": "electrolytes",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "minerals in body fluids that carry an electric charge",
+  "sentence": "Sports drinks replace electrolytes lost in sweat.",
+  "origin": "Greek",
+  "traps": [
+   "ellectrolytes",
+   "electrulytes",
+   "elictrolytes"
+  ]
+ },
+ {
+  "id": "leprosy",
+  "word": "leprosy",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a disease that damages the skin and nerves",
+  "sentence": "Leprosy can now be cured with medicine.",
+  "origin": "Greek",
+  "traps": [
+   "leprosye",
+   "leprosey",
+   "leprusy"
+  ]
+ },
+ {
+  "id": "neurological",
+  "word": "neurological",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "having to do with the nerves and brain",
+  "sentence": "The doctor ran neurological tests.",
+  "origin": "Greek",
+  "traps": [
+   "neurulogical",
+   "neurrological",
+   "neurologicale"
+  ]
+ },
+ {
+  "id": "eclair",
+  "word": "éclair",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a long pastry filled with cream and topped with chocolate",
+  "sentence": "I bought a chocolate éclair at the bakery.",
+  "origin": "French",
+  "traps": [
+   "éclaire",
+   "éclayr",
+   "écleir"
+  ]
+ },
+ {
+  "id": "ototoxic",
+  "word": "ototoxic",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "harmful to the ears or hearing",
+  "sentence": "Some medicines are ototoxic.",
+  "origin": "Greek",
+  "traps": [
+   "ottotoxic",
+   "ototoksic",
+   "otutoxic"
+  ]
+ },
+ {
+  "id": "eureka",
+  "word": "eureka",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "interjection",
+  "definition": "a cry of joy when you discover something",
+  "sentence": "\"Eureka!\" shouted the scientist.",
+  "origin": "Greek",
+  "traps": [
+   "eureca",
+   "eurekae",
+   "eurreka"
+  ]
+ },
+ {
+  "id": "mysticetes",
+  "word": "mysticetes",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "whales that have baleen instead of teeth",
+  "sentence": "Blue whales and humpbacks are mysticetes.",
+  "origin": "Greek",
+  "traps": [
+   "mystisetes",
+   "mysticites",
+   "mysticetese"
+  ]
+ },
+ {
+  "id": "irascibility",
+  "word": "irascibility",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the quality of getting angry easily",
+  "sentence": "His irascibility made him hard to work with.",
+  "origin": "Latin",
+  "traps": [
+   "irescibility",
+   "irrascibility",
+   "irascibilitey"
+  ]
+ },
+ {
+  "id": "aphrodite",
+  "word": "Aphrodite",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the Greek goddess of love and beauty",
+  "sentence": "Aphrodite was said to rise from the sea.",
+  "origin": "Greek",
+  "traps": [
+   "Afrodite",
+   "Aphrodete",
+   "Aphroddite"
+  ]
+ },
+ {
+  "id": "annelids",
+  "word": "annelids",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "segmented worms, such as earthworms",
+  "sentence": "Earthworms and leeches are annelids.",
+  "origin": "French",
+  "traps": [
+   "annilids",
+   "annellids",
+   "anneleds"
+  ]
+ },
+ {
+  "id": "eritrea",
+  "word": "Eritrea",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a country in East Africa on the Red Sea",
+  "sentence": "Asmara is the capital of Eritrea.",
+  "origin": "Italian (from Greek; place name)",
+  "traps": [
+   "Eritreae",
+   "Erritrea",
+   "Eretrea"
+  ]
+ },
+ {
+  "id": "a-cappella",
+  "word": "a cappella",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverb",
+  "definition": "sung without instruments",
+  "sentence": "The choir sang the song a cappella.",
+  "origin": "Italian",
+  "traps": [
+   "a capella",
+   "a cappellae",
+   "a kappella"
+  ]
+ },
+ {
+  "id": "bogong-moth",
+  "word": "bogong moth",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a dark brown Australian moth that migrates to the mountains",
+  "sentence": "Each bogong moth flies hundreds of miles to cool caves.",
+  "origin": "Australian Aboriginal + English",
+  "traps": [
+   "bogong mothe",
+   "boggong moth",
+   "bogongmoth"
+  ]
+ },
+ {
+  "id": "kerosene",
+  "word": "kerosene",
+  "level": 3,
+  "alternates": [
+   "kerosine"
+  ],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "an oil burned as fuel in lamps and heaters",
+  "sentence": "The old lamp burns kerosene.",
+  "origin": "Greek",
+  "traps": [
+   "kerosen",
+   "kerocene",
+   "cerosene"
+  ]
+ },
+ {
+  "id": "forsythia",
+  "word": "forsythia",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a shrub with bright yellow flowers in early spring",
+  "sentence": "The forsythia bloomed before the trees had leaves.",
+  "origin": "Latin (from a person's name)",
+  "traps": [
+   "fursythia",
+   "forsithia",
+   "forsythiae"
+  ]
+ },
+ {
+  "id": "amharic",
+  "word": "Amharic",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the official language of Ethiopia",
+  "sentence": "My friend's grandmother speaks Amharic.",
+  "origin": "Amharic",
+  "traps": [
+   "Amharec",
+   "Amharice",
+   "Amharric"
+  ]
+ },
+ {
+  "id": "yakuza",
+  "word": "yakuza",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "organized crime gangs in Japan",
+  "sentence": "The movie was about the yakuza.",
+  "origin": "Japanese",
+  "traps": [
+   "yakuzza",
+   "yakuzae",
+   "yacuza"
+  ]
+ },
+ {
+  "id": "pennsylvania",
+  "word": "Pennsylvania",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a state in the northeastern United States",
+  "sentence": "Philadelphia is a city in Pennsylvania.",
+  "origin": "Latin (from a person's name)",
+  "traps": [
+   "Pennsylvaniae",
+   "Pennsylvenia",
+   "Pennsylvannia"
+  ]
+ },
+ {
+  "id": "salicylic-acid",
+  "word": "salicylic acid",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a chemical used in acne medicine and to make aspirin",
+  "sentence": "The face wash contains salicylic acid.",
+  "origin": "French + Latin",
+  "traps": [
+   "salicylic acide",
+   "salicylic asid",
+   "salecylic acid"
+  ]
+ },
+ {
+  "id": "gloucester",
+  "word": "Gloucester",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "glaw ster",
+  "partOfSpeech": "noun",
+  "definition": "a city in England, and a town in Massachusetts",
+  "sentence": "Gloucester is famous for its cathedral.",
+  "origin": "Old English (place name)",
+  "traps": [
+   "Glouccester",
+   "Gloucestor",
+   "Gloucestere"
+  ]
+ },
+ {
+  "id": "sensilla",
+  "word": "sensilla",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "tiny sense organs on insects, like hairs or bristles",
+  "sentence": "The ant's sensilla help it smell food.",
+  "origin": "Latin",
+  "traps": [
+   "sensila",
+   "censilla",
+   "sinsilla"
+  ]
+ },
+ {
+  "id": "ampulla",
+  "word": "ampulla",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small flask, or a swollen part of a tube in the body",
+  "sentence": "The priest kept holy oil in an ampulla.",
+  "origin": "Latin",
+  "traps": [
+   "ampullae",
+   "ampolla",
+   "ampula"
+  ]
+ },
+ {
+  "id": "stomatopods",
+  "word": "stomatopods",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "sea creatures such as mantis shrimp",
+  "sentence": "Stomatopods can punch with amazing speed.",
+  "origin": "Greek",
+  "traps": [
+   "stommatopods",
+   "stumatopods",
+   "stometopods"
+  ]
+ },
+ {
+  "id": "prosciutto",
+  "word": "prosciutto",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "pruh shoo toh",
+  "partOfSpeech": "noun",
+  "definition": "thinly sliced dry-cured Italian ham",
+  "sentence": "The sandwich had prosciutto and cheese.",
+  "origin": "Italian",
+  "traps": [
+   "prosciuttoe",
+   "prosciuto",
+   "prusciutto"
+  ]
+ },
+ {
+  "id": "eponymous",
+  "word": "eponymous",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "named after a particular person",
+  "sentence": "The singer's first album was eponymous.",
+  "origin": "Greek",
+  "traps": [
+   "epponymous",
+   "eponymus",
+   "eponymious"
+  ]
+ },
+ {
+  "id": "solenodon",
+  "word": "solenodon",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a small, venomous mammal from Cuba and Hispaniola that looks like a shrew",
+  "sentence": "The solenodon has a long, flexible snout.",
+  "origin": "Greek",
+  "traps": [
+   "sollenodon",
+   "sulenodon",
+   "solinodon"
+  ]
+ },
+ {
+  "id": "frankincense",
+  "word": "frankincense",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a sweet-smelling tree resin burned as incense",
+  "sentence": "The room smelled of frankincense.",
+  "origin": "Old French",
+  "traps": [
+   "frankincinse",
+   "frankincens",
+   "frankinsense"
+  ]
+ },
+ {
+  "id": "chitinous",
+  "word": "chitinous",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "made of chitin, the hard material of insect shells",
+  "sentence": "Beetles have chitinous wings.",
+  "origin": "Greek",
+  "traps": [
+   "chittinous",
+   "chitinus",
+   "chitinious"
+  ]
+ },
+ {
+  "id": "presbyterian",
+  "word": "Presbyterian",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjective",
+  "definition": "belonging to a Protestant church governed by elders",
+  "sentence": "They go to the Presbyterian church on Main Street.",
+  "origin": "Greek",
+  "traps": [
+   "Presbyterrian",
+   "Presbyteriane",
+   "Prisbyterian"
+  ]
+ },
+ {
+  "id": "sierra-leone",
+  "word": "Sierra Leone",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a country in West Africa",
+  "sentence": "Freetown is the capital of Sierra Leone.",
+  "origin": "Portuguese (place name)",
+  "traps": [
+   "Sierre leone",
+   "Siera leone",
+   "Sierra leonne"
+  ]
+ },
+ {
+  "id": "trichobothria",
+  "word": "trichobothria",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "trick oh both ree uh",
+  "partOfSpeech": "noun",
+  "definition": "long, thin hairs on spiders that sense air movement",
+  "sentence": "The spider's trichobothria detect a fly's wingbeats.",
+  "origin": "Greek",
+  "traps": [
+   "trishobothria",
+   "trichubothria",
+   "trichobothriae"
+  ]
+ },
+ {
+  "id": "krio",
+  "word": "Krio",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "kree oh",
+  "partOfSpeech": "noun",
+  "definition": "an English-based language spoken in Sierra Leone",
+  "sentence": "Many people in Freetown speak Krio.",
+  "origin": "English (Creole)",
+  "traps": [
+   "Krioe",
+   "Crio",
+   "Kreo"
+  ]
+ },
+ {
+  "id": "lactobacillus",
+  "word": "lactobacillus",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a kind of helpful bacteria found in yogurt",
+  "sentence": "Yogurt contains lactobacillus.",
+  "origin": "Latin",
+  "traps": [
+   "lactobasillus",
+   "lactobacilluse",
+   "lactobbacillus"
+  ]
+ },
+ {
+  "id": "bildungsroman",
+  "word": "Bildungsroman",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "bill doongs roh mahn",
+  "partOfSpeech": "noun",
+  "definition": "a novel about a young person growing up",
+  "sentence": "The book is a Bildungsroman about a girl in Iowa.",
+  "origin": "German",
+  "traps": [
+   "Bildungsruman",
+   "Bildongsroman",
+   "Bildungsromman"
+  ]
+ },
+ {
+  "id": "cappadocia",
+  "word": "Cappadocia",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "a region in central Turkey known for its rock formations",
+  "sentence": "We rode a hot-air balloon over Cappadocia.",
+  "origin": "Greek (place name)",
+  "traps": [
+   "Cappadosia",
+   "Capadocia",
+   "Cappaddocia"
+  ]
+ },
+ {
+  "id": "addis-ababa",
+  "word": "Addis Ababa",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "noun",
+  "definition": "the capital city of Ethiopia",
+  "sentence": "Addis Ababa is high in the mountains.",
+  "origin": "Amharic (place name)",
+  "traps": [
+   "Addisababa",
+   "Adis ababa",
+   "Addis abbaba"
+  ]
+ },
+ {
+  "id": "spes-phthisica",
+  "word": "spes phthisica",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "spess tiz ih kuh",
+  "partOfSpeech": "noun",
+  "definition": "the hopeful mood sometimes seen in people with tuberculosis",
+  "sentence": "The doctor described the patient's spes phthisica.",
+  "origin": "Latin",
+  "traps": [
+   "spes phthesica",
+   "spes phthisika",
+   "spes phthicica"
+  ]
+ },
+ {
+  "id": "vibrissae",
+  "word": "vibrissae",
+  "level": 3,
+  "alternates": [],
+  "sayAs": "vye briss ee",
+  "partOfSpeech": "noun",
+  "definition": "stiff whiskers, like a cat's",
+  "sentence": "A cat uses its vibrissae to feel its way in the dark.",
+  "origin": "Latin",
+  "traps": [
+   "vibrissa",
+   "vebrissae",
+   "vibrisae"
+  ]
+ }
+]

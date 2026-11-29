@@ -1,0 +1,134 @@
+<style>
+.vs-wrap{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.vs-opt{cursor:pointer;border-radius:22px;padding:10px;border:3px solid transparent;transition:transform .25s,border-color .25s;background:transparent}
+.vs-opt:hover{transform:translateY(-6px)}
+.vs-opt.selected{border-color:#6c5ce7}
+.vs-name{text-align:center;font-weight:700;font-size:18px;margin:10px 0 2px}
+.vs-desc{text-align:center;font-size:13px;opacity:.75;max-width:290px;margin:0 auto 6px}
+.phone{width:290px;height:560px;border-radius:34px;overflow:hidden;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.25);font-family:"Nunito","Segoe UI",system-ui,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 20px 6px;font-weight:800;font-size:14px}
+.pill{padding:5px 11px;border-radius:999px;font-size:12px;font-weight:800}
+.prog{height:9px;border-radius:9px;margin:10px 20px;overflow:hidden}
+.prog>i{display:block;height:100%;width:55%;border-radius:9px;animation:grow 2.5s ease-in-out infinite alternate}
+@keyframes grow{from{width:40%}to{width:62%}}
+.lvl{text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;margin-top:14px}
+.spk{width:118px;height:118px;border-radius:50%;margin:22px auto 10px;display:flex;align-items:center;justify-content:center;font-size:48px;position:relative}
+.spk::before,.spk::after{content:"";position:absolute;inset:0;border-radius:50%;animation:ring 2s ease-out infinite}
+.spk::after{animation-delay:1s}
+@keyframes ring{from{transform:scale(1);opacity:.6}to{transform:scale(1.6);opacity:0}}
+.hint{text-align:center;font-size:13px;font-weight:700;opacity:.8}
+.helpers{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 16px}
+.helpers span{font-size:11.5px;font-weight:800;padding:6px 10px;border-radius:999px}
+.input{margin:14px 22px 0;height:50px;border-radius:16px;display:flex;align-items:center;padding:0 16px;font-size:22px;font-weight:800;letter-spacing:.08em}
+.caret{display:inline-block;width:3px;height:26px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{margin:14px 22px;height:50px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;letter-spacing:.04em}
+.toast{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);padding:8px 14px;border-radius:999px;font-weight:900;font-size:13px;white-space:nowrap;animation:pop 3s ease-in-out infinite}
+@keyframes pop{0%,55%{opacity:0;transform:translate(-50%,14px) scale(.8)}65%,90%{opacity:1;transform:translate(-50%,0) scale(1.05)}100%{opacity:0;transform:translate(-50%,-8px) scale(1)}}
+.conf{position:absolute;width:8px;height:12px;border-radius:2px;top:-20px;animation:fall 3s linear infinite}
+@keyframes fall{0%,55%{top:-20px;opacity:0}60%{opacity:1}100%{top:110%;transform:rotate(540deg);opacity:1}}
+
+/* A: Honey Pop */
+.a{background:linear-gradient(170deg,#fff6d6 0%,#ffe08a 55%,#ffc94d 100%);color:#2b2350}
+.a .pill{background:#2b2350;color:#ffd84d}
+.a .prog{background:rgba(43,35,80,.12)}.a .prog>i{background:linear-gradient(90deg,#ff8a3d,#ff5d8f)}
+.a .spk{background:#2b2350;color:#ffd84d;box-shadow:0 10px 0 #18123a}
+.a .spk::before,.a .spk::after{border:4px solid #2b2350}
+.a .helpers span{background:#fff;color:#2b2350;box-shadow:0 3px 0 rgba(43,35,80,.18)}
+.a .input{background:#fff;border:3px solid #2b2350}.a .caret{background:#ff5d8f}
+.a .btn{background:#ff5d8f;color:#fff;box-shadow:0 6px 0 #c93a69}
+.a .toast{background:#2b2350;color:#ffd84d}
+.a .hex{position:absolute;font-size:70px;opacity:.12;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+
+/* B: Neon Arcade */
+.b{background:radial-gradient(circle at 30% 10%,#3b1d7a 0%,#160b33 60%,#0b0620 100%);color:#efeaff}
+.b .pill{background:rgba(0,255,214,.12);color:#00ffd6;border:1px solid #00ffd6;box-shadow:0 0 12px rgba(0,255,214,.5)}
+.b .prog{background:rgba(255,255,255,.08)}.b .prog>i{background:linear-gradient(90deg,#00ffd6,#ff3df0);box-shadow:0 0 14px #ff3df0}
+.b .lvl{color:#ff3df0;text-shadow:0 0 10px #ff3df0}
+.b .spk{background:linear-gradient(135deg,#ff3df0,#7b5cff);box-shadow:0 0 30px rgba(255,61,240,.7)}
+.b .spk::before,.b .spk::after{border:3px solid #00ffd6}
+.b .helpers span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);color:#cfc6ff}
+.b .input{background:rgba(255,255,255,.06);border:2px solid #7b5cff;box-shadow:0 0 18px rgba(123,92,255,.6);color:#fff}.b .caret{background:#00ffd6}
+.b .btn{background:linear-gradient(90deg,#00ffd6,#7b5cff);color:#0b0620;box-shadow:0 0 22px rgba(0,255,214,.6)}
+.b .toast{background:#00ffd6;color:#0b0620;box-shadow:0 0 20px #00ffd6}
+.b .star{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+
+/* C: Pastel Dream */
+.c{background:linear-gradient(160deg,#c9f2ff 0%,#e7d7ff 45%,#ffd9e8 100%);color:#3d3a5c}
+.c .pill{background:rgba(255,255,255,.6);color:#7a5af8;backdrop-filter:blur(6px)}
+.c .prog{background:rgba(255,255,255,.6)}.c .prog>i{background:linear-gradient(90deg,#7ee8c7,#a78bfa,#f9a8d4)}
+.c .lvl{color:#7a5af8}
+.c .spk{background:rgba(255,255,255,.55);backdrop-filter:blur(10px);box-shadow:0 12px 30px rgba(122,90,248,.25);border:2px solid rgba(255,255,255,.9)}
+.c .spk::before,.c .spk::after{border:3px solid rgba(167,139,250,.7)}
+.c .helpers span{background:rgba(255,255,255,.65);color:#5b4bb7}
+.c .input{background:rgba(255,255,255,.75);border:2px solid #fff;box-shadow:0 6px 18px rgba(122,90,248,.15)}.c .caret{background:#a78bfa}
+.c .btn{background:linear-gradient(90deg,#a78bfa,#f472b6);color:#fff;box-shadow:0 10px 22px rgba(244,114,182,.35)}
+.c .toast{background:#fff;color:#7a5af8;box-shadow:0 8px 20px rgba(122,90,248,.25)}
+.c .blob{position:absolute;border-radius:50%;filter:blur(30px);opacity:.55;animation:drift 8s ease-in-out infinite}
+@keyframes drift{50%{transform:translate(20px,-25px) scale(1.15)}}
+.vs-wrap .vs-opt.option{display:block!important;flex:0 0 auto;width:auto;padding:10px;background:transparent}
+.vs-wrap .vs-opt.option > *{margin-left:auto;margin-right:auto}
+</style>
+
+<h2>Which look feels right for the study app?</h2>
+<p class="subtitle">Same "Type it" screen in three styles. Everything moves: the speaker pulses, the cursor blinks, and a correct answer pops up with confetti. Click the one you like best (or tell me what to mix).</p>
+
+<div class="vs-wrap">
+  <div class="vs-opt option" data-choice="honey-pop" onclick="toggleSelect(this)">
+    <div class="phone a">
+      <div class="hex" style="top:60px;right:-10px">⬢</div><div class="hex" style="bottom:40px;left:-16px;animation-delay:2s">⬢</div>
+      <div class="top"><span>🐝 Spelling Bee</span><span class="pill">🔥 6 streak</span></div>
+      <div class="prog"><i></i></div>
+      <div class="lvl">Two Bee · word 11 of 20</div>
+      <div class="spk">🔊</div>
+      <div class="hint">Tap to hear it again</div>
+      <div class="helpers"><span>🐢 Slower</span><span>📖 Definition</span><span>💬 Sentence</span><span>🌍 Origin</span></div>
+      <div class="input">rendezv<span class="caret"></span></div>
+      <div class="btn">CHECK ✓</div>
+      <div class="toast">🎉 Nailed it! +10</div>
+      <div class="conf" style="left:20%;background:#ff5d8f"></div><div class="conf" style="left:45%;background:#2b2350;animation-delay:.2s"></div><div class="conf" style="left:70%;background:#ff8a3d;animation-delay:.1s"></div><div class="conf" style="left:85%;background:#fff;animation-delay:.3s"></div>
+    </div>
+    <div class="vs-name">A · Honey Pop</div>
+    <div class="vs-desc">Warm honey yellow with navy and pink. Chunky, bouncy buttons, like a fun game. Most "bee".</div>
+  </div>
+
+  <div class="vs-opt option" data-choice="neon-arcade" onclick="toggleSelect(this)">
+    <div class="phone b">
+      <div class="star" style="top:40px;left:30px"></div><div class="star" style="top:120px;right:40px;animation-delay:.8s"></div><div class="star" style="top:300px;left:20px;animation-delay:1.4s"></div><div class="star" style="bottom:60px;right:26px;animation-delay:.4s"></div>
+      <div class="top"><span>⚡ SPELL ARCADE</span><span class="pill">🔥 6 STREAK</span></div>
+      <div class="prog"><i></i></div>
+      <div class="lvl">Two Bee · word 11 / 20</div>
+      <div class="spk">🔊</div>
+      <div class="hint">Tap to hear it again</div>
+      <div class="helpers"><span>🐢 Slower</span><span>📖 Definition</span><span>💬 Sentence</span><span>🌍 Origin</span></div>
+      <div class="input">rendezv<span class="caret"></span></div>
+      <div class="btn">CHECK ▶</div>
+      <div class="toast">✨ PERFECT! +10 XP</div>
+      <div class="conf" style="left:20%;background:#00ffd6"></div><div class="conf" style="left:45%;background:#ff3df0;animation-delay:.2s"></div><div class="conf" style="left:70%;background:#7b5cff;animation-delay:.1s"></div><div class="conf" style="left:85%;background:#fff;animation-delay:.3s"></div>
+    </div>
+    <div class="vs-name">B · Neon Arcade</div>
+    <div class="vs-desc">Dark purple night sky with glowing neon. Feels like a video game: XP, streaks, glow effects.</div>
+  </div>
+
+  <div class="vs-opt option" data-choice="pastel-dream" onclick="toggleSelect(this)">
+    <div class="phone c">
+      <div class="blob" style="width:160px;height:160px;background:#7ee8c7;top:-30px;left:-40px"></div><div class="blob" style="width:180px;height:180px;background:#f9a8d4;bottom:-40px;right:-50px;animation-delay:3s"></div>
+      <div style="position:relative">
+      <div class="top"><span>✿ Spelling Bee</span><span class="pill">🔥 6 streak</span></div>
+      <div class="prog"><i></i></div>
+      <div class="lvl">Two Bee · word 11 of 20</div>
+      <div class="spk">🔊</div>
+      <div class="hint">Tap to hear it again</div>
+      <div class="helpers"><span>🐢 Slower</span><span>📖 Definition</span><span>💬 Sentence</span><span>🌍 Origin</span></div>
+      <div class="input">rendezv<span class="caret"></span></div>
+      <div class="btn">Check</div>
+      </div>
+      <div class="toast">🌸 Beautiful! +10</div>
+      <div class="conf" style="left:20%;background:#a78bfa"></div><div class="conf" style="left:45%;background:#f472b6;animation-delay:.2s"></div><div class="conf" style="left:70%;background:#7ee8c7;animation-delay:.1s"></div><div class="conf" style="left:85%;background:#fff;animation-delay:.3s"></div>
+    </div>
+    <div class="vs-name">C · Pastel Dream</div>
+    <div class="vs-desc">Soft mint, lavender and pink with frosted glass and slow floating color blobs. Calm but polished.</div>
+  </div>
+</div>
