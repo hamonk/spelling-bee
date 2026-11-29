@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyResult } from "./review";
+import { applyResult, type WordProgress } from "./review";
 
 describe("applyResult", () => {
   it("new + right → known", () => {
@@ -23,7 +23,7 @@ describe("applyResult", () => {
     expect(p).toMatchObject({ state: "trouble", streak: 0, misses: 2 });
   });
   it("pick can't make the 3rd in a row", () => {
-    let p = { state: "trouble" as const, streak: 2, misses: 1, lastSeen: 0 };
+    let p: WordProgress = { state: "trouble", streak: 2, misses: 1, lastSeen: 0 };
     p = applyResult(p, true, "pick", 5);
     expect(p).toMatchObject({ state: "trouble", streak: 2 });
   });
