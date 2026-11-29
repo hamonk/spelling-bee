@@ -24,6 +24,8 @@ wrong, until they can spell the whole list.
   coming back. A word right on the first try "slowly fades into the background".
 - **Progress view** per level: mastered / shaky / not seen yet.
 - Works on phone, tablet and laptop browsers. Free hosting, no account, no install.
+- **Pretty and engaging** (the user's words: "beautiful colors and nice animations",
+  not "ugly or too simple"), in the **Honey Pop** style the user picked (see below).
 
 ## Non-goals (v1)
 
@@ -143,13 +145,34 @@ Each word has a `box` from 0 to 5 plus a `dueAt` date. "Unseen" is no record.
   and also shown as text (the sentence's text shows the target word as "____").
 - If no voice is available, show a clear message (the app is unusable without one).
 
+### Visual style: Honey Pop (picked by the user)
+
+Reference mockup: `assets/2026-11-29-visual-style-mockups.html` (option A).
+
+- **Colors:** honey gradient background (`#fff6d6` → `#ffe08a` → `#ffc94d`), deep navy
+  ink (`#2b2350`), hot pink action color (`#ff5d8f`) with an orange accent (`#ff8a3d`), white cards.
+- **Shapes:** rounded, chunky "3D" buttons with a solid darker bottom shadow that press
+  down on tap. Pill-shaped helper chips. A large round navy speaker button.
+- **Type:** a rounded, friendly font (e.g. Nunito), heavy weights for headings and the answer box.
+- **Motion:**
+  - pulsing rings around the speaker while it talks
+  - a progress bar that fills smoothly
+  - a streak counter in the header
+  - confetti and a "Nailed it!" pop-up on a correct answer
+  - a gentle shake plus a letter-by-letter reveal of the right spelling on a miss
+  - slowly floating honeycomb shapes in the background
+  - a card flip for flashcards
+- **Accessibility:** respect `prefers-reduced-motion` (turn the animations off).
+  Keep the text contrast readable on the yellow background.
+- Emoji icons are fine (🐝 🔊 🐢 📖 💬 🌍 🔥).
+
 ### Hosting
 
 - GitHub Action on push to `main`: install, test, build, deploy to GitHub Pages.
 
 ## Left to the builder
 
-- Visual design, layout and copy. Keep it clean and readable on a phone.
+- Layout of screens other than the mocked one, and copy, in the Honey Pop style.
 - Exact queue mixing and the "~3 other words" re-show gap.
 - Which words need a `sayAs` (spot-check the built-in voice on the Three Bee list).
 - A data-validation test: every PDF word is present once, at the right level;
