@@ -5,10 +5,13 @@
 A 12-year-old 7th grader is preparing for their **school spelling bee** using the
 official *2026-2027 School Spelling Bee Study List* (Scripps). They study **alone**,
 so the app has to say the words for them. The list has three levels: One Bee
-(156 words), Two Bee (160) and Three Bee (171).
+(about 480 entries in total).
 
-Success: short, regular sessions that spend time on the words they actually get
-wrong, until they can spell the whole list.
+**The bee is Wednesday 2026-12-02, and today is Sunday 2026-11-29.** That leaves about
+three study days (Sun, Mon, Tue). The site must be online today.
+
+Success: by Tuesday night, every word on the list has been heard and spelled at least
+once, and the words they got wrong have been drilled until they get them right.
 
 ## Goals
 
@@ -104,37 +107,45 @@ One entry per list item:
 - On a wrong answer, show the correct spelling next to the learner's attempt with
   the differing letters highlighted, then speak the word again.
 
-### Review memory (shared by all modes)
+### Review memory (shared by all modes): 3-day cram
 
-Each word has a `box` from 0 to 5 plus a `dueAt` date. "Unseen" is no record.
+Spacing words out over days doesn't fit a bee three days away, so review works
+within sessions, not on a calendar. Each word is in one of these states:
 
-| Box | Comes back after |
+| State | Meaning |
 |---|---|
-| 0 | later in the same session (after ~3 other words) |
-| 1 | 1 day |
-| 2 | 3 days |
-| 3 | 7 days |
-| 4 | 14 days |
-| 5 | 30 days (counts as **mastered**) |
+| **New** | not seen yet |
+| **Trouble** | missed at least once and not yet fixed |
+| **Known** | right on the first try, or fixed (3 right in a row after a miss) |
 
-- **First time seen and right** → box 3 (fades fast, as the user asked).
-- **Right** → box + 1.
-- **Wrong** → box 0. The word must then be answered right **3 times in a row** before it
-  can leave box 1. That matches "if I get a word wrong three times... it keeps coming back".
-- **Pick it** is easier than typing, so a right answer there can't move a word past box 2.
-  Only Type it and flashcards can master a word.
-- Progress view: *mastered* = box ≥ 4, *shaky* = box 0–2 or missed in the last 2 sessions,
-  *learning* = everything else seen, *not seen* = no record.
+- **Right the first time** → Known. Known words only come back to fill a session
+  when there's nothing else, or in the "Known check" (below). This is the "fade into
+  the background" the user asked for.
+- **Wrong** → Trouble, with a streak of 0. The word comes back after ~3 other words
+  in the same session, and again in every later session, until it is right
+  **3 times in a row**. Then it becomes Known.
+- Trouble words also keep a miss count. Words missed more often come first.
+- **Pick it** is easier than typing. A right answer there adds to the streak, but it
+  can't make the 3rd one in a row: the final right answer must come from Type it
+  or flashcards.
+- **Known check** (a home-screen button, for Tuesday): one quick pass over Known words.
+  A miss sends the word back to Trouble.
 
 ### Session flow
 
-1. Home: pick level(s) (default: all three), mode, and length (10 / 20 / 40 words; default 20).
-2. Queue order: overdue words first (box 0 before others), then new words, then
-   not-yet-due words to fill in if needed.
-3. Each question auto-speaks once after the learner taps to start (iOS only lets a page
-   speak after a tap). Helper buttons stay available until they answer.
-4. End-of-session screen: score, words missed (tap to hear again), and a
-   "practice my misses again" button.
+1. **Home** shows the countdown and coverage. For example: "Bee in 3 days · 212 of 480
+   words seen · 37 trouble words · Today's goal: 90 new words". Today's goal is the
+   New words left, divided by the study days left (counting today, through Tuesday).
+   The bee date is a setting, prefilled with 2026-12-02.
+2. Pick the mode and the length (10 / 20 / 40 words; default 20). Levels: all by default,
+   with a filter.
+3. **Queue order:** Trouble words first (most misses first), then New words in list
+   order (One Bee → Two Bee → Three Bee), then Known words to fill the session if needed.
+4. Each question speaks automatically, after the first tap that starts the session
+   (iOS only lets a page speak after a tap). The helper buttons stay available
+   until they answer.
+5. **End of session:** score, the words missed (tap one to hear it again), and buttons for
+   "practice my misses" and "keep going".
 
 ### Voice
 
@@ -173,7 +184,7 @@ Reference mockup: `assets/2026-11-29-visual-style-mockups.html` (option A).
 ## Left to the builder
 
 - Layout of screens other than the mocked one, and copy, in the Honey Pop style.
-- Exact queue mixing and the "~3 other words" re-show gap.
+- Exact queue mixing and the "~3 other words" gap before a missed word returns.
 - Which words need a `sayAs` (spot-check the built-in voice on the Three Bee list).
 - A data-validation test: every PDF word is present once, at the right level;
   traps are distinct and not valid spellings; required fields are non-empty.
