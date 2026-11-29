@@ -25,7 +25,7 @@ once, and the words they got wrong have been drilled until they get them right.
     then mark yourself right or wrong.
 - **Review that adapts** (the user's words): a word missed several times keeps
   coming back. A word right on the first try "slowly fades into the background".
-- **Progress view** per level: mastered / shaky / not seen yet.
+- **Progress view** per level: Known / Trouble / New counts, plus a list of Trouble words.
 - Works on phone, tablet and laptop browsers. Free hosting, no account, no install.
 - **Pretty and engaging** (the user's words: "beautiful colors and nice animations",
   not "ugly or too simple"), in the **Honey Pop** style the user picked (see below).
@@ -43,7 +43,7 @@ once, and the words they got wrong have been drilled until they get them right.
 - A wrong pronunciation, definition or spelling in the data. That teaches the
   wrong thing, which is worse than missing a feature.
 - Marking a correct answer wrong (e.g. an accepted alternate spelling, or a missing accent).
-- Grinding: long forced sessions, or mastered words coming back too often.
+- Grinding: long forced sessions, or Known words coming back too often.
 
 ## Constraints
 
