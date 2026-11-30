@@ -91,8 +91,22 @@ p { margin: 6px 0; }
 .clue .card { animation: enter .25s ease-out; font-weight: 700; }
 .clue .card b { text-transform: uppercase; font-size: 11px; letter-spacing: .12em; opacity: .6; display: block; margin-bottom: 2px; }
 
-.answer { width: 100%; font: inherit; font-size: 26px; font-weight: 900; letter-spacing: .06em; padding: 14px 18px; border-radius: var(--radius); border: 3px solid var(--ink); background: var(--white); color: var(--ink); outline: none; margin: 10px 0 14px; caret-color: var(--pink); }
-.answer:focus { box-shadow: 0 0 0 5px rgba(255,93,143,.3); }
+.answer { display: flex; align-items: center; min-height: 64px; width: 100%; font-size: 26px; font-weight: 900; letter-spacing: .06em; padding: 12px 18px; border-radius: var(--radius); border: 3px solid var(--ink); background: var(--white); color: var(--ink); margin: 10px 0 12px; box-shadow: 0 0 0 5px rgba(255,93,143,.25); overflow-wrap: anywhere; }
+.answer-text { white-space: pre-wrap; }
+.answer.empty .answer-text::before { content: "tap the letters…"; opacity: .35; }
+.answer .caret { display: inline-block; width: 3px; height: 30px; margin-left: 2px; background: var(--pink); border-radius: 2px; animation: blink 1s steps(1) infinite; flex: none; }
+.answer.empty .caret { order: -1; margin: 0 6px 0 0; }
+.answer.locked { box-shadow: none; }
+.answer.locked .caret { display: none; }
+@keyframes blink { 50% { opacity: 0; } }
+.keyboard { display: grid; gap: 7px; margin: 0 -8px 14px; user-select: none; -webkit-user-select: none; }
+.kb-row { display: flex; gap: 5px; justify-content: center; }
+.kb-key { flex: 0 1 34px; min-width: 0; height: 46px; border: 0; border-radius: 10px; font: inherit; font-size: 20px; font-weight: 900; background: var(--white); color: var(--ink); box-shadow: 0 4px 0 rgba(43,35,80,.22); cursor: pointer; touch-action: manipulation; padding: 0; transition: transform .06s, box-shadow .06s; }
+.kb-key.wide { flex-basis: 56px; background: var(--ink); color: var(--honey); box-shadow: 0 4px 0 var(--ink-dark); }
+.kb-key.space { flex-basis: 200px; font-size: 15px; }
+.kb-key:active, .kb-key.pressed { transform: translateY(3px); box-shadow: 0 1px 0 rgba(43,35,80,.22); }
+.kb-key.pressed { animation: keypop .18s ease-out; }
+@keyframes keypop { 50% { background: var(--honey); } }
 .shake { animation: shake .45s; }
 @keyframes shake { 20%, 60% { transform: translateX(-10px); } 40%, 80% { transform: translateX(10px); } }
 
@@ -139,5 +153,3 @@ p { margin: 6px 0; }
 .toggle-btn { font: inherit; font-weight: 900; font-size: 15px; border: 0; border-radius: 999px; padding: 10px 12px; cursor: pointer; background: transparent; color: var(--ink); transition: background .25s, color .25s, transform .1s; }
 .toggle-btn.on { background: var(--ink); color: var(--honey); box-shadow: 0 4px 0 var(--ink-dark); }
 .toggle-btn:active { transform: translateY(2px); }
-.accents { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: -4px 0 14px; }
-.chip.accent { font-size: 20px; min-width: 40px; padding: 8px 6px; }
