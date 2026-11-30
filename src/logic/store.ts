@@ -1,20 +1,28 @@
-import type { Level } from "../data/types";
+import type { Lang, Level } from "../data/types";
 import type { Progress } from "./review";
 
 export interface Settings {
+  list: Lang;
   beeDate: string;
   voiceURI: string | null;
   rate: number;
   length: 10 | 20 | 40;
   levels: Level[];
+  esBeeDate: string;
+  esVoiceURI: string | null;
+  esLevels: Level[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  list: "en",
   beeDate: "2026-12-02",
   voiceURI: null,
   rate: 0.9,
   length: 20,
   levels: [1, 2, 3],
+  esBeeDate: "2026-12-02",
+  esVoiceURI: null,
+  esLevels: [1, 2, 3, 4],
 };
 
 const PROGRESS_KEY = "sb.v1.progress";

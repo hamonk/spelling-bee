@@ -25,3 +25,11 @@ describe("store", () => {
   });
   it("defaults the bee date to 2026-12-02", () => expect(DEFAULT_SETTINGS.beeDate).toBe("2026-12-02"));
 });
+
+describe("store migration", () => {
+  it("fills Spanish defaults into settings saved before the toggle existed", () => {
+    localStorage.setItem("sb.v1.settings", JSON.stringify({ beeDate: "2026-12-02", voiceURI: null, rate: 1, length: 10, levels: [2] }));
+    const s = loadSettings();
+    expect(s).toMatchObject({ list: "en", levels: [2], rate: 1, esLevels: [1, 2, 3, 4], esBeeDate: "2026-12-02" });
+  });
+});

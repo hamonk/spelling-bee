@@ -1,0 +1,157 @@
+abandonar|verbo|francés|dejar solo a alguien o algo|Nunca hay que abandonar a una mascota.
+acariciar|verbo|italiano|tocar suavemente con cariño|Me gusta acariciar a mi gato.
+aclarar|verbo|latín|explicar algo para que se entienda mejor|La maestra va a aclarar la duda.
+aconsejable|adjetivo|latín|que es buena idea hacerlo|Es aconsejable llevar paraguas hoy.
+agresividad|sustantivo|latín|tendencia a atacar o a ser violento|El perro mostró agresividad con el cartero.
+agudizar|verbo|latín|hacer algo más agudo o más intenso|Hay que agudizar el oído para escuchar.
+albañil|sustantivo|árabe|persona que construye con ladrillos y cemento|El albañil levantó la pared.
+alentar|verbo|latín|animar a alguien a seguir|Vamos a alentar a nuestro equipo.
+amontonado|adjetivo|latín|puesto uno encima de otro sin orden|El montón de papel quedó amontonado en la mesa.
+anfitrión|sustantivo|griego|persona que recibe invitados en su casa|El anfitrión nos ofreció pastel.
+banderola|sustantivo|italiano|bandera pequeña|Cada niño llevaba una banderola.
+barriga|sustantivo|español|vientre, panza|Me duele la barriga.
+blanquinegro|adjetivo|español|de color blanco y negro|El panda tiene un pelaje blanquinegro.
+bocina|sustantivo|latín|aparato que hace un sonido fuerte en los carros|El chofer tocó la bocina.
+boquiabierto|adjetivo|español|con la boca abierta por la sorpresa|Me quedé boquiabierto con el truco de magia.
+braceo|sustantivo|latín|movimiento de los brazos al nadar|Su braceo es muy rápido en la piscina.
+bullicio|sustantivo|latín|ruido de mucha gente junta|Había mucho bullicio en el mercado.
+burlón|adjetivo|español|que se ríe de los demás|Mi primo es muy burlón con todos.
+cabalgar|verbo|latín|montar a caballo|Aprendí a cabalgar en el rancho.
+campanilla|sustantivo|latín|campana pequeña|La campanilla sonó en la puerta.
+cántico|sustantivo|latín|canto, sobre todo religioso o de grupo|Los aficionados entonaron un cántico.
+cartucho|sustantivo|italiano|tubo con tinta o pólvora que se pone en una máquina|La impresora necesita un cartucho nuevo.
+cátedra|sustantivo|griego|puesto de un profesor en una universidad|La profesora tiene una cátedra de historia.
+ceniza|sustantivo|latín|polvo gris que queda después de quemar algo|El volcán cubrió el pueblo de ceniza.
+ceño|sustantivo|latín|gesto de enojo al arrugar la frente|Puso el ceño fruncido cuando perdió.
+cloaca|sustantivo|latín|tubería por donde van las aguas sucias|Las ratas viven en la cloaca.
+compaginar|verbo|latín|hacer que dos cosas funcionen juntas|Es difícil compaginar el deporte y los estudios.
+cordillera|sustantivo|latín|cadena de montañas|Los Andes son una cordillera muy larga.
+desafinado|adjetivo|español|que suena mal porque no está en el tono correcto|El piano está desafinado.
+desajuste|sustantivo|español|falta de ajuste u orden|Hubo un desajuste en el horario.
+desempleo|sustantivo|español|falta de trabajo|El desempleo bajó este año.
+despechado|adjetivo|latín|enojado y triste por un desengaño|Se fue despechado después de la discusión.
+diminuto|adjetivo|latín|muy pequeño|Vimos un insecto diminuto en la hoja.
+dulzura|sustantivo|latín|cualidad de ser dulce o tierno|Habla con dulzura a los bebés.
+duración|sustantivo|latín|tiempo que dura algo|La duración de la película es de dos horas.
+elástico|adjetivo|griego|que se estira y vuelve a su forma|El cordón es elástico.
+emigrante|sustantivo|latín|persona que se va de su país para vivir en otro|Mi bisabuelo fue un emigrante italiano.
+empujada|sustantivo|latín|acción de empujar|Le di una empujada a la puerta.
+encrucijada|sustantivo|latín|lugar donde se cruzan caminos, o una decisión difícil|Llegamos a una encrucijada en el bosque.
+enriquecer|verbo|germánico|hacer más rico o mejor|Leer puede enriquecer tu vocabulario.
+esqueleto|sustantivo|griego|conjunto de huesos del cuerpo|El esqueleto humano tiene doscientos seis huesos.
+exigente|adjetivo|latín|que pide mucho de los demás|El entrenador es muy exigente.
+fastidiar|verbo|latín|molestar|Deja de fastidiar a tu hermana.
+fichar|verbo|francés|contratar a un jugador, o registrar la entrada al trabajo|El equipo quiere fichar a un nuevo portero.
+flaquear|verbo|latín|perder fuerza o ánimo|No vamos a flaquear en el último minuto.
+flujo|sustantivo|latín|movimiento continuo de un líquido o de cosas|El flujo del río es muy fuerte.
+folletín|sustantivo|italiano|historia publicada por partes, o una telenovela|Mi abuela lee un folletín en el periódico.
+frescor|sustantivo|germánico|frío agradable|Sentimos el frescor de la mañana.
+frigorífico|sustantivo|latín|refrigerador, nevera|Guarda la leche en el frigorífico.
+globalización|sustantivo|latín|proceso en que los países se conectan más entre sí|La globalización une a los mercados del mundo.
+grieta|sustantivo|latín|abertura larga y estrecha en una superficie|Hay una grieta en la pared.
+gruñido|sustantivo|latín|sonido ronco de un animal enojado|El perro soltó un gruñido.
+guarida|sustantivo|germánico|lugar donde se esconden los animales|El oso volvió a su guarida.
+guerrero|sustantivo|germánico|persona que lucha en una guerra|El guerrero llevaba un escudo.
+guiño|sustantivo|germánico|acción de cerrar un ojo como señal|Me hizo un guiño para que guardara el secreto.
+hálito|sustantivo|latín|aliento, aire que sale de la boca|El frío hacía visible su hálito.
+hazaña|sustantivo|árabe|acción valiente e importante|Escalar la montaña fue una hazaña.
+herencia|sustantivo|latín|lo que se recibe de alguien que murió, o lo que se hereda de los padres|Los ojos azules son una herencia de mi madre.
+hermético|adjetivo|griego|cerrado de forma que no entra el aire|Guarda la comida en un frasco hermético.
+hipócrita|sustantivo|griego|persona que finge sentimientos o ideas que no tiene|No seas hipócrita y dime la verdad.
+hormiguero|sustantivo|latín|lugar donde viven las hormigas|Encontramos un hormiguero en el jardín.
+hoyo|sustantivo|latín|agujero en la tierra|El perro hizo un hoyo en el patio.
+igualdad|sustantivo|latín|trato igual para todas las personas|Todos merecen igualdad de derechos.
+imponer|verbo|latín|obligar a aceptar algo|El árbitro tuvo que imponer orden.
+impresionante|adjetivo|latín|que causa mucha admiración|La vista desde la montaña es impresionante.
+impunidad|sustantivo|latín|falta de castigo para quien hizo algo malo|El juez dijo que no habría impunidad.
+incrementar|verbo|latín|aumentar|Vamos a incrementar las horas de estudio.
+invulnerable|adjetivo|latín|que no puede ser herido|El superhéroe parecía invulnerable.
+irreal|adjetivo|latín|que no es real|El sueño parecía irreal.
+jaula|sustantivo|latín|caja con barras para encerrar animales|El pájaro canta en su jaula.
+jefatura|sustantivo|francés|oficina o cargo del jefe|Llevaron el informe a la jefatura de policía.
+jerarca|sustantivo|griego|persona con un puesto alto de poder|El jerarca de la empresa habló en la reunión.
+jornalero|sustantivo|provenzal|persona que trabaja y cobra por día|El jornalero recogió fresas en el campo.
+judío|adjetivo|hebreo|del pueblo hebreo o de la religión judía|Mi vecino judío celebra Janucá.
+juez|sustantivo|latín|persona que decide en un juicio|El juez escuchó a los testigos.
+junta|sustantivo|latín|reunión de personas para tomar decisiones|Los padres tienen una junta en la escuela.
+jurídico|adjetivo|latín|relacionado con las leyes|Pidieron un consejo jurídico.
+juzgar|verbo|latín|decidir si alguien es culpable, o dar una opinión|No debes juzgar a nadie por su ropa.
+kilovatio|sustantivo|griego e inglés|unidad de energía igual a mil vatios|Pagamos por cada kilovatio que usamos.
+kiosco|sustantivo|turco|puesto pequeño en la calle donde se venden cosas|Compré el periódico en el kiosco.
+lástima|sustantivo|latín|sentimiento de pena por algo malo|Qué lástima que llueva hoy.
+lastimarse|verbo|latín|hacerse daño|Es fácil lastimarse en el patio si corres.
+lavandero|sustantivo|latín|persona que lava ropa como trabajo|El lavandero dobló las sábanas.
+leña|sustantivo|latín|pedazos de madera para hacer fuego|Pon más leña en la chimenea.
+linaje|sustantivo|francés|línea de antepasados de una familia|El rey era de un linaje antiguo.
+llamamiento|sustantivo|latín|petición pública para que la gente haga algo|El alcalde hizo un llamamiento a ayudar.
+llano|adjetivo|latín|plano, sin subidas ni bajadas|El terreno es llano.
+lloroso|adjetivo|latín|que tiene los ojos con lágrimas|El niño estaba lloroso.
+longitud|sustantivo|latín|cuánto mide algo de largo|Mide la longitud de la mesa.
+macabro|adjetivo|francés|relacionado con la muerte de una forma que da miedo|La película tenía un final macabro.
+mandato|sustantivo|latín|orden, o tiempo que dura un gobierno|El mandato del presidente dura cuatro años.
+mandil|sustantivo|árabe|delantal para proteger la ropa|El cocinero se puso un mandil.
+matanza|sustantivo|latín|muerte de muchos seres vivos|La película mostraba la matanza de la batalla.
+mayoritario|adjetivo|latín|que es de la mayoría|El grupo mayoritario votó que sí.
+melancólico|adjetivo|griego|triste de manera tranquila y profunda|La canción tiene un tono melancólico.
+mestizaje|sustantivo|latín|mezcla de culturas o de pueblos|México es fruto del mestizaje.
+milagro|sustantivo|latín|hecho extraordinario que no se puede explicar|Fue un milagro que nadie se lastimara.
+monarquía|sustantivo|griego|gobierno de un rey o una reina|España es una monarquía.
+musulmán|adjetivo|árabe|que sigue la religión del islam|Mi amigo musulmán celebra el Ramadán.
+naturalizar|verbo|latín|dar a un extranjero la ciudadanía de un país|Mi tía se pudo naturalizar este año.
+navegante|sustantivo|latín|persona que viaja por el mar|El navegante usó las estrellas para guiarse.
+nefasto|adjetivo|latín|muy malo, que trae desgracia|Fue un día nefasto para el equipo.
+nombramiento|sustantivo|latín|acción de elegir a alguien para un cargo|Celebramos el nombramiento de la nueva directora.
+noria|sustantivo|árabe|rueda gigante de feria, o máquina para sacar agua|Subimos a la noria en la feria.
+nostalgia|sustantivo|griego|tristeza al recordar el pasado|Siento nostalgia de mi antigua escuela.
+ñame|sustantivo|lengua africana|raíz comestible parecida a la batata|Mi abuela cocinó ñame con mantequilla.
+ñandú|sustantivo|guaraní|ave grande de Sudamérica que no vuela|El ñandú corre muy rápido.
+ñoño|adjetivo|español|demasiado delicado o cursi|No seas tan ñoño.
+obstáculo|sustantivo|latín|algo que impide pasar o avanzar|El caballo saltó el obstáculo.
+ocurrencia|sustantivo|latín|idea graciosa o inesperada|Tuvo la ocurrencia de disfrazarse de dinosaurio.
+ofrenda|sustantivo|latín|regalo que se da en honor a alguien|Pusimos una ofrenda en el altar del Día de Muertos.
+ojear|verbo|latín|mirar algo rápido|Voy a ojear el periódico.
+oprimido|adjetivo|latín|tratado con injusticia y crueldad|El pueblo oprimido pidió libertad.
+orgulloso|adjetivo|catalán|que siente satisfacción por algo bueno|Mi papá está orgulloso de mí.
+ortográfico|adjetivo|griego|relacionado con la manera correcta de escribir las palabras|Tuve un error ortográfico en el examen.
+pampa|sustantivo|quechua|llanura grande sin árboles en Sudamérica|Los gauchos viven en la pampa.
+pancarta|sustantivo|francés|cartel grande con un mensaje|Llevamos una pancarta al partido.
+pantorrilla|sustantivo|español|parte de atrás de la pierna, debajo de la rodilla|Me dio un calambre en la pantorrilla.
+patriótico|adjetivo|griego|que muestra amor por su país|Fue un desfile patriótico.
+pirámide|sustantivo|griego|construcción con base cuadrada y lados en triángulo|Subimos a la pirámide del Sol.
+politeísta|adjetivo|griego|que cree en muchos dioses|Los griegos tenían una religión politeísta.
+propulsión|sustantivo|latín|fuerza que empuja algo hacia adelante|El cohete usa propulsión a chorro.
+quejido|sustantivo|latín|sonido de dolor o pena|Escuché un quejido en el cuarto.
+quemarse|verbo|latín|sufrir daño por el fuego o el calor|Es fácil quemarse con la estufa caliente.
+recesión|sustantivo|latín|época en que la economía baja|El país pasó por una recesión.
+rechazado|adjetivo|francés|que no fue aceptado|Su plan fue rechazado.
+régimen|sustantivo|latín|sistema de gobierno, o una dieta|El doctor le puso un régimen sin azúcar.
+relámpago|sustantivo|latín|luz muy brillante del rayo en una tormenta|Un relámpago iluminó el cielo.
+sabiduría|sustantivo|latín|mucho conocimiento y buen juicio|Mi abuela tiene mucha sabiduría.
+soberbio|adjetivo|latín|orgulloso en exceso, o magnífico|Fue un concierto soberbio.
+sometido|adjetivo|latín|obligado a obedecer|El pueblo sometido no tenía libertad.
+sótano|sustantivo|latín|parte de una casa bajo el suelo|Guardamos las cajas en el sótano.
+suceder|verbo|latín|pasar, ocurrir|¿Qué va a suceder mañana?
+superficie|sustantivo|latín|parte de arriba o de afuera de algo|La superficie del lago estaba tranquila.
+sutilidad|sustantivo|latín|cualidad de ser delicado o fino|Explicó el problema con sutilidad.
+tarifa|sustantivo|árabe|precio fijo que se paga por un servicio|La tarifa del autobús subió.
+teñido|adjetivo|latín|que cambió de color con tinte|Tiene el pelo teñido de azul.
+ternura|sustantivo|latín|cariño dulce|Mira al bebé con ternura.
+trenza|sustantivo|latín|pelo tejido en tres partes|Mi hermana se hizo una trenza.
+tribu|sustantivo|latín|grupo de familias con las mismas costumbres|La tribu vivía cerca del río.
+ubicar|verbo|latín|encontrar o poner algo en un lugar|No puedo ubicar la ciudad en el mapa.
+unificado|adjetivo|latín|unido en uno solo|El país quedó unificado después de la guerra.
+uña|sustantivo|latín|parte dura en la punta de los dedos|Me corté la uña.
+urgencia|sustantivo|latín|necesidad de hacer algo rápido|Lo llevaron a la sala de urgencia.
+usuario|sustantivo|latín|persona que usa algo|Cada usuario tiene una contraseña.
+vagón|sustantivo|inglés|cada parte de un tren|Nos sentamos en el último vagón.
+venidero|adjetivo|latín|que va a venir|Planeamos el año venidero.
+visigodo|adjetivo|germánico|del pueblo germánico que gobernó España en la Edad Media|El rey visigodo vivía en Toledo.
+visionario|sustantivo|latín|persona que imagina el futuro con ideas nuevas|El inventor era un visionario.
+vistazo|sustantivo|latín|mirada rápida|Echa un vistazo a mi dibujo.
+víspera|sustantivo|latín|el día antes de algo|La víspera de Navidad cenamos juntos.
+yacer|verbo|latín|estar acostado|El gato suele yacer al sol.
+yeso|sustantivo|griego|polvo blanco que se endurece con agua|Me pusieron un yeso en el brazo.
+yuca|sustantivo|taíno|raíz comestible de una planta tropical|Comimos yuca frita.
+zarpar|verbo|italiano|salir un barco del puerto|El barco va a zarpar al amanecer.
+zorro|sustantivo|español|animal salvaje parecido al perro, con cola larga|El zorro corrió por el bosque.
+zurdo|adjetivo|español|que usa más la mano izquierda|Mi hermano es zurdo.

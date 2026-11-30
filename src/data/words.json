@@ -90,9 +90,9 @@
   "sentence": "That was a really good movie.",
   "origin": "Old English",
   "traps": [
-   "guod",
+   "gud",
    "goode",
-   "gud"
+   "god"
   ]
  },
  {
@@ -586,9 +586,9 @@
   "sentence": "She will shoot the ball at the basket.",
   "origin": "Old English",
   "traps": [
-   "choot",
+   "shoote",
    "shut",
-   "shoote"
+   "choot"
   ]
  },
  {
@@ -939,8 +939,8 @@
   "origin": "Old English",
   "traps": [
    "feede",
-   "fead",
-   "fied"
+   "fed",
+   "fead"
   ]
  },
  {
@@ -1466,9 +1466,9 @@
   "sentence": "We followed the footprints in the snow.",
   "origin": "English",
   "traps": [
-   "futprints",
-   "footprents",
-   "footprintse"
+   "fotprints",
+   "footprintse",
+   "footprents"
   ]
  },
  {
@@ -1514,9 +1514,9 @@
   "sentence": "We had to peer through the fog to see the road.",
   "origin": "Middle English",
   "traps": [
-   "pear",
+   "peere",
    "peor",
-   "peere"
+   "pear"
   ]
  },
  {
@@ -1754,8 +1754,8 @@
   "sentence": "We played games indoors because of the rain.",
   "origin": "English",
   "traps": [
+   "indors",
    "indurs",
-   "induors",
    "indoorse"
   ]
  },
@@ -2058,9 +2058,9 @@
   "sentence": "It was foolish to go out without a coat.",
   "origin": "Old French",
   "traps": [
-   "foolesh",
-   "foolishe",
-   "fulish"
+   "foolich",
+   "fulish",
+   "foolesh"
   ]
  },
  {
@@ -2251,8 +2251,8 @@
   "origin": "Old English",
   "traps": [
    "smoothley",
-   "smoothlye",
-   "smuthly"
+   "smuthly",
+   "smothly"
   ]
  },
  {
@@ -2347,8 +2347,8 @@
   "origin": "Spanish",
   "traps": [
    "breaze",
-   "breez",
-   "breezze"
+   "breezze",
+   "breze"
   ]
  },
  {
@@ -2394,9 +2394,9 @@
   "sentence": "Pandas love to eat bamboo.",
   "origin": "Malay",
   "traps": [
-   "bambu",
-   "bemboo",
-   "bambooe"
+   "bambo",
+   "bambooe",
+   "bemboo"
   ]
  },
  {
@@ -3210,9 +3210,9 @@
   "sentence": "We went trick-or-treating on Halloween.",
   "origin": "Scottish",
   "traps": [
-   "Hallowean",
-   "Halluween",
-   "Halloweene"
+   "Haloween",
+   "Halloweene",
+   "Hallowen"
   ]
  },
  {
@@ -3531,8 +3531,8 @@
   "origin": "Bantu",
   "traps": [
    "chimpanzeese",
-   "shimpanzees",
-   "chimpanzeas"
+   "chimpanzes",
+   "shimpanzees"
   ]
  },
  {

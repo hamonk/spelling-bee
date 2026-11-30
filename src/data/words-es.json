@@ -1,0 +1,9131 @@
+[
+ {
+  "id": "es-1-actual",
+  "word": "actual",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que existe o pasa en este momento",
+  "sentence": "La situación actual de la escuela es muy buena.",
+  "origin": "latín",
+  "traps": [
+   "áctual",
+   "actuál",
+   "hactual"
+  ]
+ },
+ {
+  "id": "es-1-acuerdo",
+  "word": "acuerdo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "decisión que toman juntas dos o más personas",
+  "sentence": "Llegamos a un acuerdo para compartir los juguetes.",
+  "origin": "latín",
+  "traps": [
+   "hacuerdo",
+   "acúerdo",
+   "acuerdó"
+  ]
+ },
+ {
+  "id": "es-1-acusar",
+  "word": "acusar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "decir que alguien tiene la culpa de algo",
+  "sentence": "No debes acusar a tu hermano sin pruebas.",
+  "origin": "latín",
+  "traps": [
+   "ácusar",
+   "hacusar",
+   "acusár"
+  ]
+ },
+ {
+  "id": "es-1-aire",
+  "word": "aire",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gas invisible que respiramos",
+  "sentence": "Abre la ventana para que entre aire fresco.",
+  "origin": "latín",
+  "traps": [
+   "haire",
+   "áire",
+   "airé"
+  ]
+ },
+ {
+  "id": "es-1-aldea",
+  "word": "aldea",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pueblo muy pequeño en el campo",
+  "sentence": "Mis abuelos viven en una aldea cerca de las montañas.",
+  "origin": "árabe",
+  "traps": [
+   "aldeá",
+   "haldea",
+   "aldéa"
+  ]
+ },
+ {
+  "id": "es-1-alegre",
+  "word": "alegre",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que siente o muestra felicidad",
+  "sentence": "Mi perro está alegre cuando llego a casa.",
+  "origin": "latín",
+  "traps": [
+   "allegre",
+   "álegre",
+   "halegre"
+  ]
+ },
+ {
+  "id": "es-1-amable",
+  "word": "amable",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que trata a los demás con cariño y respeto",
+  "sentence": "La maestra es muy amable con todos.",
+  "origin": "latín",
+  "traps": [
+   "hamable",
+   "amáble",
+   "amavle"
+  ]
+ },
+ {
+  "id": "es-1-amar",
+  "word": "amar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "sentir mucho cariño por alguien",
+  "sentence": "Es bonito amar a tu familia.",
+  "origin": "latín",
+  "traps": [
+   "hamar",
+   "amár",
+   "ámar"
+  ]
+ },
+ {
+  "id": "es-1-amigo",
+  "word": "amigo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona con quien tienes cariño y confianza",
+  "sentence": "Mi mejor amigo vive en mi calle.",
+  "origin": "latín",
+  "traps": [
+   "amigó",
+   "hamigo",
+   "amígo"
+  ]
+ },
+ {
+  "id": "es-1-amo",
+  "word": "amo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "dueño de un animal o de una cosa",
+  "sentence": "El perro siguió a su amo por el parque.",
+  "origin": "latín",
+  "traps": [
+   "hamo",
+   "amó",
+   "ámo"
+  ]
+ },
+ {
+  "id": "es-1-aparato",
+  "word": "aparato",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "máquina o instrumento que sirve para algo",
+  "sentence": "Este aparato sirve para hacer jugo.",
+  "origin": "latín",
+  "traps": [
+   "aparáto",
+   "haparato",
+   "apárato"
+  ]
+ },
+ {
+  "id": "es-1-argumento",
+  "word": "argumento",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "razón para defender una idea, o la historia de un libro",
+  "sentence": "El argumento de la película era muy interesante.",
+  "origin": "latín",
+  "traps": [
+   "arguménto",
+   "hargumento",
+   "argúmento"
+  ]
+ },
+ {
+  "id": "es-1-arteria",
+  "word": "arteria",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "vaso que lleva la sangre desde el corazón al cuerpo",
+  "sentence": "La sangre sale del corazón por una arteria.",
+  "origin": "griego",
+  "traps": [
+   "artiria",
+   "artería",
+   "arterria"
+  ]
+ },
+ {
+  "id": "es-1-artista",
+  "word": "artista",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que crea arte, como pintura o música",
+  "sentence": "Mi tía es una artista que pinta paisajes.",
+  "origin": "latín",
+  "traps": [
+   "ártista",
+   "artistá",
+   "hartista"
+  ]
+ },
+ {
+  "id": "es-1-atento",
+  "word": "atento",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que pone mucha atención",
+  "sentence": "El estudiante estaba atento a la lección.",
+  "origin": "latín",
+  "traps": [
+   "hatento",
+   "átento",
+   "atentó"
+  ]
+ },
+ {
+  "id": "es-1-bacteria",
+  "word": "bacteria",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ser vivo muy pequeño que solo se ve con microscopio",
+  "sentence": "Lavarse las manos quita la bacteria de la piel.",
+  "origin": "griego",
+  "traps": [
+   "bactéria",
+   "vacteria",
+   "bacteriá"
+  ]
+ },
+ {
+  "id": "es-1-bailar",
+  "word": "bailar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "mover el cuerpo al ritmo de la música",
+  "sentence": "Me encanta bailar en las fiestas.",
+  "origin": "latín",
+  "traps": [
+   "baílar",
+   "vailar",
+   "báilar"
+  ]
+ },
+ {
+  "id": "es-1-balon",
+  "word": "balón",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pelota grande para jugar",
+  "sentence": "Pateé el balón hacia la portería.",
+  "origin": "italiano",
+  "traps": [
+   "balon",
+   "bálon",
+   "valón"
+  ]
+ },
+ {
+  "id": "es-1-banana",
+  "word": "banana",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fruta larga y amarilla",
+  "sentence": "Comí una banana en el desayuno.",
+  "origin": "lengua africana",
+  "traps": [
+   "bánana",
+   "bananá",
+   "bannana"
+  ]
+ },
+ {
+  "id": "es-1-banco",
+  "word": "banco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "asiento largo, o lugar donde se guarda el dinero",
+  "sentence": "Nos sentamos en un banco del parque.",
+  "origin": "germánico",
+  "traps": [
+   "bánco",
+   "banko",
+   "bancó"
+  ]
+ },
+ {
+  "id": "es-1-bien",
+  "word": "bien",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "de manera correcta o buena",
+  "sentence": "Hiciste muy bien tu tarea.",
+  "origin": "latín",
+  "traps": [
+   "bíen",
+   "vien",
+   "bién"
+  ]
+ },
+ {
+  "id": "es-1-blanco",
+  "word": "blanco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "del color de la nieve",
+  "sentence": "Mi gato es completamente blanco.",
+  "origin": "germánico",
+  "traps": [
+   "blanko",
+   "blancó",
+   "vlanco"
+  ]
+ },
+ {
+  "id": "es-1-boca",
+  "word": "boca",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de la cara que usamos para comer y hablar",
+  "sentence": "Abre la boca para el dentista.",
+  "origin": "latín",
+  "traps": [
+   "buca",
+   "bocá",
+   "boka"
+  ]
+ },
+ {
+  "id": "es-1-boligrafo",
+  "word": "bolígrafo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento para escribir con tinta",
+  "sentence": "Firma con un bolígrafo azul.",
+  "origin": "griego",
+  "traps": [
+   "boligrafo",
+   "bulígrafo",
+   "boligráfo"
+  ]
+ },
+ {
+  "id": "es-1-bueno",
+  "word": "bueno",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que tiene calidad o hace el bien",
+  "sentence": "Este pastel está muy bueno.",
+  "origin": "latín",
+  "traps": [
+   "vueno",
+   "búeno",
+   "buenó"
+  ]
+ },
+ {
+  "id": "es-1-calmado",
+  "word": "calmado",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "tranquilo, sin nervios",
+  "sentence": "El mar estaba calmado esta mañana.",
+  "origin": "latín",
+  "traps": [
+   "kalmado",
+   "calmádo",
+   "cálmado"
+  ]
+ },
+ {
+  "id": "es-1-calor",
+  "word": "calor",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "temperatura alta",
+  "sentence": "Hace mucho calor en el verano.",
+  "origin": "latín",
+  "traps": [
+   "kalor",
+   "calur",
+   "calór"
+  ]
+ },
+ {
+  "id": "es-1-caminar",
+  "word": "caminar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "ir de un lugar a otro a pie",
+  "sentence": "Me gusta caminar a la escuela.",
+  "origin": "latín",
+  "traps": [
+   "cáminar",
+   "caminár",
+   "caminnar"
+  ]
+ },
+ {
+  "id": "es-1-caramelo",
+  "word": "caramelo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "dulce de azúcar",
+  "sentence": "Mi abuela siempre me da un caramelo.",
+  "origin": "portugués",
+  "traps": [
+   "caramello",
+   "carámelo",
+   "karamelo"
+  ]
+ },
+ {
+  "id": "es-1-carpintero",
+  "word": "carpintero",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que trabaja la madera",
+  "sentence": "El carpintero hizo una mesa nueva.",
+  "origin": "latín",
+  "traps": [
+   "carpinterro",
+   "carpinteró",
+   "carpintiro"
+  ]
+ },
+ {
+  "id": "es-1-casco",
+  "word": "casco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gorro duro que protege la cabeza",
+  "sentence": "Usa el casco cuando andes en bicicleta.",
+  "origin": "latín",
+  "traps": [
+   "kasco",
+   "cascó",
+   "cásco"
+  ]
+ },
+ {
+  "id": "es-1-churro",
+  "word": "churro",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "masa frita y alargada, cubierta de azúcar",
+  "sentence": "Comí un churro con chocolate caliente.",
+  "origin": "español",
+  "traps": [
+   "churo",
+   "churró",
+   "chúrro"
+  ]
+ },
+ {
+  "id": "es-1-cero",
+  "word": "cero",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el número 0",
+  "sentence": "Cinco menos cinco es cero.",
+  "origin": "árabe",
+  "traps": [
+   "ciro",
+   "sero",
+   "ceró"
+  ]
+ },
+ {
+  "id": "es-1-cinco",
+  "word": "cinco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el número 5",
+  "sentence": "Tengo cinco lápices en mi estuche.",
+  "origin": "latín",
+  "traps": [
+   "zinco",
+   "cínco",
+   "sinco"
+  ]
+ },
+ {
+  "id": "es-1-conjugar",
+  "word": "conjugar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "cambiar la forma de un verbo según la persona y el tiempo",
+  "sentence": "Hoy aprendimos a conjugar el verbo comer.",
+  "origin": "latín",
+  "traps": [
+   "conjúgar",
+   "konjugar",
+   "cónjugar"
+  ]
+ },
+ {
+  "id": "es-1-corregir",
+  "word": "corregir",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "arreglar un error",
+  "sentence": "La maestra va a corregir los exámenes.",
+  "origin": "latín",
+  "traps": [
+   "corrégir",
+   "corrigir",
+   "correjir"
+  ]
+ },
+ {
+  "id": "es-1-costa",
+  "word": "costa",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tierra que está junto al mar",
+  "sentence": "Pasamos las vacaciones en la costa.",
+  "origin": "latín",
+  "traps": [
+   "kosta",
+   "cósta",
+   "custa"
+  ]
+ },
+ {
+  "id": "es-1-creer",
+  "word": "creer",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "pensar que algo es verdad",
+  "sentence": "Quiero creer que mañana hará sol.",
+  "origin": "latín",
+  "traps": [
+   "creér",
+   "créer",
+   "crer"
+  ]
+ },
+ {
+  "id": "es-1-cuaderno",
+  "word": "cuaderno",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "conjunto de hojas de papel unidas para escribir",
+  "sentence": "Escribe la tarea en tu cuaderno.",
+  "origin": "latín",
+  "traps": [
+   "cuadernó",
+   "cuadirno",
+   "cuadérno"
+  ]
+ },
+ {
+  "id": "es-1-cuchara",
+  "word": "cuchara",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "utensilio para tomar sopa",
+  "sentence": "Necesito una cuchara para la sopa.",
+  "origin": "latín",
+  "traps": [
+   "cuchará",
+   "kuchara",
+   "cuchára"
+  ]
+ },
+ {
+  "id": "es-1-cuchilla",
+  "word": "cuchilla",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "hoja de metal muy afilada para cortar",
+  "sentence": "La cuchilla del sacapuntas está muy afilada.",
+  "origin": "latín",
+  "traps": [
+   "cuchílla",
+   "cuchiya",
+   "cúchilla"
+  ]
+ },
+ {
+  "id": "es-1-cuento",
+  "word": "cuento",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "historia corta, real o inventada",
+  "sentence": "Mi papá me lee un cuento cada noche.",
+  "origin": "latín",
+  "traps": [
+   "cuénto",
+   "cúento",
+   "cuentó"
+  ]
+ },
+ {
+  "id": "es-1-cuerda",
+  "word": "cuerda",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "hilos torcidos juntos para atar cosas",
+  "sentence": "Saltamos la cuerda en el recreo.",
+  "origin": "latín",
+  "traps": [
+   "cúerda",
+   "cuerdá",
+   "kuerda"
+  ]
+ },
+ {
+  "id": "es-1-cuidar",
+  "word": "cuidar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "prestar atención para que algo o alguien esté bien",
+  "sentence": "Me toca cuidar a mi hermanito.",
+  "origin": "latín",
+  "traps": [
+   "kuidar",
+   "cuídar",
+   "cúidar"
+  ]
+ },
+ {
+  "id": "es-1-dado",
+  "word": "dado",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cubo pequeño con puntos del uno al seis para jugar",
+  "sentence": "Lancé el dado y saqué un seis.",
+  "origin": "latín",
+  "traps": [
+   "dadó",
+   "dádo",
+   "ddado"
+  ]
+ },
+ {
+  "id": "es-1-departamento",
+  "word": "departamento",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de una organización, o un apartamento",
+  "sentence": "Mi mamá trabaja en el departamento de ventas.",
+  "origin": "francés",
+  "traps": [
+   "departámento",
+   "departamentó",
+   "dipartamento"
+  ]
+ },
+ {
+  "id": "es-1-deporte",
+  "word": "deporte",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "actividad física con reglas, como el fútbol",
+  "sentence": "Mi deporte favorito es el béisbol.",
+  "origin": "provenzal",
+  "traps": [
+   "deporté",
+   "depurte",
+   "depórte"
+  ]
+ },
+ {
+  "id": "es-1-derecho",
+  "word": "derecho",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "recto, o del lado contrario al izquierdo",
+  "sentence": "Levanta el brazo derecho.",
+  "origin": "latín",
+  "traps": [
+   "derrecho",
+   "dérecho",
+   "derechó"
+  ]
+ },
+ {
+  "id": "es-1-descansar",
+  "word": "descansar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "dejar de trabajar para recuperar fuerzas",
+  "sentence": "Después del partido quiero descansar.",
+  "origin": "latín",
+  "traps": [
+   "discansar",
+   "descánsar",
+   "deskansar"
+  ]
+ },
+ {
+  "id": "es-1-despacio",
+  "word": "despacio",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "lentamente, sin prisa",
+  "sentence": "Habla despacio para que te entienda.",
+  "origin": "español",
+  "traps": [
+   "despació",
+   "dispacio",
+   "despacío"
+  ]
+ },
+ {
+  "id": "es-1-destino",
+  "word": "destino",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar al que se va, o lo que va a pasar",
+  "sentence": "Nuestro destino es la playa.",
+  "origin": "latín",
+  "traps": [
+   "destinó",
+   "distino",
+   "destíno"
+  ]
+ },
+ {
+  "id": "es-1-diente",
+  "word": "diente",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cada pieza dura de la boca que sirve para morder",
+  "sentence": "Se me cayó un diente.",
+  "origin": "latín",
+  "traps": [
+   "dienté",
+   "diénte",
+   "díente"
+  ]
+ },
+ {
+  "id": "es-1-director",
+  "word": "director",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que dirige una escuela o un grupo",
+  "sentence": "El director habló en la asamblea.",
+  "origin": "latín",
+  "traps": [
+   "directór",
+   "directur",
+   "diréctor"
+  ]
+ },
+ {
+  "id": "es-1-disculpa",
+  "word": "disculpa",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "palabras para pedir perdón",
+  "sentence": "Le pedí una disculpa a mi amiga.",
+  "origin": "latín",
+  "traps": [
+   "dísculpa",
+   "disculpá",
+   "diskulpa"
+  ]
+ },
+ {
+  "id": "es-1-disfrutar",
+  "word": "disfrutar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "pasarla bien con algo",
+  "sentence": "Vamos a disfrutar de la fiesta.",
+  "origin": "español",
+  "traps": [
+   "disfrutár",
+   "disfrútar",
+   "dísfrutar"
+  ]
+ },
+ {
+  "id": "es-1-distinto",
+  "word": "distinto",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no es igual; diferente",
+  "sentence": "Cada copo de nieve es distinto.",
+  "origin": "latín",
+  "traps": [
+   "dístinto",
+   "distintó",
+   "distínto"
+  ]
+ },
+ {
+  "id": "es-1-dorado",
+  "word": "dorado",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "del color del oro",
+  "sentence": "Ganó una medalla de color dorado.",
+  "origin": "latín",
+  "traps": [
+   "doradó",
+   "durado",
+   "dorádo"
+  ]
+ },
+ {
+  "id": "es-1-encanto",
+  "word": "encanto",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cualidad que hace agradable a alguien o algo",
+  "sentence": "El pueblo tiene mucho encanto.",
+  "origin": "latín",
+  "traps": [
+   "enkanto",
+   "encánto",
+   "hencanto"
+  ]
+ },
+ {
+  "id": "es-1-encontrar",
+  "word": "encontrar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hallar algo que se buscaba",
+  "sentence": "No puedo encontrar mis llaves.",
+  "origin": "latín",
+  "traps": [
+   "enkontrar",
+   "éncontrar",
+   "hencontrar"
+  ]
+ },
+ {
+  "id": "es-1-entender",
+  "word": "entender",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "comprender algo",
+  "sentence": "Quiero entender el problema de matemáticas.",
+  "origin": "latín",
+  "traps": [
+   "enténder",
+   "hentender",
+   "éntender"
+  ]
+ },
+ {
+  "id": "es-1-entrada",
+  "word": "entrada",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar por donde se entra, o boleto para un evento",
+  "sentence": "Compré una entrada para el concierto.",
+  "origin": "latín",
+  "traps": [
+   "entráda",
+   "éntrada",
+   "entradá"
+  ]
+ },
+ {
+  "id": "es-1-entrenar",
+  "word": "entrenar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "practicar para mejorar en un deporte",
+  "sentence": "Vamos a entrenar antes del partido.",
+  "origin": "francés",
+  "traps": [
+   "entrennar",
+   "éntrenar",
+   "hentrenar"
+  ]
+ },
+ {
+  "id": "es-1-escribir",
+  "word": "escribir",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "poner letras y palabras en papel",
+  "sentence": "Me gusta escribir cuentos.",
+  "origin": "latín",
+  "traps": [
+   "hescribir",
+   "escríbir",
+   "escrivir"
+  ]
+ },
+ {
+  "id": "es-1-escuela",
+  "word": "escuela",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar donde se aprende",
+  "sentence": "Voy a la escuela en autobús.",
+  "origin": "griego",
+  "traps": [
+   "escúela",
+   "hescuela",
+   "escuelá"
+  ]
+ },
+ {
+  "id": "es-1-espalda",
+  "word": "espalda",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de atrás del cuerpo",
+  "sentence": "Me duele la espalda.",
+  "origin": "latín",
+  "traps": [
+   "hespalda",
+   "espálda",
+   "éspalda"
+  ]
+ },
+ {
+  "id": "es-1-esquiar",
+  "word": "esquiar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "deslizarse sobre la nieve con esquís",
+  "sentence": "En invierno vamos a esquiar a la montaña.",
+  "origin": "noruego",
+  "traps": [
+   "esquiár",
+   "eskiar",
+   "esquíar"
+  ]
+ },
+ {
+  "id": "es-1-esperar",
+  "word": "esperar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "quedarse en un lugar hasta que llegue alguien o algo",
+  "sentence": "Tenemos que esperar el autobús.",
+  "origin": "latín",
+  "traps": [
+   "hesperar",
+   "esperár",
+   "espirar"
+  ]
+ },
+ {
+  "id": "es-1-estimar",
+  "word": "estimar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "calcular algo de forma aproximada, o apreciar a alguien",
+  "sentence": "Vamos a estimar cuántos caramelos hay en el frasco.",
+  "origin": "latín",
+  "traps": [
+   "estímar",
+   "éstimar",
+   "estimár"
+  ]
+ },
+ {
+  "id": "es-1-estudiante",
+  "word": "estudiante",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que estudia",
+  "sentence": "Cada estudiante recibió un libro.",
+  "origin": "latín",
+  "traps": [
+   "estudíante",
+   "estudianté",
+   "hestudiante"
+  ]
+ },
+ {
+  "id": "es-1-falda",
+  "word": "falda",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "prenda de vestir que cuelga desde la cintura",
+  "sentence": "Ella lleva una falda azul.",
+  "origin": "germánico",
+  "traps": [
+   "fálda",
+   "faldá",
+   "ffalda"
+  ]
+ },
+ {
+  "id": "es-1-familia",
+  "word": "familia",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "padres, hijos y otros parientes",
+  "sentence": "Mi familia cena junta los domingos.",
+  "origin": "latín",
+  "traps": [
+   "família",
+   "familiá",
+   "famillia"
+  ]
+ },
+ {
+  "id": "es-1-fatal",
+  "word": "fatal",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy malo, o que causa la muerte",
+  "sentence": "Tuve un día fatal en el examen.",
+  "origin": "latín",
+  "traps": [
+   "fátal",
+   "fatál",
+   "ffatal"
+  ]
+ },
+ {
+  "id": "es-1-fe",
+  "word": "fe",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "confianza en algo o alguien",
+  "sentence": "Tengo fe en que ganaremos.",
+  "origin": "latín",
+  "traps": [
+   "fé",
+   "ffe",
+   "fi"
+  ]
+ },
+ {
+  "id": "es-1-figura",
+  "word": "figura",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "forma de algo, como un círculo o un cuadrado",
+  "sentence": "Dibuja una figura de cuatro lados.",
+  "origin": "latín",
+  "traps": [
+   "fígura",
+   "figurá",
+   "figurra"
+  ]
+ },
+ {
+  "id": "es-1-flaco",
+  "word": "flaco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy delgado",
+  "sentence": "El gato callejero estaba flaco.",
+  "origin": "latín",
+  "traps": [
+   "fláco",
+   "flako",
+   "flacó"
+  ]
+ },
+ {
+  "id": "es-1-flecha",
+  "word": "flecha",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "palo con punta que se lanza con un arco",
+  "sentence": "La flecha dio en el centro.",
+  "origin": "francés",
+  "traps": [
+   "flechá",
+   "flécha",
+   "flicha"
+  ]
+ },
+ {
+  "id": "es-1-futuro",
+  "word": "futuro",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el tiempo que todavía no ha llegado",
+  "sentence": "En el futuro quiero ser doctora.",
+  "origin": "latín",
+  "traps": [
+   "futuró",
+   "futurro",
+   "futúro"
+  ]
+ },
+ {
+  "id": "es-1-ganador",
+  "word": "ganador",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que gana",
+  "sentence": "El ganador recibió un trofeo.",
+  "origin": "español",
+  "traps": [
+   "gánador",
+   "ganadór",
+   "ganadur"
+  ]
+ },
+ {
+  "id": "es-1-ganar",
+  "word": "ganar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "obtener la victoria o conseguir algo",
+  "sentence": "Queremos ganar el campeonato.",
+  "origin": "germánico",
+  "traps": [
+   "gannar",
+   "ganár",
+   "gánar"
+  ]
+ },
+ {
+  "id": "es-1-gasolina",
+  "word": "gasolina",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "líquido que se usa como combustible para los carros",
+  "sentence": "El carro necesita gasolina.",
+  "origin": "inglés",
+  "traps": [
+   "gazolina",
+   "gasólina",
+   "gassolina"
+  ]
+ },
+ {
+  "id": "es-1-grande",
+  "word": "grande",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de mucho tamaño",
+  "sentence": "El elefante es muy grande.",
+  "origin": "latín",
+  "traps": [
+   "gránde",
+   "grandé",
+   "ggrande"
+  ]
+ },
+ {
+  "id": "es-1-gusano",
+  "word": "gusano",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "animal pequeño, largo y blando, sin patas",
+  "sentence": "Encontré un gusano en la manzana.",
+  "origin": "español",
+  "traps": [
+   "gusáno",
+   "gussano",
+   "gúsano"
+  ]
+ },
+ {
+  "id": "es-1-habitacion",
+  "word": "habitación",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cuarto de una casa",
+  "sentence": "Mi habitación tiene una ventana grande.",
+  "origin": "latín",
+  "traps": [
+   "habitacion",
+   "habítacion",
+   "habitasión"
+  ]
+ },
+ {
+  "id": "es-1-hotel",
+  "word": "hotel",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "edificio donde la gente se queda cuando viaja",
+  "sentence": "Dormimos en un hotel junto al mar.",
+  "origin": "francés",
+  "traps": [
+   "hotil",
+   "hótel",
+   "otel"
+  ]
+ },
+ {
+  "id": "es-1-hueso",
+  "word": "hueso",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cada parte dura que forma el esqueleto",
+  "sentence": "El perro enterró un hueso.",
+  "origin": "latín",
+  "traps": [
+   "huezo",
+   "huesó",
+   "huesso"
+  ]
+ },
+ {
+  "id": "es-1-informar",
+  "word": "informar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "dar noticias o datos sobre algo",
+  "sentence": "Debes informar a la maestra si te sientes mal.",
+  "origin": "latín",
+  "traps": [
+   "infórmar",
+   "hinformar",
+   "ínformar"
+  ]
+ },
+ {
+  "id": "es-1-jugar",
+  "word": "jugar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacer algo para divertirse",
+  "sentence": "Salimos a jugar al parque.",
+  "origin": "latín",
+  "traps": [
+   "jugár",
+   "júgar",
+   "jogar"
+  ]
+ },
+ {
+  "id": "es-1-jugo",
+  "word": "jugo",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "líquido que se saca de las frutas",
+  "sentence": "Me gusta el jugo de naranja.",
+  "origin": "latín",
+  "traps": [
+   "jugó",
+   "júgo",
+   "jogo"
+  ]
+ },
+ {
+  "id": "es-1-lagartija",
+  "word": "lagartija",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "reptil pequeño y rápido con cola larga",
+  "sentence": "Una lagartija tomaba el sol en la piedra.",
+  "origin": "latín",
+  "traps": [
+   "lagartijá",
+   "lagartíja",
+   "lagártija"
+  ]
+ },
+ {
+  "id": "es-1-llamar",
+  "word": "llamar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "decir el nombre de alguien para que venga, o telefonear",
+  "sentence": "Voy a llamar a mi abuela.",
+  "origin": "latín",
+  "traps": [
+   "llamár",
+   "llámar",
+   "yamar"
+  ]
+ },
+ {
+  "id": "es-1-luna",
+  "word": "luna",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cuerpo que gira alrededor de la Tierra y brilla de noche",
+  "sentence": "La luna está llena esta noche.",
+  "origin": "latín",
+  "traps": [
+   "lunna",
+   "luná",
+   "lúna"
+  ]
+ },
+ {
+  "id": "es-1-madre",
+  "word": "madre",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "mamá",
+  "sentence": "Mi madre cocina muy rico.",
+  "origin": "latín",
+  "traps": [
+   "mádre",
+   "madré",
+   "mmadre"
+  ]
+ },
+ {
+  "id": "es-1-maestro",
+  "word": "maestro",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que enseña",
+  "sentence": "El maestro explicó la lección.",
+  "origin": "latín",
+  "traps": [
+   "máestro",
+   "maestró",
+   "maéstro"
+  ]
+ },
+ {
+  "id": "es-1-mejorar",
+  "word": "mejorar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacer que algo sea mejor",
+  "sentence": "Quiero mejorar mi ortografía.",
+  "origin": "latín",
+  "traps": [
+   "mejorár",
+   "mejurar",
+   "mejórar"
+  ]
+ },
+ {
+  "id": "es-1-mucho",
+  "word": "mucho",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "en gran cantidad",
+  "sentence": "Te quiero mucho.",
+  "origin": "latín",
+  "traps": [
+   "múcho",
+   "muchó",
+   "mmucho"
+  ]
+ },
+ {
+  "id": "es-1-naranja",
+  "word": "naranja",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fruta cítrica, redonda y de color entre rojo y amarillo",
+  "sentence": "Pelé una naranja para el almuerzo.",
+  "origin": "árabe",
+  "traps": [
+   "naranjá",
+   "narranja",
+   "naránja"
+  ]
+ },
+ {
+  "id": "es-1-nombre",
+  "word": "nombre",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "palabra con que se llama a una persona o cosa",
+  "sentence": "Escribe tu nombre en la hoja.",
+  "origin": "latín",
+  "traps": [
+   "nombré",
+   "nonbre",
+   "nómbre"
+  ]
+ },
+ {
+  "id": "es-1-padre",
+  "word": "padre",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "papá",
+  "sentence": "Mi padre me enseñó a nadar.",
+  "origin": "latín",
+  "traps": [
+   "pádre",
+   "padré",
+   "ppadre"
+  ]
+ },
+ {
+  "id": "es-1-pagar",
+  "word": "pagar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "dar dinero a cambio de algo",
+  "sentence": "Tengo que pagar el almuerzo.",
+  "origin": "latín",
+  "traps": [
+   "pagár",
+   "págar",
+   "ppagar"
+  ]
+ },
+ {
+  "id": "es-1-peor",
+  "word": "peor",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "más malo",
+  "sentence": "Hoy fue el peor día de la semana.",
+  "origin": "latín",
+  "traps": [
+   "peór",
+   "péor",
+   "ppeor"
+  ]
+ },
+ {
+  "id": "es-1-pluma",
+  "word": "pluma",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cada pelo que cubre a las aves, o un bolígrafo",
+  "sentence": "Encontré una pluma de pájaro en el jardín.",
+  "origin": "latín",
+  "traps": [
+   "plumá",
+   "plúma",
+   "ppluma"
+  ]
+ },
+ {
+  "id": "es-1-poeta",
+  "word": "poeta",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que escribe poemas",
+  "sentence": "El poeta leyó sus versos.",
+  "origin": "griego",
+  "traps": [
+   "póeta",
+   "poetá",
+   "poéta"
+  ]
+ },
+ {
+  "id": "es-1-pregunta",
+  "word": "pregunta",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lo que se dice para saber algo",
+  "sentence": "Levanta la mano si tienes una pregunta.",
+  "origin": "latín",
+  "traps": [
+   "prégunta",
+   "preguntá",
+   "prigunta"
+  ]
+ },
+ {
+  "id": "es-1-premio",
+  "word": "premio",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lo que se recibe por ganar o hacer algo bien",
+  "sentence": "Gané un premio en el concurso.",
+  "origin": "latín",
+  "traps": [
+   "prémio",
+   "premió",
+   "primio"
+  ]
+ },
+ {
+  "id": "es-1-primero",
+  "word": "primero",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que está antes que todos los demás",
+  "sentence": "Llegué primero a la meta.",
+  "origin": "latín",
+  "traps": [
+   "primeró",
+   "primiro",
+   "priméro"
+  ]
+ },
+ {
+  "id": "es-1-problema",
+  "word": "problema",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "algo difícil que hay que resolver",
+  "sentence": "Resolví el problema de matemáticas.",
+  "origin": "griego",
+  "traps": [
+   "probléma",
+   "problima",
+   "próblema"
+  ]
+ },
+ {
+  "id": "es-1-pronto",
+  "word": "pronto",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "en poco tiempo",
+  "sentence": "Llegaremos pronto a casa.",
+  "origin": "latín",
+  "traps": [
+   "prunto",
+   "prontó",
+   "prónto"
+  ]
+ },
+ {
+  "id": "es-1-puerta",
+  "word": "puerta",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "abertura para entrar y salir de un lugar",
+  "sentence": "Cierra la puerta, por favor.",
+  "origin": "latín",
+  "traps": [
+   "puertá",
+   "puérta",
+   "púerta"
+  ]
+ },
+ {
+  "id": "es-1-querer",
+  "word": "querer",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "desear algo, o sentir cariño",
+  "sentence": "Voy a querer un helado de fresa.",
+  "origin": "latín",
+  "traps": [
+   "qúerer",
+   "querrer",
+   "querér"
+  ]
+ },
+ {
+  "id": "es-1-refresco",
+  "word": "refresco",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "bebida fría, a menudo con gas",
+  "sentence": "Pedí un refresco con la pizza.",
+  "origin": "español",
+  "traps": [
+   "refrescó",
+   "rifresco",
+   "refrésco"
+  ]
+ },
+ {
+  "id": "es-1-respeto",
+  "word": "respeto",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "trato amable y considerado hacia los demás",
+  "sentence": "Hay que tratar a todos con respeto.",
+  "origin": "latín",
+  "traps": [
+   "réspeto",
+   "respetó",
+   "rispeto"
+  ]
+ },
+ {
+  "id": "es-1-sabado",
+  "word": "sábado",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "día de la semana que va después del viernes",
+  "sentence": "El sábado vamos al cine.",
+  "origin": "hebreo",
+  "traps": [
+   "sabado",
+   "sabadó",
+   "sabádo"
+  ]
+ },
+ {
+  "id": "es-1-secreto",
+  "word": "secreto",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "algo que no se debe contar",
+  "sentence": "Te voy a contar un secreto.",
+  "origin": "latín",
+  "traps": [
+   "sécreto",
+   "secretó",
+   "sicreto"
+  ]
+ },
+ {
+  "id": "es-1-silla",
+  "word": "silla",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "asiento con respaldo para una persona",
+  "sentence": "Siéntate en la silla.",
+  "origin": "latín",
+  "traps": [
+   "sílla",
+   "cilla",
+   "sillá"
+  ]
+ },
+ {
+  "id": "es-1-sol",
+  "word": "sol",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "la estrella que da luz y calor a la Tierra",
+  "sentence": "El sol brilla en el cielo.",
+  "origin": "latín",
+  "traps": [
+   "sól",
+   "sul",
+   "zol"
+  ]
+ },
+ {
+  "id": "es-1-tener",
+  "word": "tener",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "poseer algo",
+  "sentence": "Quiero tener un perro.",
+  "origin": "latín",
+  "traps": [
+   "téner",
+   "tiner",
+   "tenér"
+  ]
+ },
+ {
+  "id": "es-1-tierra",
+  "word": "tierra",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el planeta donde vivimos, o el suelo",
+  "sentence": "Plantamos las semillas en la tierra.",
+  "origin": "latín",
+  "traps": [
+   "tíerra",
+   "tierrá",
+   "tiera"
+  ]
+ },
+ {
+  "id": "es-1-tocar",
+  "word": "tocar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "poner la mano sobre algo, o hacer sonar un instrumento",
+  "sentence": "Sé tocar la guitarra.",
+  "origin": "español",
+  "traps": [
+   "tocár",
+   "tokar",
+   "tócar"
+  ]
+ },
+ {
+  "id": "es-1-tomar",
+  "word": "tomar",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "agarrar algo, o beber",
+  "sentence": "Voy a tomar un vaso de leche.",
+  "origin": "latín",
+  "traps": [
+   "tumar",
+   "tomár",
+   "tómar"
+  ]
+ },
+ {
+  "id": "es-1-tomate",
+  "word": "tomate",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fruto rojo que se come en ensaladas",
+  "sentence": "Corta el tomate para la ensalada.",
+  "origin": "náhuatl",
+  "traps": [
+   "tomaté",
+   "tumate",
+   "tomáte"
+  ]
+ },
+ {
+  "id": "es-1-tornado",
+  "word": "tornado",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "viento muy fuerte que gira en forma de embudo",
+  "sentence": "El tornado arrancó varios árboles.",
+  "origin": "inglés",
+  "traps": [
+   "tórnado",
+   "tornadó",
+   "turnado"
+  ]
+ },
+ {
+  "id": "es-1-uniforme",
+  "word": "uniforme",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ropa igual que usa un grupo de personas",
+  "sentence": "El equipo estrenó su uniforme nuevo.",
+  "origin": "latín",
+  "traps": [
+   "huniforme",
+   "uniformé",
+   "unifurme"
+  ]
+ },
+ {
+  "id": "es-1-usted",
+  "word": "usted",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "pronombre",
+  "definition": "forma respetuosa de decir \"tú\"",
+  "sentence": "¿Cómo está usted, señora?",
+  "origin": "español",
+  "traps": [
+   "husted",
+   "ústed",
+   "ustid"
+  ]
+ },
+ {
+  "id": "es-1-vaso",
+  "word": "vaso",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "recipiente para beber",
+  "sentence": "Llena el vaso de agua.",
+  "origin": "latín",
+  "traps": [
+   "váso",
+   "baso",
+   "vasso"
+  ]
+ },
+ {
+  "id": "es-1-vegetal",
+  "word": "vegetal",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "planta, especialmente la que se come",
+  "sentence": "La zanahoria es un vegetal.",
+  "origin": "latín",
+  "traps": [
+   "vegetál",
+   "vigetal",
+   "vegétal"
+  ]
+ },
+ {
+  "id": "es-1-verdura",
+  "word": "verdura",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "planta o parte de una planta que se come",
+  "sentence": "Come tu verdura antes del postre.",
+  "origin": "latín",
+  "traps": [
+   "verdurra",
+   "vérdura",
+   "berdura"
+  ]
+ },
+ {
+  "id": "es-1-vino",
+  "word": "vino",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "llegó (pasado de venir)",
+  "sentence": "Mi primo vino a visitarnos ayer.",
+  "origin": "latín",
+  "traps": [
+   "víno",
+   "vinno",
+   "vinó"
+  ]
+ },
+ {
+  "id": "es-1-vista",
+  "word": "vista",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sentido que permite ver, o lo que se ve desde un lugar",
+  "sentence": "Desde la torre hay una vista increíble.",
+  "origin": "latín",
+  "traps": [
+   "bista",
+   "vistá",
+   "vísta"
+  ]
+ },
+ {
+  "id": "es-1-zapato",
+  "word": "zapato",
+  "lang": "es",
+  "level": 1,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "calzado que cubre el pie",
+  "sentence": "Se me rompió el zapato.",
+  "origin": "turco",
+  "traps": [
+   "zápato",
+   "zapató",
+   "sapato"
+  ]
+ },
+ {
+  "id": "es-2-abrazo",
+  "word": "abrazo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de rodear a alguien con los brazos",
+  "sentence": "Le di un abrazo a mi abuela.",
+  "origin": "latín",
+  "traps": [
+   "ábrazo",
+   "avrazo",
+   "abrazó"
+  ]
+ },
+ {
+  "id": "es-2-acabar",
+  "word": "acabar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "terminar algo",
+  "sentence": "Tengo que acabar la tarea antes de cenar.",
+  "origin": "español",
+  "traps": [
+   "acábar",
+   "hacabar",
+   "ácabar"
+  ]
+ },
+ {
+  "id": "es-2-acueducto",
+  "word": "acueducto",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "canal construido para llevar agua",
+  "sentence": "Los romanos construyeron un acueducto enorme.",
+  "origin": "latín",
+  "traps": [
+   "acuedúcto",
+   "hacueducto",
+   "acuéducto"
+  ]
+ },
+ {
+  "id": "es-2-aleman",
+  "word": "alemán",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de Alemania",
+  "sentence": "Mi vecino es alemán.",
+  "origin": "latín",
+  "traps": [
+   "aleman",
+   "aléman",
+   "allemán"
+  ]
+ },
+ {
+  "id": "es-2-alergia",
+  "word": "alergia",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "reacción del cuerpo a algo, como el polen",
+  "sentence": "Tengo alergia a los gatos.",
+  "origin": "griego",
+  "traps": [
+   "alirgia",
+   "halergia",
+   "alergía"
+  ]
+ },
+ {
+  "id": "es-2-aroma",
+  "word": "aroma",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "olor agradable",
+  "sentence": "El aroma del pan recién hecho llenó la cocina.",
+  "origin": "griego",
+  "traps": [
+   "haroma",
+   "aromá",
+   "aruma"
+  ]
+ },
+ {
+  "id": "es-2-arreglar",
+  "word": "arreglar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "reparar algo o ponerlo en orden",
+  "sentence": "Papá va a arreglar mi bicicleta.",
+  "origin": "español",
+  "traps": [
+   "árreglar",
+   "harreglar",
+   "arreglár"
+  ]
+ },
+ {
+  "id": "es-2-artesano",
+  "word": "artesano",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que hace objetos a mano",
+  "sentence": "El artesano hizo una vasija de barro.",
+  "origin": "italiano",
+  "traps": [
+   "artezano",
+   "artésano",
+   "artessano"
+  ]
+ },
+ {
+  "id": "es-2-artificial",
+  "word": "artificial",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "hecho por las personas, no por la naturaleza",
+  "sentence": "El árbol de Navidad es artificial.",
+  "origin": "latín",
+  "traps": [
+   "artifisial",
+   "artificiál",
+   "hartificial"
+  ]
+ },
+ {
+  "id": "es-2-asado",
+  "word": "asado",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "carne cocinada al fuego",
+  "sentence": "El domingo comimos un asado.",
+  "origin": "latín",
+  "traps": [
+   "azado",
+   "asadó",
+   "assado"
+  ]
+ },
+ {
+  "id": "es-2-auditivo",
+  "word": "auditivo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con el oído",
+  "sentence": "El examen auditivo salió bien.",
+  "origin": "latín",
+  "traps": [
+   "hauditivo",
+   "auditívo",
+   "auditibo"
+  ]
+ },
+ {
+  "id": "es-2-ausente",
+  "word": "ausente",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no está presente",
+  "sentence": "Hoy mi compañero está ausente.",
+  "origin": "latín",
+  "traps": [
+   "aúsente",
+   "hausente",
+   "ausenté"
+  ]
+ },
+ {
+  "id": "es-2-autismo",
+  "word": "autismo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "condición que afecta cómo una persona se comunica y percibe el mundo",
+  "sentence": "Mi primo tiene autismo y es un gran artista.",
+  "origin": "griego",
+  "traps": [
+   "aútismo",
+   "autismó",
+   "hautismo"
+  ]
+ },
+ {
+  "id": "es-2-auxilio",
+  "word": "auxilio",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ayuda en un peligro",
+  "sentence": "El nadador gritó pidiendo auxilio.",
+  "origin": "latín",
+  "traps": [
+   "auxílio",
+   "hauxilio",
+   "auxilió"
+  ]
+ },
+ {
+  "id": "es-2-bajo",
+  "word": "bajo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de poca altura",
+  "sentence": "Mi hermano es más bajo que yo.",
+  "origin": "latín",
+  "traps": [
+   "vajo",
+   "bajó",
+   "bájo"
+  ]
+ },
+ {
+  "id": "es-2-barco",
+  "word": "barco",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "vehículo que flota y navega en el agua",
+  "sentence": "Viajamos en barco a la isla.",
+  "origin": "latín",
+  "traps": [
+   "barko",
+   "barcó",
+   "varco"
+  ]
+ },
+ {
+  "id": "es-2-besar",
+  "word": "besar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "tocar con los labios en señal de cariño",
+  "sentence": "Mamá me suele besar en la frente.",
+  "origin": "latín",
+  "traps": [
+   "bésar",
+   "bezar",
+   "bisar"
+  ]
+ },
+ {
+  "id": "es-2-billete",
+  "word": "billete",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "papel que vale dinero, o boleto",
+  "sentence": "Encontré un billete de diez dólares.",
+  "origin": "francés",
+  "traps": [
+   "villete",
+   "billeté",
+   "billite"
+  ]
+ },
+ {
+  "id": "es-2-blusa",
+  "word": "blusa",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "prenda de vestir de mujer para la parte de arriba",
+  "sentence": "Ella lleva una blusa roja.",
+  "origin": "francés",
+  "traps": [
+   "blussa",
+   "blusá",
+   "bluza"
+  ]
+ },
+ {
+  "id": "es-2-bravo",
+  "word": "bravo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "valiente, o enojado",
+  "sentence": "El perro se puso bravo con el gato.",
+  "origin": "italiano",
+  "traps": [
+   "brabo",
+   "bravó",
+   "vravo"
+  ]
+ },
+ {
+  "id": "es-2-breve",
+  "word": "breve",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que dura poco tiempo; corto",
+  "sentence": "El discurso fue breve.",
+  "origin": "latín",
+  "traps": [
+   "brive",
+   "brevé",
+   "brebe"
+  ]
+ },
+ {
+  "id": "es-2-cabeza",
+  "word": "cabeza",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte del cuerpo donde están los ojos y el cerebro",
+  "sentence": "Me puse el gorro en la cabeza.",
+  "origin": "latín",
+  "traps": [
+   "cabiza",
+   "caveza",
+   "cabéza"
+  ]
+ },
+ {
+  "id": "es-2-cambio",
+  "word": "cambio",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de pasar de una cosa a otra, o dinero que te devuelven",
+  "sentence": "La cajera me dio el cambio.",
+  "origin": "latín",
+  "traps": [
+   "cambío",
+   "canbio",
+   "cámbio"
+  ]
+ },
+ {
+  "id": "es-2-cartografia",
+  "word": "cartografía",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "arte y ciencia de hacer mapas",
+  "sentence": "La cartografía nos ayuda a dibujar mapas exactos.",
+  "origin": "griego",
+  "traps": [
+   "cartografia",
+   "cartografiá",
+   "cartugrafía"
+  ]
+ },
+ {
+  "id": "es-2-cenar",
+  "word": "cenar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "comer la última comida del día",
+  "sentence": "Vamos a cenar a las siete.",
+  "origin": "latín",
+  "traps": [
+   "cénar",
+   "zenar",
+   "cinar"
+  ]
+ },
+ {
+  "id": "es-2-chocolateria",
+  "word": "chocolatería",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tienda donde se hace o se vende chocolate",
+  "sentence": "Compramos bombones en la chocolatería.",
+  "origin": "español",
+  "traps": [
+   "chocolateria",
+   "chocoláteria",
+   "chocollatería"
+  ]
+ },
+ {
+  "id": "es-2-chorizo",
+  "word": "chorizo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "embutido de carne de cerdo con pimentón",
+  "sentence": "Comimos huevos con chorizo.",
+  "origin": "español",
+  "traps": [
+   "chorizó",
+   "churizo",
+   "chorízo"
+  ]
+ },
+ {
+  "id": "es-2-cierto",
+  "word": "cierto",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "verdadero, seguro",
+  "sentence": "Es cierto que mañana no hay clases.",
+  "origin": "latín",
+  "traps": [
+   "ciertó",
+   "zierto",
+   "ciérto"
+  ]
+ },
+ {
+  "id": "es-2-convertir",
+  "word": "convertir",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "cambiar una cosa en otra",
+  "sentence": "El mago va a convertir el pañuelo en paloma.",
+  "origin": "latín",
+  "traps": [
+   "cunvertir",
+   "comvertir",
+   "convértir"
+  ]
+ },
+ {
+  "id": "es-2-cultivar",
+  "word": "cultivar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "sembrar y cuidar plantas",
+  "sentence": "Mis abuelos van a cultivar maíz.",
+  "origin": "latín",
+  "traps": [
+   "kultivar",
+   "cultívar",
+   "cultibar"
+  ]
+ },
+ {
+  "id": "es-2-deber",
+  "word": "deber",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "obligación o tarea",
+  "sentence": "Hacer la tarea es mi deber.",
+  "origin": "latín",
+  "traps": [
+   "diber",
+   "debér",
+   "dever"
+  ]
+ },
+ {
+  "id": "es-2-decrepito",
+  "word": "decrépito",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy viejo y débil",
+  "sentence": "El castillo decrépito estaba lleno de telarañas.",
+  "origin": "latín",
+  "traps": [
+   "decrepito",
+   "dicrépito",
+   "decrepíto"
+  ]
+ },
+ {
+  "id": "es-2-demostrar",
+  "word": "demostrar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "probar que algo es verdad",
+  "sentence": "Voy a demostrar que puedo hacerlo.",
+  "origin": "latín",
+  "traps": [
+   "démostrar",
+   "demostrár",
+   "demustrar"
+  ]
+ },
+ {
+  "id": "es-2-deslizamiento",
+  "word": "deslizamiento",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "movimiento de algo que se resbala, como la tierra",
+  "sentence": "La lluvia causó un deslizamiento de tierra.",
+  "origin": "español",
+  "traps": [
+   "dislizamiento",
+   "deslizamiénto",
+   "deslisamiento"
+  ]
+ },
+ {
+  "id": "es-2-despacio",
+  "word": "despacio",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "lentamente, sin prisa",
+  "sentence": "La tortuga camina despacio.",
+  "origin": "español",
+  "traps": [
+   "despació",
+   "dispacio",
+   "despacío"
+  ]
+ },
+ {
+  "id": "es-2-detalle",
+  "word": "detalle",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte pequeña de algo",
+  "sentence": "El dibujo tiene cada detalle perfecto.",
+  "origin": "francés",
+  "traps": [
+   "detallé",
+   "ditalle",
+   "detálle"
+  ]
+ },
+ {
+  "id": "es-2-efectividad",
+  "word": "efectividad",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "capacidad de lograr el resultado deseado",
+  "sentence": "La efectividad del medicamento es alta.",
+  "origin": "latín",
+  "traps": [
+   "efectibidad",
+   "efectividád",
+   "efictividad"
+  ]
+ },
+ {
+  "id": "es-2-enciclopedia",
+  "word": "enciclopedia",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "libro o conjunto de libros con información de muchos temas",
+  "sentence": "Busqué datos sobre volcanes en la enciclopedia.",
+  "origin": "griego",
+  "traps": [
+   "enciclopidia",
+   "ensiclopedia",
+   "enciclopédia"
+  ]
+ },
+ {
+  "id": "es-2-entrevista",
+  "word": "entrevista",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "conversación para hacer preguntas a alguien",
+  "sentence": "El periodista hizo una entrevista al alcalde.",
+  "origin": "francés",
+  "traps": [
+   "entrevísta",
+   "hentrevista",
+   "entrévista"
+  ]
+ },
+ {
+  "id": "es-2-envuelto",
+  "word": "envuelto",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "cubierto con papel u otro material",
+  "sentence": "El regalo estaba envuelto en papel brillante.",
+  "origin": "latín",
+  "traps": [
+   "enbuelto",
+   "envueltó",
+   "emvuelto"
+  ]
+ },
+ {
+  "id": "es-2-escalofrio",
+  "word": "escalofrío",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "temblor del cuerpo por frío o miedo",
+  "sentence": "Sentí un escalofrío en la película de terror.",
+  "origin": "español",
+  "traps": [
+   "escalofrio",
+   "escallofrío",
+   "escálofrio"
+  ]
+ },
+ {
+  "id": "es-2-escribir",
+  "word": "escribir",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "poner letras y palabras en papel",
+  "sentence": "Voy a escribir una carta a mi tía.",
+  "origin": "latín",
+  "traps": [
+   "hescribir",
+   "escríbir",
+   "escrivir"
+  ]
+ },
+ {
+  "id": "es-2-escuadron",
+  "word": "escuadrón",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "grupo de soldados o aviones",
+  "sentence": "Un escuadrón de aviones pasó sobre la ciudad.",
+  "origin": "italiano",
+  "traps": [
+   "escuadron",
+   "éscuadron",
+   "escuádron"
+  ]
+ },
+ {
+  "id": "es-2-eufemismo",
+  "word": "eufemismo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "palabra suave que se usa en vez de una dura",
+  "sentence": "Decir \"pasó a mejor vida\" es un eufemismo.",
+  "origin": "griego",
+  "traps": [
+   "eufimismo",
+   "eufemísmo",
+   "heufemismo"
+  ]
+ },
+ {
+  "id": "es-2-facil",
+  "word": "fácil",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no cuesta trabajo",
+  "sentence": "El examen fue fácil.",
+  "origin": "latín",
+  "traps": [
+   "facil",
+   "fázil",
+   "fásil"
+  ]
+ },
+ {
+  "id": "es-2-fanfarron",
+  "word": "fanfarrón",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que presume mucho de lo que hace",
+  "sentence": "El fanfarrón decía que era el más rápido.",
+  "origin": "español",
+  "traps": [
+   "fanfarron",
+   "fanfarón",
+   "fanfárron"
+  ]
+ },
+ {
+  "id": "es-2-ficcion",
+  "word": "ficción",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "historia inventada",
+  "sentence": "Me gustan los libros de ficción.",
+  "origin": "latín",
+  "traps": [
+   "ficcion",
+   "fición",
+   "ficcíon"
+  ]
+ },
+ {
+  "id": "es-2-filantropia",
+  "word": "filantropía",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "amor por la humanidad y ayuda a los demás",
+  "sentence": "Su filantropía ayudó a construir una escuela.",
+  "origin": "griego",
+  "traps": [
+   "filantropia",
+   "filantrupía",
+   "filantrópia"
+  ]
+ },
+ {
+  "id": "es-2-fotografo",
+  "word": "fotógrafo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que toma fotos",
+  "sentence": "El fotógrafo tomó fotos de la boda.",
+  "origin": "griego",
+  "traps": [
+   "fotografo",
+   "fotográfo",
+   "fótografo"
+  ]
+ },
+ {
+  "id": "es-2-franciscano",
+  "word": "franciscano",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de la orden religiosa de San Francisco",
+  "sentence": "Visitamos un convento franciscano en California.",
+  "origin": "latín",
+  "traps": [
+   "franziscano",
+   "franciscanó",
+   "franciscanno"
+  ]
+ },
+ {
+  "id": "es-2-fusion",
+  "word": "fusión",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "unión de dos cosas en una, o paso de sólido a líquido",
+  "sentence": "La fusión del hielo forma agua.",
+  "origin": "latín",
+  "traps": [
+   "fusion",
+   "fussión",
+   "fusíon"
+  ]
+ },
+ {
+  "id": "es-2-galactico",
+  "word": "galáctico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con una galaxia",
+  "sentence": "Vimos un viaje galáctico en el planetario.",
+  "origin": "griego",
+  "traps": [
+   "galactico",
+   "galactíco",
+   "gálactico"
+  ]
+ },
+ {
+  "id": "es-2-grueso",
+  "word": "grueso",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "ancho, gordo",
+  "sentence": "Este libro es muy grueso.",
+  "origin": "latín",
+  "traps": [
+   "gruéso",
+   "gruezo",
+   "grúeso"
+  ]
+ },
+ {
+  "id": "es-2-habitacion",
+  "word": "habitación",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cuarto de una casa",
+  "sentence": "Ordena tu habitación antes de salir.",
+  "origin": "latín",
+  "traps": [
+   "habitacion",
+   "habítacion",
+   "habitasión"
+  ]
+ },
+ {
+  "id": "es-2-halcon",
+  "word": "halcón",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ave de presa muy rápida",
+  "sentence": "El halcón voló sobre el campo.",
+  "origin": "latín",
+  "traps": [
+   "halcon",
+   "alcón",
+   "hálcon"
+  ]
+ },
+ {
+  "id": "es-2-harina",
+  "word": "harina",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "polvo que se hace moliendo trigo u otros granos",
+  "sentence": "Necesitamos harina para hacer el pastel.",
+  "origin": "latín",
+  "traps": [
+   "hárina",
+   "arina",
+   "hariná"
+  ]
+ },
+ {
+  "id": "es-2-hervir",
+  "word": "hervir",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "calentar un líquido hasta que hace burbujas",
+  "sentence": "Pon a hervir el agua para la pasta.",
+  "origin": "latín",
+  "traps": [
+   "ervir",
+   "hérvir",
+   "herbir"
+  ]
+ },
+ {
+  "id": "es-2-hielo",
+  "word": "hielo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "agua congelada",
+  "sentence": "Pon hielo en mi limonada.",
+  "origin": "latín",
+  "traps": [
+   "híelo",
+   "hieló",
+   "hiello"
+  ]
+ },
+ {
+  "id": "es-2-hindu",
+  "word": "hindú",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de la India, o que sigue el hinduismo",
+  "sentence": "Celebramos un festival hindú con muchas luces.",
+  "origin": "persa",
+  "traps": [
+   "hindu",
+   "indú",
+   "híndu"
+  ]
+ },
+ {
+  "id": "es-2-huevo",
+  "word": "huevo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cuerpo redondo que ponen las gallinas y otras aves",
+  "sentence": "Desayuné un huevo frito.",
+  "origin": "latín",
+  "traps": [
+   "huebo",
+   "húevo",
+   "huevó"
+  ]
+ },
+ {
+  "id": "es-2-ilustrativo",
+  "word": "ilustrativo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que sirve para explicar o aclarar algo",
+  "sentence": "El maestro mostró un ejemplo ilustrativo.",
+  "origin": "latín",
+  "traps": [
+   "ilustratibo",
+   "ilustrativó",
+   "illustrativo"
+  ]
+ },
+ {
+  "id": "es-2-ingles",
+  "word": "inglés",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "idioma de Inglaterra y Estados Unidos",
+  "sentence": "Hablo inglés y español.",
+  "origin": "francés",
+  "traps": [
+   "ingles",
+   "íngles",
+   "hinglés"
+  ]
+ },
+ {
+  "id": "es-2-interprete",
+  "word": "intérprete",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que traduce lo que otro dice a otro idioma",
+  "sentence": "El intérprete tradujo el discurso.",
+  "origin": "latín",
+  "traps": [
+   "interprete",
+   "interpreté",
+   "intérprite"
+  ]
+ },
+ {
+  "id": "es-2-invierno",
+  "word": "invierno",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "la estación más fría del año",
+  "sentence": "En invierno cae nieve.",
+  "origin": "latín",
+  "traps": [
+   "imvierno",
+   "inviérno",
+   "hinvierno"
+  ]
+ },
+ {
+  "id": "es-2-jalapeno-n",
+  "word": "jalapeño",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "chile verde picante de México",
+  "sentence": "Le puse un jalapeño a mi taco.",
+  "origin": "español (de Xalapa)",
+  "traps": [
+   "jalapeñó",
+   "jalapiño",
+   "jalapéño"
+  ]
+ },
+ {
+  "id": "es-2-jirafa",
+  "word": "jirafa",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "animal africano con cuello muy largo",
+  "sentence": "La jirafa come hojas de los árboles altos.",
+  "origin": "árabe",
+  "traps": [
+   "jírafa",
+   "jirafá",
+   "jirrafa"
+  ]
+ },
+ {
+  "id": "es-2-joven",
+  "word": "joven",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que tiene poca edad",
+  "sentence": "Mi tía es muy joven.",
+  "origin": "latín",
+  "traps": [
+   "jovén",
+   "jovin",
+   "jóven"
+  ]
+ },
+ {
+  "id": "es-2-juzgado",
+  "word": "juzgado",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar donde trabajan los jueces",
+  "sentence": "El abogado entró al juzgado.",
+  "origin": "latín",
+  "traps": [
+   "juzgadó",
+   "jusgado",
+   "juzgádo"
+  ]
+ },
+ {
+  "id": "es-2-koala",
+  "word": "koala",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "animal australiano que vive en los eucaliptos",
+  "sentence": "El koala dormía en el árbol.",
+  "origin": "lengua aborigen australiana",
+  "traps": [
+   "koalla",
+   "koála",
+   "quoala"
+  ]
+ },
+ {
+  "id": "es-2-lago",
+  "word": "lago",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gran cantidad de agua rodeada de tierra",
+  "sentence": "Nadamos en el lago.",
+  "origin": "latín",
+  "traps": [
+   "lagó",
+   "lágo",
+   "llago"
+  ]
+ },
+ {
+  "id": "es-2-lenguaje",
+  "word": "lenguaje",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "forma de comunicarse con palabras o señas",
+  "sentence": "El lenguaje de señas usa las manos.",
+  "origin": "provenzal",
+  "traps": [
+   "lenguáje",
+   "lenguage",
+   "lengúaje"
+  ]
+ },
+ {
+  "id": "es-2-llamada",
+  "word": "llamada",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de llamar por teléfono",
+  "sentence": "Recibí una llamada de mi abuelo.",
+  "origin": "latín",
+  "traps": [
+   "llamadá",
+   "yamada",
+   "llamáda"
+  ]
+ },
+ {
+  "id": "es-2-llave",
+  "word": "llave",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "objeto de metal para abrir una cerradura",
+  "sentence": "Perdí la llave de la casa.",
+  "origin": "latín",
+  "traps": [
+   "yave",
+   "llavé",
+   "llabe"
+  ]
+ },
+ {
+  "id": "es-2-llegada",
+  "word": "llegada",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de llegar a un lugar",
+  "sentence": "Esperamos la llegada del tren.",
+  "origin": "latín",
+  "traps": [
+   "llegáda",
+   "yegada",
+   "llégada"
+  ]
+ },
+ {
+  "id": "es-2-magnifico",
+  "word": "magnífico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "excelente, muy bueno",
+  "sentence": "Fue un espectáculo magnífico.",
+  "origin": "latín",
+  "traps": [
+   "magnifico",
+   "magnifíco",
+   "mágnifico"
+  ]
+ },
+ {
+  "id": "es-2-mantequilla",
+  "word": "mantequilla",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "grasa que se saca de la leche",
+  "sentence": "Unta mantequilla en el pan.",
+  "origin": "español",
+  "traps": [
+   "manteqúilla",
+   "mantequiya",
+   "mantequillá"
+  ]
+ },
+ {
+  "id": "es-2-manana-n",
+  "word": "mañana",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "el día que sigue a hoy",
+  "sentence": "Mañana vamos al museo.",
+  "origin": "latín",
+  "traps": [
+   "mañaná",
+   "mañanna",
+   "mañána"
+  ]
+ },
+ {
+  "id": "es-2-mariposa",
+  "word": "mariposa",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "insecto con alas grandes de colores",
+  "sentence": "Una mariposa se posó en la flor.",
+  "origin": "español",
+  "traps": [
+   "maríposa",
+   "marriposa",
+   "mariposá"
+  ]
+ },
+ {
+  "id": "es-2-obstruir",
+  "word": "obstruir",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "tapar o bloquear el paso",
+  "sentence": "Las ramas pueden obstruir el camino.",
+  "origin": "latín",
+  "traps": [
+   "hobstruir",
+   "obstrúir",
+   "ovstruir"
+  ]
+ },
+ {
+  "id": "es-2-ocelote",
+  "word": "ocelote",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "felino salvaje de América con manchas",
+  "sentence": "El ocelote se escondió en la selva.",
+  "origin": "náhuatl",
+  "traps": [
+   "hocelote",
+   "ocelóte",
+   "ocilote"
+  ]
+ },
+ {
+  "id": "es-2-octogono",
+  "word": "octógono",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "figura de ocho lados",
+  "sentence": "La señal de alto tiene forma de octógono.",
+  "origin": "griego",
+  "traps": [
+   "octogono",
+   "octogonó",
+   "octóguno"
+  ]
+ },
+ {
+  "id": "es-2-olimpico",
+  "word": "olímpico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con la gran competencia deportiva mundial que se hace cada cuatro años",
+  "sentence": "La nadadora ganó un récord olímpico.",
+  "origin": "griego",
+  "traps": [
+   "olimpico",
+   "olimpíco",
+   "olínpico"
+  ]
+ },
+ {
+  "id": "es-2-opinion",
+  "word": "opinión",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lo que alguien piensa sobre algo",
+  "sentence": "Cada uno tiene su opinión.",
+  "origin": "latín",
+  "traps": [
+   "opinion",
+   "ópinion",
+   "opiníon"
+  ]
+ },
+ {
+  "id": "es-2-orangutan",
+  "word": "orangután",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "simio grande de pelo rojizo que vive en Asia",
+  "sentence": "El orangután colgaba de una rama.",
+  "origin": "malayo",
+  "traps": [
+   "orangutan",
+   "orrangután",
+   "orángutan"
+  ]
+ },
+ {
+  "id": "es-2-pasion",
+  "word": "pasión",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sentimiento muy fuerte por algo",
+  "sentence": "Su pasión es la música.",
+  "origin": "latín",
+  "traps": [
+   "pasion",
+   "pasíon",
+   "pación"
+  ]
+ },
+ {
+  "id": "es-2-patinar",
+  "word": "patinar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "deslizarse sobre patines",
+  "sentence": "Me gusta patinar en el hielo.",
+  "origin": "francés",
+  "traps": [
+   "patinár",
+   "patinnar",
+   "patínar"
+  ]
+ },
+ {
+  "id": "es-2-poetico",
+  "word": "poético",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con la poesía",
+  "sentence": "El libro tiene un lenguaje poético.",
+  "origin": "griego",
+  "traps": [
+   "poetico",
+   "poeticó",
+   "puético"
+  ]
+ },
+ {
+  "id": "es-2-politico",
+  "word": "político",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que se dedica al gobierno",
+  "sentence": "El político dio un discurso.",
+  "origin": "griego",
+  "traps": [
+   "politico",
+   "politíco",
+   "polítiko"
+  ]
+ },
+ {
+  "id": "es-2-practica",
+  "word": "práctica",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de repetir algo para mejorar",
+  "sentence": "Con práctica, vas a mejorar.",
+  "origin": "griego",
+  "traps": [
+   "practica",
+   "practíca",
+   "práctika"
+  ]
+ },
+ {
+  "id": "es-2-preterito",
+  "word": "pretérito",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tiempo verbal que habla del pasado",
+  "sentence": "\"Comí\" está en pretérito.",
+  "origin": "latín",
+  "traps": [
+   "preterito",
+   "preteríto",
+   "préterito"
+  ]
+ },
+ {
+  "id": "es-2-primavera",
+  "word": "primavera",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "la estación del año en que salen las flores",
+  "sentence": "En primavera florecen los árboles.",
+  "origin": "latín",
+  "traps": [
+   "primavéra",
+   "primaverra",
+   "primávera"
+  ]
+ },
+ {
+  "id": "es-2-probable",
+  "word": "probable",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que puede pasar con facilidad",
+  "sentence": "Es probable que llueva hoy.",
+  "origin": "latín",
+  "traps": [
+   "probablé",
+   "prubable",
+   "probáble"
+  ]
+ },
+ {
+  "id": "es-2-quinceanera-n",
+  "word": "quinceañera",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fiesta de los quince años de una chica",
+  "sentence": "Mi prima celebró su quinceañera.",
+  "origin": "español",
+  "traps": [
+   "quinceañerá",
+   "quinceanera",
+   "quinceañira"
+  ]
+ },
+ {
+  "id": "es-2-quinto",
+  "word": "quinto",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que ocupa el lugar número cinco",
+  "sentence": "Estoy en el quinto lugar de la fila.",
+  "origin": "latín",
+  "traps": [
+   "quintó",
+   "kinto",
+   "quínto"
+  ]
+ },
+ {
+  "id": "es-2-raiz",
+  "word": "raíz",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de la planta que está bajo la tierra",
+  "sentence": "La raíz del árbol es muy larga.",
+  "origin": "latín",
+  "traps": [
+   "raiz",
+   "raís",
+   "ráiz"
+  ]
+ },
+ {
+  "id": "es-2-raton",
+  "word": "ratón",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "animal pequeño roedor, o aparato de la computadora",
+  "sentence": "El ratón comió el queso.",
+  "origin": "español",
+  "traps": [
+   "raton",
+   "ráton",
+   "rratón"
+  ]
+ },
+ {
+  "id": "es-2-reciente",
+  "word": "reciente",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que pasó hace poco",
+  "sentence": "Es una noticia reciente.",
+  "origin": "latín",
+  "traps": [
+   "reciénte",
+   "reziente",
+   "recíente"
+  ]
+ },
+ {
+  "id": "es-2-regresar",
+  "word": "regresar",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "volver a un lugar",
+  "sentence": "Vamos a regresar a casa temprano.",
+  "origin": "latín",
+  "traps": [
+   "regrezar",
+   "regresár",
+   "rigresar"
+  ]
+ },
+ {
+  "id": "es-2-reunion",
+  "word": "reunión",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "grupo de personas juntas para hablar",
+  "sentence": "Mis papás tienen una reunión en la escuela.",
+  "origin": "latín",
+  "traps": [
+   "reunion",
+   "réunion",
+   "reuníon"
+  ]
+ },
+ {
+  "id": "es-2-reves",
+  "word": "revés",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lado contrario, o golpe en el tenis",
+  "sentence": "Te pusiste la camisa al revés.",
+  "origin": "latín",
+  "traps": [
+   "reves",
+   "rebés",
+   "réves"
+  ]
+ },
+ {
+  "id": "es-2-romantico",
+  "word": "romántico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con el amor",
+  "sentence": "Leímos un poema romántico en clase.",
+  "origin": "francés",
+  "traps": [
+   "romantico",
+   "rumántico",
+   "romantíco"
+  ]
+ },
+ {
+  "id": "es-2-senor-n",
+  "word": "señor",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "hombre adulto, o forma respetuosa de llamarlo",
+  "sentence": "El señor nos ayudó a cruzar la calle.",
+  "origin": "latín",
+  "traps": [
+   "señur",
+   "senor",
+   "señór"
+  ]
+ },
+ {
+  "id": "es-2-siempre",
+  "word": "siempre",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "en todo momento",
+  "sentence": "Siempre desayuno antes de la escuela.",
+  "origin": "latín",
+  "traps": [
+   "siémpre",
+   "ciempre",
+   "síempre"
+  ]
+ },
+ {
+  "id": "es-2-sonrisa",
+  "word": "sonrisa",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gesto de alegría con la boca",
+  "sentence": "Tiene una sonrisa muy bonita.",
+  "origin": "latín",
+  "traps": [
+   "zonrisa",
+   "sonrisá",
+   "sunrisa"
+  ]
+ },
+ {
+  "id": "es-2-subir",
+  "word": "subir",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "ir hacia arriba",
+  "sentence": "Vamos a subir la montaña.",
+  "origin": "latín",
+  "traps": [
+   "zubir",
+   "subír",
+   "suvir"
+  ]
+ },
+ {
+  "id": "es-2-suerte",
+  "word": "suerte",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "algo bueno o malo que pasa por casualidad",
+  "sentence": "¡Buena suerte en el concurso!",
+  "origin": "latín",
+  "traps": [
+   "súerte",
+   "suerté",
+   "zuerte"
+  ]
+ },
+ {
+  "id": "es-2-tarantula",
+  "word": "tarántula",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "araña grande y peluda",
+  "sentence": "La tarántula estaba en su terrario.",
+  "origin": "italiano",
+  "traps": [
+   "tarantula",
+   "tarantúla",
+   "tárantula"
+  ]
+ },
+ {
+  "id": "es-2-telefono",
+  "word": "teléfono",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "aparato para hablar con alguien que está lejos",
+  "sentence": "Suena el teléfono.",
+  "origin": "griego",
+  "traps": [
+   "telefono",
+   "telefonó",
+   "teléfuno"
+  ]
+ },
+ {
+  "id": "es-2-termometro",
+  "word": "termómetro",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento para medir la temperatura",
+  "sentence": "El termómetro marca treinta grados.",
+  "origin": "griego",
+  "traps": [
+   "termometro",
+   "termometró",
+   "tirmómetro"
+  ]
+ },
+ {
+  "id": "es-2-timido",
+  "word": "tímido",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que le da vergüenza hablar con otros",
+  "sentence": "El niño nuevo es tímido.",
+  "origin": "latín",
+  "traps": [
+   "timido",
+   "timidó",
+   "timído"
+  ]
+ },
+ {
+  "id": "es-2-tipico",
+  "word": "típico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "propio de un lugar o de una persona",
+  "sentence": "El mole es un plato típico de México.",
+  "origin": "griego",
+  "traps": [
+   "tipico",
+   "tipicó",
+   "tipíco"
+  ]
+ },
+ {
+  "id": "es-2-trabajo",
+  "word": "trabajo",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "actividad que se hace a cambio de dinero, o una tarea",
+  "sentence": "Mi papá va al trabajo en tren.",
+  "origin": "latín",
+  "traps": [
+   "trábajo",
+   "trabajó",
+   "travajo"
+  ]
+ },
+ {
+  "id": "es-2-trabalenguas",
+  "word": "trabalenguas",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "frase difícil de decir rápido",
+  "sentence": "Dime un trabalenguas muy difícil.",
+  "origin": "español",
+  "traps": [
+   "trabalengúas",
+   "traballenguas",
+   "trabalénguas"
+  ]
+ },
+ {
+  "id": "es-2-trafico",
+  "word": "tráfico",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "movimiento de carros por las calles",
+  "sentence": "Había mucho tráfico en la autopista.",
+  "origin": "italiano",
+  "traps": [
+   "trafico",
+   "trafíco",
+   "tráfiko"
+  ]
+ },
+ {
+  "id": "es-2-traje",
+  "word": "traje",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ropa formal, o disfraz",
+  "sentence": "Mi papá se puso un traje para la boda.",
+  "origin": "portugués",
+  "traps": [
+   "trage",
+   "trajé",
+   "tráje"
+  ]
+ },
+ {
+  "id": "es-2-ultimo",
+  "word": "último",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que está al final",
+  "sentence": "Fui el último en llegar.",
+  "origin": "latín",
+  "traps": [
+   "ultimo",
+   "ultimó",
+   "ultímo"
+  ]
+ },
+ {
+  "id": "es-2-unico",
+  "word": "único",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no hay otro igual",
+  "sentence": "Eres único en el mundo.",
+  "origin": "latín",
+  "traps": [
+   "unico",
+   "úniko",
+   "unicó"
+  ]
+ },
+ {
+  "id": "es-2-util",
+  "word": "útil",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que sirve para algo",
+  "sentence": "Esta herramienta es muy útil.",
+  "origin": "latín",
+  "traps": [
+   "util",
+   "utíl",
+   "úttil"
+  ]
+ },
+ {
+  "id": "es-2-varon",
+  "word": "varón",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona de sexo masculino",
+  "sentence": "Tuvieron un bebé varón.",
+  "origin": "latín",
+  "traps": [
+   "varon",
+   "váron",
+   "barón"
+  ]
+ },
+ {
+  "id": "es-2-ventana",
+  "word": "ventana",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "abertura en la pared para que entre luz y aire",
+  "sentence": "Mira por la ventana.",
+  "origin": "latín",
+  "traps": [
+   "vintana",
+   "ventána",
+   "ventanna"
+  ]
+ },
+ {
+  "id": "es-2-verano",
+  "word": "verano",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "la estación más calurosa del año",
+  "sentence": "En verano vamos a la playa.",
+  "origin": "latín",
+  "traps": [
+   "vérano",
+   "verrano",
+   "veranó"
+  ]
+ },
+ {
+  "id": "es-2-viaje",
+  "word": "viaje",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de ir de un lugar a otro lejano",
+  "sentence": "Hicimos un viaje a México.",
+  "origin": "catalán",
+  "traps": [
+   "viajé",
+   "viage",
+   "viáje"
+  ]
+ },
+ {
+  "id": "es-2-viento",
+  "word": "viento",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "aire en movimiento",
+  "sentence": "El viento movió las hojas.",
+  "origin": "latín",
+  "traps": [
+   "biento",
+   "viénto",
+   "víento"
+  ]
+ },
+ {
+  "id": "es-2-violin",
+  "word": "violín",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento de cuerda que se toca con un arco",
+  "sentence": "Mi hermana toca el violín.",
+  "origin": "italiano",
+  "traps": [
+   "violin",
+   "biolín",
+   "viólin"
+  ]
+ },
+ {
+  "id": "es-2-vision",
+  "word": "visión",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "capacidad de ver",
+  "sentence": "El águila tiene una visión excelente.",
+  "origin": "latín",
+  "traps": [
+   "vision",
+   "visíon",
+   "vición"
+  ]
+ },
+ {
+  "id": "es-2-voz",
+  "word": "voz",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sonido que sale de la boca al hablar o cantar",
+  "sentence": "Tiene una voz muy dulce.",
+  "origin": "latín",
+  "traps": [
+   "vos",
+   "vóz",
+   "boz"
+  ]
+ },
+ {
+  "id": "es-2-zombi",
+  "word": "zombi",
+  "lang": "es",
+  "level": 2,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "en las películas, muerto que camina",
+  "sentence": "El zombi de la película daba miedo.",
+  "origin": "lengua africana",
+  "traps": [
+   "zomvi",
+   "zombí",
+   "zonbi"
+  ]
+ },
+ {
+  "id": "es-3-abrazo",
+  "word": "abrazo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de rodear a alguien con los brazos",
+  "sentence": "Mi papá me dio un abrazo fuerte.",
+  "origin": "latín",
+  "traps": [
+   "ábrazo",
+   "avrazo",
+   "abrazó"
+  ]
+ },
+ {
+  "id": "es-3-abstraccion",
+  "word": "abstracción",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "idea separada de las cosas concretas",
+  "sentence": "La libertad es una abstracción.",
+  "origin": "latín",
+  "traps": [
+   "abstraccion",
+   "abstracsión",
+   "abstráccion"
+  ]
+ },
+ {
+  "id": "es-3-accesion",
+  "word": "accesión",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de llegar a un cargo o unirse a algo",
+  "sentence": "La accesión del rey al trono fue en primavera.",
+  "origin": "latín",
+  "traps": [
+   "accesion",
+   "acceción",
+   "accisión"
+  ]
+ },
+ {
+  "id": "es-3-admisible",
+  "word": "admisible",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que se puede aceptar",
+  "sentence": "Esa excusa no es admisible.",
+  "origin": "latín",
+  "traps": [
+   "admissible",
+   "admisivle",
+   "admisíble"
+  ]
+ },
+ {
+  "id": "es-3-adobe",
+  "word": "adobe",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ladrillo de barro secado al sol",
+  "sentence": "La casa antigua es de adobe.",
+  "origin": "árabe",
+  "traps": [
+   "adove",
+   "adobé",
+   "adube"
+  ]
+ },
+ {
+  "id": "es-3-adolescente",
+  "word": "adolescente",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que está entre la niñez y la edad adulta",
+  "sentence": "Mi hermano es un adolescente de quince años.",
+  "origin": "latín",
+  "traps": [
+   "adoléscente",
+   "adollescente",
+   "adolescenté"
+  ]
+ },
+ {
+  "id": "es-3-ahogar",
+  "word": "ahogar",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "no dejar respirar, sobre todo en el agua",
+  "sentence": "El salvavidas evitó que se pudiera ahogar.",
+  "origin": "latín",
+  "traps": [
+   "ahugar",
+   "ahógar",
+   "aogar"
+  ]
+ },
+ {
+  "id": "es-3-album",
+  "word": "álbum",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "libro para guardar fotos o colección de canciones",
+  "sentence": "Guardo las fotos en un álbum.",
+  "origin": "latín",
+  "traps": [
+   "album",
+   "albúm",
+   "álvum"
+  ]
+ },
+ {
+  "id": "es-3-alegria",
+  "word": "alegría",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sentimiento de felicidad",
+  "sentence": "Sentí mucha alegría al ganar.",
+  "origin": "latín",
+  "traps": [
+   "alegria",
+   "alégria",
+   "allegría"
+  ]
+ },
+ {
+  "id": "es-3-alfabetico",
+  "word": "alfabético",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "ordenado según el abecedario",
+  "sentence": "Pon los nombres en orden alfabético.",
+  "origin": "griego",
+  "traps": [
+   "alfabetico",
+   "alfabetíco",
+   "halfabético"
+  ]
+ },
+ {
+  "id": "es-3-algodon",
+  "word": "algodón",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fibra blanca y suave de una planta",
+  "sentence": "Mi camiseta es de algodón.",
+  "origin": "árabe",
+  "traps": [
+   "algodon",
+   "álgodon",
+   "algudón"
+  ]
+ },
+ {
+  "id": "es-3-altavoz",
+  "word": "altavoz",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "aparato que hace más fuerte el sonido",
+  "sentence": "La música salía del altavoz.",
+  "origin": "español",
+  "traps": [
+   "altaboz",
+   "altávoz",
+   "haltavoz"
+  ]
+ },
+ {
+  "id": "es-3-antiguo",
+  "word": "antiguo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy viejo, de hace mucho tiempo",
+  "sentence": "Visitamos un templo antiguo.",
+  "origin": "latín",
+  "traps": [
+   "antigúo",
+   "antíguo",
+   "antiguó"
+  ]
+ },
+ {
+  "id": "es-3-aproximacion",
+  "word": "aproximación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cálculo que se acerca al valor exacto",
+  "sentence": "Tres es una aproximación del número pi.",
+  "origin": "latín",
+  "traps": [
+   "aproximacion",
+   "aproximazión",
+   "aproximácion"
+  ]
+ },
+ {
+  "id": "es-3-atomico",
+  "word": "atómico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con los átomos",
+  "sentence": "El reloj atómico es muy exacto.",
+  "origin": "griego",
+  "traps": [
+   "atomico",
+   "átomico",
+   "atomicó"
+  ]
+ },
+ {
+  "id": "es-3-azucar",
+  "word": "azúcar",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sustancia dulce que se pone en la comida",
+  "sentence": "No le pongas azúcar a mi té.",
+  "origin": "árabe",
+  "traps": [
+   "azucar",
+   "asúcar",
+   "azúkar"
+  ]
+ },
+ {
+  "id": "es-3-bacalao",
+  "word": "bacalao",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pez del mar del norte que se come salado",
+  "sentence": "Mi abuela cocina bacalao en Navidad.",
+  "origin": "neerlandés",
+  "traps": [
+   "bacaláo",
+   "bakalao",
+   "bacálao"
+  ]
+ },
+ {
+  "id": "es-3-baston",
+  "word": "bastón",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "palo que ayuda a caminar",
+  "sentence": "El abuelo camina con bastón.",
+  "origin": "latín",
+  "traps": [
+   "baston",
+   "vastón",
+   "báston"
+  ]
+ },
+ {
+  "id": "es-3-biblioteca",
+  "word": "biblioteca",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar con muchos libros para leer o prestar",
+  "sentence": "Saqué tres libros de la biblioteca.",
+  "origin": "griego",
+  "traps": [
+   "bibliotica",
+   "bibliotéca",
+   "biblioteka"
+  ]
+ },
+ {
+  "id": "es-3-bisabuelo",
+  "word": "bisabuelo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el padre de tu abuelo o de tu abuela",
+  "sentence": "Mi bisabuelo cumplió noventa años.",
+  "origin": "latín",
+  "traps": [
+   "bizabuelo",
+   "bisabueló",
+   "bissabuelo"
+  ]
+ },
+ {
+  "id": "es-3-brevedad",
+  "word": "brevedad",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "duración corta",
+  "sentence": "Responde con brevedad, por favor.",
+  "origin": "latín",
+  "traps": [
+   "brebedad",
+   "brévedad",
+   "vrevedad"
+  ]
+ },
+ {
+  "id": "es-3-burocracia",
+  "word": "burocracia",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "exceso de trámites y papeles en las oficinas",
+  "sentence": "La burocracia hizo que el permiso tardara meses.",
+  "origin": "francés",
+  "traps": [
+   "burocrasia",
+   "burocracía",
+   "burrocracia"
+  ]
+ },
+ {
+  "id": "es-3-calcetin",
+  "word": "calcetín",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "prenda que cubre el pie dentro del zapato",
+  "sentence": "Perdí un calcetín en la lavadora.",
+  "origin": "latín",
+  "traps": [
+   "calcetin",
+   "calcétin",
+   "kalcetín"
+  ]
+ },
+ {
+  "id": "es-3-campana",
+  "word": "campana",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento de metal que suena al golpearlo",
+  "sentence": "Sonó la campana del recreo.",
+  "origin": "latín",
+  "traps": [
+   "campána",
+   "kampana",
+   "cámpana"
+  ]
+ },
+ {
+  "id": "es-3-carbon",
+  "word": "carbón",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "material negro que se quema para dar calor",
+  "sentence": "Asamos la carne con carbón.",
+  "origin": "latín",
+  "traps": [
+   "carbon",
+   "karbón",
+   "carvón"
+  ]
+ },
+ {
+  "id": "es-3-carnaval",
+  "word": "carnaval",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fiesta con disfraces y desfiles",
+  "sentence": "Me disfracé de pirata para el carnaval.",
+  "origin": "italiano",
+  "traps": [
+   "carnabal",
+   "cárnaval",
+   "carnavál"
+  ]
+ },
+ {
+  "id": "es-3-cincuenta",
+  "word": "cincuenta",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el número 50",
+  "sentence": "Mi papá cumplió cincuenta años.",
+  "origin": "latín",
+  "traps": [
+   "cincuénta",
+   "zincuenta",
+   "cincúenta"
+  ]
+ },
+ {
+  "id": "es-3-compania-n",
+  "word": "compañía",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "empresa, o estar con otras personas",
+  "sentence": "Gracias por tu compañía.",
+  "origin": "latín",
+  "traps": [
+   "compañia",
+   "companía",
+   "compánia"
+  ]
+ },
+ {
+  "id": "es-3-compas",
+  "word": "compás",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento para dibujar círculos, o el ritmo de la música",
+  "sentence": "Usa el compás para dibujar el círculo.",
+  "origin": "latín",
+  "traps": [
+   "compas",
+   "kompás",
+   "cómpas"
+  ]
+ },
+ {
+  "id": "es-3-comunicacion",
+  "word": "comunicación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de compartir información con otros",
+  "sentence": "La comunicación es importante en el equipo.",
+  "origin": "latín",
+  "traps": [
+   "comunicacion",
+   "comunnicación",
+   "comunicasión"
+  ]
+ },
+ {
+  "id": "es-3-concreto",
+  "word": "concreto",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "real y exacto, no imaginario",
+  "sentence": "Dame un ejemplo concreto.",
+  "origin": "latín",
+  "traps": [
+   "concrito",
+   "cóncreto",
+   "koncreto"
+  ]
+ },
+ {
+  "id": "es-3-congestion",
+  "word": "congestión",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acumulación excesiva, como de tráfico o de mocos",
+  "sentence": "Tengo congestión nasal por el resfriado.",
+  "origin": "latín",
+  "traps": [
+   "congestion",
+   "congestíon",
+   "cungestión"
+  ]
+ },
+ {
+  "id": "es-3-cruzada",
+  "word": "cruzada",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "campaña o lucha por una causa",
+  "sentence": "La escuela hizo una cruzada contra la basura.",
+  "origin": "español",
+  "traps": [
+   "cruzáda",
+   "crúzada",
+   "cruzadá"
+  ]
+ },
+ {
+  "id": "es-3-cucaracha",
+  "word": "cucaracha",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "insecto marrón que vive en lugares sucios",
+  "sentence": "Una cucaracha corrió por la cocina.",
+  "origin": "español",
+  "traps": [
+   "cucarácha",
+   "cucarracha",
+   "cucáracha"
+  ]
+ },
+ {
+  "id": "es-3-diabolico",
+  "word": "diabólico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy malo, como el diablo",
+  "sentence": "El villano tenía un plan diabólico.",
+  "origin": "griego",
+  "traps": [
+   "diabolico",
+   "diabolíco",
+   "diavólico"
+  ]
+ },
+ {
+  "id": "es-3-dialectico",
+  "word": "dialéctico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con el arte de discutir y razonar",
+  "sentence": "El debate fue un ejercicio dialéctico.",
+  "origin": "griego",
+  "traps": [
+   "dialectico",
+   "diálectico",
+   "dialecticó"
+  ]
+ },
+ {
+  "id": "es-3-dictador",
+  "word": "dictador",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gobernante que tiene todo el poder sin control",
+  "sentence": "El dictador no permitía elecciones.",
+  "origin": "latín",
+  "traps": [
+   "dictádor",
+   "díctador",
+   "dictadór"
+  ]
+ },
+ {
+  "id": "es-3-dinamico",
+  "word": "dinámico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "lleno de energía y movimiento",
+  "sentence": "Es un equipo muy dinámico.",
+  "origin": "griego",
+  "traps": [
+   "dinamico",
+   "dinámiko",
+   "dinamíco"
+  ]
+ },
+ {
+  "id": "es-3-dinosaurio",
+  "word": "dinosaurio",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "reptil gigante que vivió hace millones de años",
+  "sentence": "Vimos el esqueleto de un dinosaurio.",
+  "origin": "griego",
+  "traps": [
+   "dinozaurio",
+   "dinosaúrio",
+   "dinossaurio"
+  ]
+ },
+ {
+  "id": "es-3-discusion",
+  "word": "discusión",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "conversación en la que se defienden ideas distintas",
+  "sentence": "Tuvimos una discusión sobre el mejor libro.",
+  "origin": "latín",
+  "traps": [
+   "discusion",
+   "discución",
+   "discusíon"
+  ]
+ },
+ {
+  "id": "es-3-ejecutivo",
+  "word": "ejecutivo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que dirige una empresa",
+  "sentence": "Mi tío es un ejecutivo de un banco.",
+  "origin": "latín",
+  "traps": [
+   "ejecutibo",
+   "ejecútivo",
+   "egecutivo"
+  ]
+ },
+ {
+  "id": "es-3-ejemplo",
+  "word": "ejemplo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "caso que sirve para explicar algo",
+  "sentence": "Dame un ejemplo de mamífero.",
+  "origin": "latín",
+  "traps": [
+   "ejempló",
+   "ejimplo",
+   "hejemplo"
+  ]
+ },
+ {
+  "id": "es-3-esencia",
+  "word": "esencia",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lo más importante de algo",
+  "sentence": "La amistad es la esencia del equipo.",
+  "origin": "latín",
+  "traps": [
+   "esencía",
+   "essencia",
+   "ecencia"
+  ]
+ },
+ {
+  "id": "es-3-esfuerzo",
+  "word": "esfuerzo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "uso de mucha fuerza o energía para lograr algo",
+  "sentence": "Con esfuerzo, todo se puede.",
+  "origin": "español",
+  "traps": [
+   "esfuerso",
+   "esfúerzo",
+   "esfuerzó"
+  ]
+ },
+ {
+  "id": "es-3-especialmente",
+  "word": "especialmente",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "de manera especial; sobre todo",
+  "sentence": "Me gustan las frutas, especialmente las fresas.",
+  "origin": "latín",
+  "traps": [
+   "espesialmente",
+   "especialménte",
+   "hespecialmente"
+  ]
+ },
+ {
+  "id": "es-3-espia",
+  "word": "espía",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que observa en secreto para conseguir información",
+  "sentence": "El espía usaba un disfraz.",
+  "origin": "germánico",
+  "traps": [
+   "espia",
+   "éspia",
+   "hespía"
+  ]
+ },
+ {
+  "id": "es-3-estrategia",
+  "word": "estrategia",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "plan para lograr algo",
+  "sentence": "El entrenador tiene una buena estrategia.",
+  "origin": "griego",
+  "traps": [
+   "estrategía",
+   "estratejia",
+   "estratégia"
+  ]
+ },
+ {
+  "id": "es-3-exagerar",
+  "word": "exagerar",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "decir que algo es más de lo que es",
+  "sentence": "No hay que exagerar el problema.",
+  "origin": "latín",
+  "traps": [
+   "exagérar",
+   "esagerar",
+   "hexagerar"
+  ]
+ },
+ {
+  "id": "es-3-extranjero",
+  "word": "extranjero",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona de otro país",
+  "sentence": "Un extranjero nos preguntó la dirección.",
+  "origin": "francés",
+  "traps": [
+   "extranjiro",
+   "extrangero",
+   "extranjéro"
+  ]
+ },
+ {
+  "id": "es-3-flojera",
+  "word": "flojera",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pereza, falta de ganas de hacer algo",
+  "sentence": "Me dio flojera levantarme temprano.",
+  "origin": "latín",
+  "traps": [
+   "flujera",
+   "flogera",
+   "flojéra"
+  ]
+ },
+ {
+  "id": "es-3-fotografo",
+  "word": "fotógrafo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que toma fotos",
+  "sentence": "El fotógrafo nos pidió sonreír.",
+  "origin": "griego",
+  "traps": [
+   "fotografo",
+   "fotográfo",
+   "fótografo"
+  ]
+ },
+ {
+  "id": "es-3-fragil",
+  "word": "frágil",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que se rompe con facilidad",
+  "sentence": "Cuidado, el jarrón es frágil.",
+  "origin": "latín",
+  "traps": [
+   "fragil",
+   "fragíl",
+   "frájil"
+  ]
+ },
+ {
+  "id": "es-3-frecuencia",
+  "word": "frecuencia",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "número de veces que algo pasa",
+  "sentence": "Visito a mis abuelos con frecuencia.",
+  "origin": "latín",
+  "traps": [
+   "frecuenciá",
+   "fricuencia",
+   "frecuensia"
+  ]
+ },
+ {
+  "id": "es-3-galan",
+  "word": "galán",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "hombre atractivo, o actor principal",
+  "sentence": "El galán de la telenovela es muy famoso.",
+  "origin": "francés",
+  "traps": [
+   "galan",
+   "gálan",
+   "ggalán"
+  ]
+ },
+ {
+  "id": "es-3-genero",
+  "word": "género",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tipo o clase de algo",
+  "sentence": "Mi género de música favorito es el pop.",
+  "origin": "latín",
+  "traps": [
+   "genero",
+   "géniro",
+   "generó"
+  ]
+ },
+ {
+  "id": "es-3-gozoso",
+  "word": "gozoso",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "lleno de alegría",
+  "sentence": "Fue un día gozoso para la familia.",
+  "origin": "latín",
+  "traps": [
+   "gozozo",
+   "gozosó",
+   "guzoso"
+  ]
+ },
+ {
+  "id": "es-3-homeopatia",
+  "word": "homeopatía",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "método de tratar enfermedades con dosis muy pequeñas de sustancias",
+  "sentence": "Mi vecina usa la homeopatía para los resfriados.",
+  "origin": "griego",
+  "traps": [
+   "homeopatia",
+   "homeópatia",
+   "homeopatiá"
+  ]
+ },
+ {
+  "id": "es-3-hostelero",
+  "word": "hostelero",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que tiene un hotel o un restaurante",
+  "sentence": "El hostelero nos dio la llave del cuarto.",
+  "origin": "latín",
+  "traps": [
+   "hosteléro",
+   "hostilero",
+   "ostelero"
+  ]
+ },
+ {
+  "id": "es-3-humano",
+  "word": "humano",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con las personas",
+  "sentence": "El cuerpo humano tiene muchos huesos.",
+  "origin": "latín",
+  "traps": [
+   "humanno",
+   "humáno",
+   "umano"
+  ]
+ },
+ {
+  "id": "es-3-huracan",
+  "word": "huracán",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tormenta con vientos muy fuertes que gira",
+  "sentence": "El huracán llegó a la costa.",
+  "origin": "taíno",
+  "traps": [
+   "huracan",
+   "húracan",
+   "hurracán"
+  ]
+ },
+ {
+  "id": "es-3-impaciente",
+  "word": "impaciente",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no puede esperar con calma",
+  "sentence": "Estoy impaciente por abrir mi regalo.",
+  "origin": "latín",
+  "traps": [
+   "himpaciente",
+   "impacíente",
+   "impaziente"
+  ]
+ },
+ {
+  "id": "es-3-indicacion",
+  "word": "indicación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "señal o instrucción que ayuda a hacer algo",
+  "sentence": "Sigue cada indicación del mapa.",
+  "origin": "latín",
+  "traps": [
+   "indicacion",
+   "indicácion",
+   "hindicación"
+  ]
+ },
+ {
+  "id": "es-3-inicio",
+  "word": "inicio",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el comienzo de algo",
+  "sentence": "El inicio de la película fue emocionante.",
+  "origin": "latín",
+  "traps": [
+   "innicio",
+   "inisio",
+   "inicío"
+  ]
+ },
+ {
+  "id": "es-3-innovacion",
+  "word": "innovación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cambio que trae algo nuevo",
+  "sentence": "El teléfono inteligente fue una gran innovación.",
+  "origin": "latín",
+  "traps": [
+   "innovacion",
+   "innóvacion",
+   "innovazión"
+  ]
+ },
+ {
+  "id": "es-3-investigacion",
+  "word": "investigación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "estudio para descubrir algo",
+  "sentence": "La investigación duró dos años.",
+  "origin": "latín",
+  "traps": [
+   "investigacion",
+   "investigasión",
+   "investígacion"
+  ]
+ },
+ {
+  "id": "es-3-izquierdo",
+  "word": "izquierdo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "del lado del corazón",
+  "sentence": "Escribo con el brazo izquierdo.",
+  "origin": "vasco",
+  "traps": [
+   "izquiérdo",
+   "hizquierdo",
+   "izquíerdo"
+  ]
+ },
+ {
+  "id": "es-3-jarabe",
+  "word": "jarabe",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "medicina líquida y dulce",
+  "sentence": "Tomé jarabe para la tos.",
+  "origin": "árabe",
+  "traps": [
+   "jarabé",
+   "jarrabe",
+   "jarábe"
+  ]
+ },
+ {
+  "id": "es-3-jueves",
+  "word": "jueves",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "día de la semana entre el miércoles y el viernes",
+  "sentence": "El jueves tengo clase de música.",
+  "origin": "latín",
+  "traps": [
+   "juebes",
+   "júeves",
+   "juevés"
+  ]
+ },
+ {
+  "id": "es-3-julio",
+  "word": "julio",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el séptimo mes del año",
+  "sentence": "En julio celebramos el Día de la Independencia.",
+  "origin": "latín",
+  "traps": [
+   "julió",
+   "jullio",
+   "julío"
+  ]
+ },
+ {
+  "id": "es-3-libreria",
+  "word": "librería",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tienda donde se venden libros",
+  "sentence": "Compré una novela en la librería.",
+  "origin": "latín",
+  "traps": [
+   "libreria",
+   "líbreria",
+   "libreriá"
+  ]
+ },
+ {
+  "id": "es-3-llegar",
+  "word": "llegar",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "alcanzar un lugar",
+  "sentence": "Vamos a llegar tarde.",
+  "origin": "latín",
+  "traps": [
+   "llegár",
+   "yegar",
+   "llégar"
+  ]
+ },
+ {
+  "id": "es-3-lluvia",
+  "word": "lluvia",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "agua que cae de las nubes",
+  "sentence": "La lluvia mojó la calle.",
+  "origin": "latín",
+  "traps": [
+   "lluvía",
+   "llubia",
+   "llúvia"
+  ]
+ },
+ {
+  "id": "es-3-luego",
+  "word": "luego",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adverbio",
+  "definition": "después",
+  "sentence": "Primero cenamos y luego vemos la tele.",
+  "origin": "latín",
+  "traps": [
+   "luégo",
+   "lúego",
+   "luegó"
+  ]
+ },
+ {
+  "id": "es-3-maquillaje",
+  "word": "maquillaje",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "productos que se ponen en la cara para verse diferente",
+  "sentence": "El actor usó maquillaje de monstruo.",
+  "origin": "francés",
+  "traps": [
+   "maquíllaje",
+   "maquiyaje",
+   "maquillajé"
+  ]
+ },
+ {
+  "id": "es-3-metodo",
+  "word": "método",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "manera ordenada de hacer algo",
+  "sentence": "Tengo un método para estudiar.",
+  "origin": "griego",
+  "traps": [
+   "metodo",
+   "metodó",
+   "metódo"
+  ]
+ },
+ {
+  "id": "es-3-modificacion",
+  "word": "modificación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cambio que se hace a algo",
+  "sentence": "Hicimos una modificación al plan.",
+  "origin": "latín",
+  "traps": [
+   "modificacion",
+   "modifikación",
+   "modifícacion"
+  ]
+ },
+ {
+  "id": "es-3-nostalgico",
+  "word": "nostálgico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que siente tristeza al recordar el pasado",
+  "sentence": "Mi abuelo se pone nostálgico con las fotos viejas.",
+  "origin": "griego",
+  "traps": [
+   "nostalgico",
+   "nostalgíco",
+   "nostálgiko"
+  ]
+ },
+ {
+  "id": "es-3-novisimo",
+  "word": "novísimo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "nuevo por completo",
+  "sentence": "Tiene un teléfono novísimo.",
+  "origin": "latín",
+  "traps": [
+   "novisimo",
+   "novisímo",
+   "novícimo"
+  ]
+ },
+ {
+  "id": "es-3-noneria-n",
+  "word": "ñoñería",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cosa o actitud cursi o demasiado delicada",
+  "sentence": "No me gusta esa ñoñería de película.",
+  "origin": "español",
+  "traps": [
+   "ñoñeria",
+   "ñuñería",
+   "nonéria"
+  ]
+ },
+ {
+  "id": "es-3-opresion",
+  "word": "opresión",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "trato injusto y cruel de un grupo sobre otro",
+  "sentence": "El pueblo luchó contra la opresión.",
+  "origin": "latín",
+  "traps": [
+   "opresion",
+   "opreción",
+   "oprésion"
+  ]
+ },
+ {
+  "id": "es-3-orbita",
+  "word": "órbita",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "camino que sigue un planeta alrededor de otro cuerpo",
+  "sentence": "La Tierra hace su órbita alrededor del Sol.",
+  "origin": "latín",
+  "traps": [
+   "orbita",
+   "orbitá",
+   "orbíta"
+  ]
+ },
+ {
+  "id": "es-3-orgulloso",
+  "word": "orgulloso",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que siente satisfacción por algo bueno",
+  "sentence": "Estoy orgulloso de mi trabajo.",
+  "origin": "catalán",
+  "traps": [
+   "horgulloso",
+   "orgullosó",
+   "orgulluso"
+  ]
+ },
+ {
+  "id": "es-3-parasito",
+  "word": "parásito",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ser vivo que vive de otro y le hace daño",
+  "sentence": "La pulga es un parásito.",
+  "origin": "griego",
+  "traps": [
+   "parasito",
+   "parasíto",
+   "párasito"
+  ]
+ },
+ {
+  "id": "es-3-patologia",
+  "word": "patología",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "enfermedad, o la ciencia que estudia las enfermedades",
+  "sentence": "El doctor estudió la patología del paciente.",
+  "origin": "griego",
+  "traps": [
+   "patologia",
+   "patollogía",
+   "patólogia"
+  ]
+ },
+ {
+  "id": "es-3-patriotico",
+  "word": "patriótico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que muestra amor por su país",
+  "sentence": "Cantamos un himno patriótico.",
+  "origin": "griego",
+  "traps": [
+   "patriotico",
+   "patrioticó",
+   "patriótiko"
+  ]
+ },
+ {
+  "id": "es-3-peregrinaje",
+  "word": "peregrinaje",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "viaje largo a un lugar sagrado",
+  "sentence": "Hicieron un peregrinaje a Santiago.",
+  "origin": "latín",
+  "traps": [
+   "piregrinaje",
+   "peregrinage",
+   "peregrináje"
+  ]
+ },
+ {
+  "id": "es-3-persiana",
+  "word": "persiana",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cortina de láminas que se sube y se baja en una ventana",
+  "sentence": "Baja la persiana para que no entre el sol.",
+  "origin": "francés",
+  "traps": [
+   "persianna",
+   "persíana",
+   "perciana"
+  ]
+ },
+ {
+  "id": "es-3-privilegiado",
+  "word": "privilegiado",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que tiene ventajas especiales",
+  "sentence": "Me siento privilegiado de estar aquí.",
+  "origin": "latín",
+  "traps": [
+   "pribilegiado",
+   "privilegiádo",
+   "privillegiado"
+  ]
+ },
+ {
+  "id": "es-3-proporcion",
+  "word": "proporción",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "relación de tamaño o cantidad entre las partes",
+  "sentence": "El dibujo tiene buena proporción.",
+  "origin": "latín",
+  "traps": [
+   "proporcion",
+   "proporsión",
+   "proporcíon"
+  ]
+ },
+ {
+  "id": "es-3-psicodelico",
+  "word": "psicodélico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de colores y formas muy llamativas y raras",
+  "sentence": "La camiseta tiene un diseño psicodélico.",
+  "origin": "griego",
+  "traps": [
+   "psicodelico",
+   "psicódelico",
+   "pcicodélico"
+  ]
+ },
+ {
+  "id": "es-3-publicacion",
+  "word": "publicación",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "libro, revista o texto que se publica",
+  "sentence": "La revista es una publicación mensual.",
+  "origin": "latín",
+  "traps": [
+   "publicacion",
+   "publikación",
+   "puvlicación"
+  ]
+ },
+ {
+  "id": "es-3-pulsador",
+  "word": "pulsador",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "botón que se aprieta para activar algo",
+  "sentence": "Aprieta el pulsador para cruzar la calle.",
+  "origin": "latín",
+  "traps": [
+   "pulzador",
+   "púlsador",
+   "pulsadór"
+  ]
+ },
+ {
+  "id": "es-3-quinientos",
+  "word": "quinientos",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el número 500",
+  "sentence": "Caminamos quinientos metros hasta el río.",
+  "origin": "latín",
+  "traps": [
+   "quinientós",
+   "quinientus",
+   "quiniéntos"
+  ]
+ },
+ {
+  "id": "es-3-razon",
+  "word": "razón",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "capacidad de pensar, o motivo de algo",
+  "sentence": "Tienes razón.",
+  "origin": "latín",
+  "traps": [
+   "razon",
+   "rázon",
+   "rasón"
+  ]
+ },
+ {
+  "id": "es-3-revulsion",
+  "word": "revulsión",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sensación fuerte de asco o rechazo",
+  "sentence": "Sentí revulsión al ver la comida podrida.",
+  "origin": "latín",
+  "traps": [
+   "revulsion",
+   "révulsion",
+   "rebulsión"
+  ]
+ },
+ {
+  "id": "es-3-rigido",
+  "word": "rígido",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "duro, que no se dobla",
+  "sentence": "El cartón es rígido.",
+  "origin": "latín",
+  "traps": [
+   "rigido",
+   "rigído",
+   "ríjido"
+  ]
+ },
+ {
+  "id": "es-3-riqueza",
+  "word": "riqueza",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "mucho dinero o muchas cosas de valor",
+  "sentence": "El pirata buscaba la riqueza del tesoro.",
+  "origin": "germánico",
+  "traps": [
+   "rikeza",
+   "riquéza",
+   "riquesa"
+  ]
+ },
+ {
+  "id": "es-3-salvaje",
+  "word": "salvaje",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que vive libre en la naturaleza",
+  "sentence": "El tigre es un animal salvaje.",
+  "origin": "latín",
+  "traps": [
+   "salváje",
+   "zalvaje",
+   "sálvaje"
+  ]
+ },
+ {
+  "id": "es-3-samurai",
+  "word": "samurái",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "guerrero del antiguo Japón",
+  "sentence": "El samurái llevaba una espada.",
+  "origin": "japonés",
+  "traps": [
+   "samurai",
+   "sámurai",
+   "samuraí"
+  ]
+ },
+ {
+  "id": "es-3-sandalo",
+  "word": "sándalo",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "árbol de madera muy olorosa",
+  "sentence": "El incienso huele a sándalo.",
+  "origin": "sánscrito",
+  "traps": [
+   "sandalo",
+   "sandaló",
+   "sandálo"
+  ]
+ },
+ {
+  "id": "es-3-sandia",
+  "word": "sandía",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fruta grande, verde por fuera y roja por dentro",
+  "sentence": "Comimos sandía en el picnic.",
+  "origin": "árabe",
+  "traps": [
+   "sandia",
+   "sandiá",
+   "sándia"
+  ]
+ },
+ {
+  "id": "es-3-sintesis",
+  "word": "síntesis",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "resumen de lo más importante",
+  "sentence": "Escribe una síntesis del cuento.",
+  "origin": "griego",
+  "traps": [
+   "sintesis",
+   "sintesís",
+   "síntessis"
+  ]
+ },
+ {
+  "id": "es-3-solido",
+  "word": "sólido",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "firme y duro, no líquido ni gas",
+  "sentence": "El hielo es agua en estado sólido.",
+  "origin": "latín",
+  "traps": [
+   "solido",
+   "solidó",
+   "solído"
+  ]
+ },
+ {
+  "id": "es-3-sorpresa",
+  "word": "sorpresa",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "algo que pasa sin que lo esperes",
+  "sentence": "¡Te tengo una sorpresa!",
+  "origin": "francés",
+  "traps": [
+   "sorpressa",
+   "sorpresá",
+   "surpresa"
+  ]
+ },
+ {
+  "id": "es-3-supersticion",
+  "word": "superstición",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "creencia sin base en la razón, como la mala suerte",
+  "sentence": "Es una superstición que los gatos negros dan mala suerte.",
+  "origin": "latín",
+  "traps": [
+   "supersticion",
+   "supérsticion",
+   "zuperstición"
+  ]
+ },
+ {
+  "id": "es-3-tipico",
+  "word": "típico",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "propio de un lugar o de una persona",
+  "sentence": "Las tortillas son un alimento típico.",
+  "origin": "griego",
+  "traps": [
+   "tipico",
+   "tipicó",
+   "tipíco"
+  ]
+ },
+ {
+  "id": "es-3-tirania",
+  "word": "tiranía",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gobierno de alguien con poder total y cruel",
+  "sentence": "El pueblo se rebeló contra la tiranía.",
+  "origin": "griego",
+  "traps": [
+   "tirania",
+   "tiránia",
+   "tírania"
+  ]
+ },
+ {
+  "id": "es-3-toalla",
+  "word": "toalla",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tela para secarse",
+  "sentence": "Trae una toalla a la piscina.",
+  "origin": "germánico",
+  "traps": [
+   "toallá",
+   "toaya",
+   "toálla"
+  ]
+ },
+ {
+  "id": "es-3-tropezon",
+  "word": "tropezón",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de tropezar al caminar",
+  "sentence": "Di un tropezón en la escalera.",
+  "origin": "español",
+  "traps": [
+   "tropezon",
+   "tropizón",
+   "trópezon"
+  ]
+ },
+ {
+  "id": "es-3-ukelele",
+  "word": "ukelele",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "guitarra pequeña de cuatro cuerdas",
+  "sentence": "Aprendí a tocar el ukelele.",
+  "origin": "hawaiano",
+  "traps": [
+   "ukelelé",
+   "ukilele",
+   "hukelele"
+  ]
+ },
+ {
+  "id": "es-3-uranio",
+  "word": "uranio",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "metal pesado y radiactivo",
+  "sentence": "El uranio se usa en las plantas nucleares.",
+  "origin": "griego",
+  "traps": [
+   "huranio",
+   "uranió",
+   "urannio"
+  ]
+ },
+ {
+  "id": "es-3-valle",
+  "word": "valle",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tierra baja entre montañas",
+  "sentence": "El río cruza el valle.",
+  "origin": "latín",
+  "traps": [
+   "vallé",
+   "balle",
+   "válle"
+  ]
+ },
+ {
+  "id": "es-3-vaquero",
+  "word": "vaquero",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que cuida vacas a caballo",
+  "sentence": "El vaquero llevaba un sombrero grande.",
+  "origin": "español",
+  "traps": [
+   "baquero",
+   "vaqueró",
+   "vakero"
+  ]
+ },
+ {
+  "id": "es-3-venenoso",
+  "word": "venenoso",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que tiene veneno",
+  "sentence": "Ese hongo es venenoso.",
+  "origin": "latín",
+  "traps": [
+   "vinenoso",
+   "venenozo",
+   "venénoso"
+  ]
+ },
+ {
+  "id": "es-3-verguenza",
+  "word": "vergüenza",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sentimiento de pena o timidez",
+  "sentence": "Me dio vergüenza cantar en público.",
+  "origin": "latín",
+  "traps": [
+   "virgüenza",
+   "verguenza",
+   "vergüénza"
+  ]
+ },
+ {
+  "id": "es-3-viaducto",
+  "word": "viaducto",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "puente largo para un camino o tren sobre un valle",
+  "sentence": "El tren pasó por el viaducto.",
+  "origin": "latín",
+  "traps": [
+   "viaductó",
+   "biaducto",
+   "viadúcto"
+  ]
+ },
+ {
+  "id": "es-3-vibora",
+  "word": "víbora",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "serpiente venenosa",
+  "sentence": "La víbora se escondió entre las rocas.",
+  "origin": "latín",
+  "traps": [
+   "vibora",
+   "vibóra",
+   "bíbora"
+  ]
+ },
+ {
+  "id": "es-3-vigilante",
+  "word": "vigilante",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que cuida un lugar",
+  "sentence": "El vigilante cerró la puerta del museo.",
+  "origin": "latín",
+  "traps": [
+   "vigílante",
+   "bigilante",
+   "vigilanté"
+  ]
+ },
+ {
+  "id": "es-3-violin",
+  "word": "violín",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "instrumento de cuerda que se toca con un arco",
+  "sentence": "Practico el violín cada día.",
+  "origin": "italiano",
+  "traps": [
+   "violin",
+   "biolín",
+   "viólin"
+  ]
+ },
+ {
+  "id": "es-3-vivienda",
+  "word": "vivienda",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "casa o lugar donde vive la gente",
+  "sentence": "Construyeron una vivienda nueva.",
+  "origin": "latín",
+  "traps": [
+   "viviendá",
+   "bivienda",
+   "viviénda"
+  ]
+ },
+ {
+  "id": "es-3-volver",
+  "word": "volver",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "regresar a un lugar",
+  "sentence": "Quiero volver a ese parque.",
+  "origin": "latín",
+  "traps": [
+   "vulver",
+   "volvér",
+   "volvir"
+  ]
+ },
+ {
+  "id": "es-3-yoyo",
+  "word": "yoyó",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "juguete que sube y baja por un hilo",
+  "sentence": "Aprendí un truco con el yoyó.",
+  "origin": "inglés",
+  "traps": [
+   "yoyo",
+   "lloyó",
+   "yóyo"
+  ]
+ },
+ {
+  "id": "es-3-zanahoria",
+  "word": "zanahoria",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "raíz anaranjada que se come",
+  "sentence": "El conejo come una zanahoria.",
+  "origin": "árabe",
+  "traps": [
+   "zanahuria",
+   "zanaoria",
+   "zanahoría"
+  ]
+ },
+ {
+  "id": "es-3-zumbido",
+  "word": "zumbido",
+  "lang": "es",
+  "level": 3,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ruido continuo como el de una abeja",
+  "sentence": "Escuché el zumbido de una mosca.",
+  "origin": "español",
+  "traps": [
+   "sumbido",
+   "zúmbido",
+   "zumvido"
+  ]
+ },
+ {
+  "id": "es-4-abandonar",
+  "word": "abandonar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "dejar solo a alguien o algo",
+  "sentence": "Nunca hay que abandonar a una mascota.",
+  "origin": "francés",
+  "traps": [
+   "abandonnar",
+   "abándonar",
+   "habandonar"
+  ]
+ },
+ {
+  "id": "es-4-acariciar",
+  "word": "acariciar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "tocar suavemente con cariño",
+  "sentence": "Me gusta acariciar a mi gato.",
+  "origin": "italiano",
+  "traps": [
+   "acariciár",
+   "akariciar",
+   "acariziar"
+  ]
+ },
+ {
+  "id": "es-4-aclarar",
+  "word": "aclarar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "explicar algo para que se entienda mejor",
+  "sentence": "La maestra va a aclarar la duda.",
+  "origin": "latín",
+  "traps": [
+   "aclarrar",
+   "aclárar",
+   "haclarar"
+  ]
+ },
+ {
+  "id": "es-4-aconsejable",
+  "word": "aconsejable",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que es buena idea hacerlo",
+  "sentence": "Es aconsejable llevar paraguas hoy.",
+  "origin": "latín",
+  "traps": [
+   "aconsejáble",
+   "aconsijable",
+   "aconcejable"
+  ]
+ },
+ {
+  "id": "es-4-agresividad",
+  "word": "agresividad",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tendencia a atacar o a ser violento",
+  "sentence": "El perro mostró agresividad con el cartero.",
+  "origin": "latín",
+  "traps": [
+   "agressividad",
+   "agresibidad",
+   "agresívidad"
+  ]
+ },
+ {
+  "id": "es-4-agudizar",
+  "word": "agudizar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacer algo más agudo o más intenso",
+  "sentence": "Hay que agudizar el oído para escuchar.",
+  "origin": "latín",
+  "traps": [
+   "agúdizar",
+   "agudizár",
+   "hagudizar"
+  ]
+ },
+ {
+  "id": "es-4-albanil-n",
+  "word": "albañil",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que construye con ladrillos y cemento",
+  "sentence": "El albañil levantó la pared.",
+  "origin": "árabe",
+  "traps": [
+   "halbañil",
+   "albáñil",
+   "alvañil"
+  ]
+ },
+ {
+  "id": "es-4-alentar",
+  "word": "alentar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "animar a alguien a seguir",
+  "sentence": "Vamos a alentar a nuestro equipo.",
+  "origin": "latín",
+  "traps": [
+   "alintar",
+   "aléntar",
+   "allentar"
+  ]
+ },
+ {
+  "id": "es-4-amontonado",
+  "word": "amontonado",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "puesto uno encima de otro sin orden",
+  "sentence": "El montón de papel quedó amontonado en la mesa.",
+  "origin": "latín",
+  "traps": [
+   "amontónado",
+   "hamontonado",
+   "amontonadó"
+  ]
+ },
+ {
+  "id": "es-4-anfitrion",
+  "word": "anfitrión",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que recibe invitados en su casa",
+  "sentence": "El anfitrión nos ofreció pastel.",
+  "origin": "griego",
+  "traps": [
+   "anfitrion",
+   "anfítrion",
+   "ánfitrion"
+  ]
+ },
+ {
+  "id": "es-4-banderola",
+  "word": "banderola",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "bandera pequeña",
+  "sentence": "Cada niño llevaba una banderola.",
+  "origin": "italiano",
+  "traps": [
+   "vanderola",
+   "bandérola",
+   "banderolla"
+  ]
+ },
+ {
+  "id": "es-4-barriga",
+  "word": "barriga",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "vientre, panza",
+  "sentence": "Me duele la barriga.",
+  "origin": "español",
+  "traps": [
+   "barríga",
+   "varriga",
+   "bárriga"
+  ]
+ },
+ {
+  "id": "es-4-blanquinegro",
+  "word": "blanquinegro",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "de color blanco y negro",
+  "sentence": "El panda tiene un pelaje blanquinegro.",
+  "origin": "español",
+  "traps": [
+   "blanquinigro",
+   "vlanquinegro",
+   "blanquinégro"
+  ]
+ },
+ {
+  "id": "es-4-bocina",
+  "word": "bocina",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "aparato que hace un sonido fuerte en los carros",
+  "sentence": "El chofer tocó la bocina.",
+  "origin": "latín",
+  "traps": [
+   "bucina",
+   "bosina",
+   "bocína"
+  ]
+ },
+ {
+  "id": "es-4-boquiabierto",
+  "word": "boquiabierto",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "con la boca abierta por la sorpresa",
+  "sentence": "Me quedé boquiabierto con el truco de magia.",
+  "origin": "español",
+  "traps": [
+   "boquiabíerto",
+   "voquiabierto",
+   "boquiabiertó"
+  ]
+ },
+ {
+  "id": "es-4-braceo",
+  "word": "braceo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "movimiento de los brazos al nadar",
+  "sentence": "Su braceo es muy rápido en la piscina.",
+  "origin": "latín",
+  "traps": [
+   "bráceo",
+   "vraceo",
+   "braceó"
+  ]
+ },
+ {
+  "id": "es-4-bullicio",
+  "word": "bullicio",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ruido de mucha gente junta",
+  "sentence": "Había mucho bullicio en el mercado.",
+  "origin": "latín",
+  "traps": [
+   "bullició",
+   "bullizio",
+   "vullicio"
+  ]
+ },
+ {
+  "id": "es-4-burlon",
+  "word": "burlón",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que se ríe de los demás",
+  "sentence": "Mi primo es muy burlón con todos.",
+  "origin": "español",
+  "traps": [
+   "burlon",
+   "búrlon",
+   "vurlón"
+  ]
+ },
+ {
+  "id": "es-4-cabalgar",
+  "word": "cabalgar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "montar a caballo",
+  "sentence": "Aprendí a cabalgar en el rancho.",
+  "origin": "latín",
+  "traps": [
+   "cabálgar",
+   "cavalgar",
+   "cábalgar"
+  ]
+ },
+ {
+  "id": "es-4-campanilla",
+  "word": "campanilla",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "campana pequeña",
+  "sentence": "La campanilla sonó en la puerta.",
+  "origin": "latín",
+  "traps": [
+   "campaniya",
+   "campanílla",
+   "kampanilla"
+  ]
+ },
+ {
+  "id": "es-4-cantico",
+  "word": "cántico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "canto, sobre todo religioso o de grupo",
+  "sentence": "Los aficionados entonaron un cántico.",
+  "origin": "latín",
+  "traps": [
+   "cantico",
+   "cántiko",
+   "canticó"
+  ]
+ },
+ {
+  "id": "es-4-cartucho",
+  "word": "cartucho",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tubo con tinta o pólvora que se pone en una máquina",
+  "sentence": "La impresora necesita un cartucho nuevo.",
+  "origin": "italiano",
+  "traps": [
+   "kartucho",
+   "cartúcho",
+   "cártucho"
+  ]
+ },
+ {
+  "id": "es-4-catedra",
+  "word": "cátedra",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "puesto de un profesor en una universidad",
+  "sentence": "La profesora tiene una cátedra de historia.",
+  "origin": "griego",
+  "traps": [
+   "catedra",
+   "cátidra",
+   "catedrá"
+  ]
+ },
+ {
+  "id": "es-4-ceniza",
+  "word": "ceniza",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "polvo gris que queda después de quemar algo",
+  "sentence": "El volcán cubrió el pueblo de ceniza.",
+  "origin": "latín",
+  "traps": [
+   "ceníza",
+   "cenniza",
+   "seniza"
+  ]
+ },
+ {
+  "id": "es-4-ceno-n",
+  "word": "ceño",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gesto de enojo al arrugar la frente",
+  "sentence": "Puso el ceño fruncido cuando perdió.",
+  "origin": "latín",
+  "traps": [
+   "ciño",
+   "ceno",
+   "ceñó"
+  ]
+ },
+ {
+  "id": "es-4-cloaca",
+  "word": "cloaca",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tubería por donde van las aguas sucias",
+  "sentence": "Las ratas viven en la cloaca.",
+  "origin": "latín",
+  "traps": [
+   "cloaka",
+   "cloáca",
+   "clóaca"
+  ]
+ },
+ {
+  "id": "es-4-compaginar",
+  "word": "compaginar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacer que dos cosas funcionen juntas",
+  "sentence": "Es difícil compaginar el deporte y los estudios.",
+  "origin": "latín",
+  "traps": [
+   "kompaginar",
+   "compaginár",
+   "cumpaginar"
+  ]
+ },
+ {
+  "id": "es-4-cordillera",
+  "word": "cordillera",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cadena de montañas",
+  "sentence": "Los Andes son una cordillera muy larga.",
+  "origin": "latín",
+  "traps": [
+   "kordillera",
+   "cordillerá",
+   "curdillera"
+  ]
+ },
+ {
+  "id": "es-4-desafinado",
+  "word": "desafinado",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que suena mal porque no está en el tono correcto",
+  "sentence": "El piano está desafinado.",
+  "origin": "español",
+  "traps": [
+   "dessafinado",
+   "desafinadó",
+   "disafinado"
+  ]
+ },
+ {
+  "id": "es-4-desajuste",
+  "word": "desajuste",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "falta de ajuste u orden",
+  "sentence": "Hubo un desajuste en el horario.",
+  "origin": "español",
+  "traps": [
+   "desájuste",
+   "dezajuste",
+   "desajusté"
+  ]
+ },
+ {
+  "id": "es-4-desempleo",
+  "word": "desempleo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "falta de trabajo",
+  "sentence": "El desempleo bajó este año.",
+  "origin": "español",
+  "traps": [
+   "disempleo",
+   "decempleo",
+   "desempléo"
+  ]
+ },
+ {
+  "id": "es-4-despechado",
+  "word": "despechado",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "enojado y triste por un desengaño",
+  "sentence": "Se fue despechado después de la discusión.",
+  "origin": "latín",
+  "traps": [
+   "despechádo",
+   "despéchado",
+   "despechadó"
+  ]
+ },
+ {
+  "id": "es-4-diminuto",
+  "word": "diminuto",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy pequeño",
+  "sentence": "Vimos un insecto diminuto en la hoja.",
+  "origin": "latín",
+  "traps": [
+   "diminutó",
+   "diminnuto",
+   "diminúto"
+  ]
+ },
+ {
+  "id": "es-4-dulzura",
+  "word": "dulzura",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cualidad de ser dulce o tierno",
+  "sentence": "Habla con dulzura a los bebés.",
+  "origin": "latín",
+  "traps": [
+   "dulzurra",
+   "dulzúra",
+   "dulsura"
+  ]
+ },
+ {
+  "id": "es-4-duracion",
+  "word": "duración",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tiempo que dura algo",
+  "sentence": "La duración de la película es de dos horas.",
+  "origin": "latín",
+  "traps": [
+   "duracion",
+   "duracíon",
+   "durración"
+  ]
+ },
+ {
+  "id": "es-4-elastico",
+  "word": "elástico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que se estira y vuelve a su forma",
+  "sentence": "El cordón es elástico.",
+  "origin": "griego",
+  "traps": [
+   "elastico",
+   "elasticó",
+   "elástiko"
+  ]
+ },
+ {
+  "id": "es-4-emigrante",
+  "word": "emigrante",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que se va de su país para vivir en otro",
+  "sentence": "Mi bisabuelo fue un emigrante italiano.",
+  "origin": "latín",
+  "traps": [
+   "emigranté",
+   "hemigrante",
+   "emigránte"
+  ]
+ },
+ {
+  "id": "es-4-empujada",
+  "word": "empujada",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de empujar",
+  "sentence": "Le di una empujada a la puerta.",
+  "origin": "latín",
+  "traps": [
+   "empújada",
+   "empujadá",
+   "enpujada"
+  ]
+ },
+ {
+  "id": "es-4-encrucijada",
+  "word": "encrucijada",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar donde se cruzan caminos, o una decisión difícil",
+  "sentence": "Llegamos a una encrucijada en el bosque.",
+  "origin": "latín",
+  "traps": [
+   "encrucíjada",
+   "encrusijada",
+   "encrucijadá"
+  ]
+ },
+ {
+  "id": "es-4-enriquecer",
+  "word": "enriquecer",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacer más rico o mejor",
+  "sentence": "Leer puede enriquecer tu vocabulario.",
+  "origin": "germánico",
+  "traps": [
+   "enriquecér",
+   "enriquecir",
+   "enriquezer"
+  ]
+ },
+ {
+  "id": "es-4-esqueleto",
+  "word": "esqueleto",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "conjunto de huesos del cuerpo",
+  "sentence": "El esqueleto humano tiene doscientos seis huesos.",
+  "origin": "griego",
+  "traps": [
+   "esquelito",
+   "hesqueleto",
+   "esqueléto"
+  ]
+ },
+ {
+  "id": "es-4-exigente",
+  "word": "exigente",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que pide mucho de los demás",
+  "sentence": "El entrenador es muy exigente.",
+  "origin": "latín",
+  "traps": [
+   "exigenté",
+   "exiginte",
+   "hexigente"
+  ]
+ },
+ {
+  "id": "es-4-fastidiar",
+  "word": "fastidiar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "molestar",
+  "sentence": "Deja de fastidiar a tu hermana.",
+  "origin": "latín",
+  "traps": [
+   "fastídiar",
+   "fastidiár",
+   "fastidíar"
+  ]
+ },
+ {
+  "id": "es-4-fichar",
+  "word": "fichar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "contratar a un jugador, o registrar la entrada al trabajo",
+  "sentence": "El equipo quiere fichar a un nuevo portero.",
+  "origin": "francés",
+  "traps": [
+   "fichár",
+   "fíchar",
+   "ffichar"
+  ]
+ },
+ {
+  "id": "es-4-flaquear",
+  "word": "flaquear",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "perder fuerza o ánimo",
+  "sentence": "No vamos a flaquear en el último minuto.",
+  "origin": "latín",
+  "traps": [
+   "flakear",
+   "flaquéar",
+   "flaqúear"
+  ]
+ },
+ {
+  "id": "es-4-flujo",
+  "word": "flujo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "movimiento continuo de un líquido o de cosas",
+  "sentence": "El flujo del río es muy fuerte.",
+  "origin": "latín",
+  "traps": [
+   "flujó",
+   "flújo",
+   "fflujo"
+  ]
+ },
+ {
+  "id": "es-4-folletin",
+  "word": "folletín",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "historia publicada por partes, o una telenovela",
+  "sentence": "Mi abuela lee un folletín en el periódico.",
+  "origin": "italiano",
+  "traps": [
+   "folletin",
+   "fólletin",
+   "foyetín"
+  ]
+ },
+ {
+  "id": "es-4-frescor",
+  "word": "frescor",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "frío agradable",
+  "sentence": "Sentimos el frescor de la mañana.",
+  "origin": "germánico",
+  "traps": [
+   "fréscor",
+   "freskor",
+   "frescur"
+  ]
+ },
+ {
+  "id": "es-4-frigorifico",
+  "word": "frigorífico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "refrigerador, nevera",
+  "sentence": "Guarda la leche en el frigorífico.",
+  "origin": "latín",
+  "traps": [
+   "frigorifico",
+   "frigorificó",
+   "frigurífico"
+  ]
+ },
+ {
+  "id": "es-4-globalizacion",
+  "word": "globalización",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "proceso en que los países se conectan más entre sí",
+  "sentence": "La globalización une a los mercados del mundo.",
+  "origin": "latín",
+  "traps": [
+   "globalizacion",
+   "globalizazión",
+   "globalizacíon"
+  ]
+ },
+ {
+  "id": "es-4-grieta",
+  "word": "grieta",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "abertura larga y estrecha en una superficie",
+  "sentence": "Hay una grieta en la pared.",
+  "origin": "latín",
+  "traps": [
+   "grietá",
+   "griéta",
+   "gríeta"
+  ]
+ },
+ {
+  "id": "es-4-grunido-n",
+  "word": "gruñido",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sonido ronco de un animal enojado",
+  "sentence": "El perro soltó un gruñido.",
+  "origin": "latín",
+  "traps": [
+   "gruñidó",
+   "grunido",
+   "gruñído"
+  ]
+ },
+ {
+  "id": "es-4-guarida",
+  "word": "guarida",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar donde se esconden los animales",
+  "sentence": "El oso volvió a su guarida.",
+  "origin": "germánico",
+  "traps": [
+   "guárida",
+   "guaridá",
+   "guarrida"
+  ]
+ },
+ {
+  "id": "es-4-guerrero",
+  "word": "guerrero",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que lucha en una guerra",
+  "sentence": "El guerrero llevaba un escudo.",
+  "origin": "germánico",
+  "traps": [
+   "güerrero",
+   "guérrero",
+   "guerrerro"
+  ]
+ },
+ {
+  "id": "es-4-guino-n",
+  "word": "guiño",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de cerrar un ojo como señal",
+  "sentence": "Me hizo un guiño para que guardara el secreto.",
+  "origin": "germánico",
+  "traps": [
+   "gúiño",
+   "guiñó",
+   "guino"
+  ]
+ },
+ {
+  "id": "es-4-halito",
+  "word": "hálito",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "aliento, aire que sale de la boca",
+  "sentence": "El frío hacía visible su hálito.",
+  "origin": "latín",
+  "traps": [
+   "halito",
+   "álito",
+   "halitó"
+  ]
+ },
+ {
+  "id": "es-4-hazana-n",
+  "word": "hazaña",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción valiente e importante",
+  "sentence": "Escalar la montaña fue una hazaña.",
+  "origin": "árabe",
+  "traps": [
+   "hasaña",
+   "házaña",
+   "hazana"
+  ]
+ },
+ {
+  "id": "es-4-herencia",
+  "word": "herencia",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lo que se recibe de alguien que murió, o lo que se hereda de los padres",
+  "sentence": "Los ojos azules son una herencia de mi madre.",
+  "origin": "latín",
+  "traps": [
+   "heréncia",
+   "erencia",
+   "herenciá"
+  ]
+ },
+ {
+  "id": "es-4-hermetico",
+  "word": "hermético",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "cerrado de forma que no entra el aire",
+  "sentence": "Guarda la comida en un frasco hermético.",
+  "origin": "griego",
+  "traps": [
+   "hermetico",
+   "hermetíco",
+   "hermétiko"
+  ]
+ },
+ {
+  "id": "es-4-hipocrita",
+  "word": "hipócrita",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que finge sentimientos o ideas que no tiene",
+  "sentence": "No seas hipócrita y dime la verdad.",
+  "origin": "griego",
+  "traps": [
+   "hipocrita",
+   "ipócrita",
+   "hipocríta"
+  ]
+ },
+ {
+  "id": "es-4-hormiguero",
+  "word": "hormiguero",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "lugar donde viven las hormigas",
+  "sentence": "Encontramos un hormiguero en el jardín.",
+  "origin": "latín",
+  "traps": [
+   "hormigúero",
+   "hormiguerro",
+   "hormigueró"
+  ]
+ },
+ {
+  "id": "es-4-hoyo",
+  "word": "hoyo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "agujero en la tierra",
+  "sentence": "El perro hizo un hoyo en el patio.",
+  "origin": "latín",
+  "traps": [
+   "hoyó",
+   "oyo",
+   "hóyo"
+  ]
+ },
+ {
+  "id": "es-4-igualdad",
+  "word": "igualdad",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "trato igual para todas las personas",
+  "sentence": "Todos merecen igualdad de derechos.",
+  "origin": "latín",
+  "traps": [
+   "igúaldad",
+   "igualdád",
+   "higualdad"
+  ]
+ },
+ {
+  "id": "es-4-imponer",
+  "word": "imponer",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "obligar a aceptar algo",
+  "sentence": "El árbitro tuvo que imponer orden.",
+  "origin": "latín",
+  "traps": [
+   "imponir",
+   "himponer",
+   "ímponer"
+  ]
+ },
+ {
+  "id": "es-4-impresionante",
+  "word": "impresionante",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que causa mucha admiración",
+  "sentence": "La vista desde la montaña es impresionante.",
+  "origin": "latín",
+  "traps": [
+   "impressionante",
+   "impresionanté",
+   "imprecionante"
+  ]
+ },
+ {
+  "id": "es-4-impunidad",
+  "word": "impunidad",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "falta de castigo para quien hizo algo malo",
+  "sentence": "El juez dijo que no habría impunidad.",
+  "origin": "latín",
+  "traps": [
+   "inpunidad",
+   "impúnidad",
+   "himpunidad"
+  ]
+ },
+ {
+  "id": "es-4-incrementar",
+  "word": "incrementar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "aumentar",
+  "sentence": "Vamos a incrementar las horas de estudio.",
+  "origin": "latín",
+  "traps": [
+   "increméntar",
+   "hincrementar",
+   "incrémentar"
+  ]
+ },
+ {
+  "id": "es-4-invulnerable",
+  "word": "invulnerable",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no puede ser herido",
+  "sentence": "El superhéroe parecía invulnerable.",
+  "origin": "latín",
+  "traps": [
+   "inbulnerable",
+   "invulnérable",
+   "invulnerrable"
+  ]
+ },
+ {
+  "id": "es-4-irreal",
+  "word": "irreal",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no es real",
+  "sentence": "El sueño parecía irreal.",
+  "origin": "latín",
+  "traps": [
+   "írreal",
+   "irreál",
+   "ireal"
+  ]
+ },
+ {
+  "id": "es-4-jaula",
+  "word": "jaula",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "caja con barras para encerrar animales",
+  "sentence": "El pájaro canta en su jaula.",
+  "origin": "latín",
+  "traps": [
+   "jáula",
+   "jaulá",
+   "jaulla"
+  ]
+ },
+ {
+  "id": "es-4-jefatura",
+  "word": "jefatura",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "oficina o cargo del jefe",
+  "sentence": "Llevaron el informe a la jefatura de policía.",
+  "origin": "francés",
+  "traps": [
+   "jefatúra",
+   "jefaturra",
+   "jefátura"
+  ]
+ },
+ {
+  "id": "es-4-jerarca",
+  "word": "jerarca",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona con un puesto alto de poder",
+  "sentence": "El jerarca de la empresa habló en la reunión.",
+  "origin": "griego",
+  "traps": [
+   "jerarka",
+   "jérarca",
+   "jerrarca"
+  ]
+ },
+ {
+  "id": "es-4-jornalero",
+  "word": "jornalero",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que trabaja y cobra por día",
+  "sentence": "El jornalero recogió fresas en el campo.",
+  "origin": "provenzal",
+  "traps": [
+   "jornalerro",
+   "jornaléro",
+   "jornaliro"
+  ]
+ },
+ {
+  "id": "es-4-judio",
+  "word": "judío",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "del pueblo hebreo o de la religión judía",
+  "sentence": "Mi vecino judío celebra Janucá.",
+  "origin": "hebreo",
+  "traps": [
+   "judio",
+   "judió",
+   "júdio"
+  ]
+ },
+ {
+  "id": "es-4-juez",
+  "word": "juez",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que decide en un juicio",
+  "sentence": "El juez escuchó a los testigos.",
+  "origin": "latín",
+  "traps": [
+   "júez",
+   "jues",
+   "juéz"
+  ]
+ },
+ {
+  "id": "es-4-junta",
+  "word": "junta",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "reunión de personas para tomar decisiones",
+  "sentence": "Los padres tienen una junta en la escuela.",
+  "origin": "latín",
+  "traps": [
+   "júnta",
+   "juntá",
+   "jonta"
+  ]
+ },
+ {
+  "id": "es-4-juridico",
+  "word": "jurídico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con las leyes",
+  "sentence": "Pidieron un consejo jurídico.",
+  "origin": "latín",
+  "traps": [
+   "juridico",
+   "juridicó",
+   "jurídiko"
+  ]
+ },
+ {
+  "id": "es-4-juzgar",
+  "word": "juzgar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "decidir si alguien es culpable, o dar una opinión",
+  "sentence": "No debes juzgar a nadie por su ropa.",
+  "origin": "latín",
+  "traps": [
+   "jusgar",
+   "juzgár",
+   "júzgar"
+  ]
+ },
+ {
+  "id": "es-4-kilovatio",
+  "word": "kilovatio",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "unidad de energía igual a mil vatios",
+  "sentence": "Pagamos por cada kilovatio que usamos.",
+  "origin": "griego e inglés",
+  "traps": [
+   "killovatio",
+   "kilovátio",
+   "quilovatio"
+  ]
+ },
+ {
+  "id": "es-4-kiosco",
+  "word": "kiosco",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "puesto pequeño en la calle donde se venden cosas",
+  "sentence": "Compré el periódico en el kiosco.",
+  "origin": "turco",
+  "traps": [
+   "quiosco",
+   "kíosco",
+   "kioscó"
+  ]
+ },
+ {
+  "id": "es-4-lastima",
+  "word": "lástima",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sentimiento de pena por algo malo",
+  "sentence": "Qué lástima que llueva hoy.",
+  "origin": "latín",
+  "traps": [
+   "lastima",
+   "lastíma",
+   "lastimá"
+  ]
+ },
+ {
+  "id": "es-4-lastimarse",
+  "word": "lastimarse",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "hacerse daño",
+  "sentence": "Es fácil lastimarse en el patio si corres.",
+  "origin": "latín",
+  "traps": [
+   "lastímarse",
+   "lastimarsé",
+   "lastimarce"
+  ]
+ },
+ {
+  "id": "es-4-lavandero",
+  "word": "lavandero",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que lava ropa como trabajo",
+  "sentence": "El lavandero dobló las sábanas.",
+  "origin": "latín",
+  "traps": [
+   "lavanderó",
+   "lavandiro",
+   "lavandéro"
+  ]
+ },
+ {
+  "id": "es-4-lena-n",
+  "word": "leña",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pedazos de madera para hacer fuego",
+  "sentence": "Pon más leña en la chimenea.",
+  "origin": "latín",
+  "traps": [
+   "lena",
+   "léña",
+   "liña"
+  ]
+ },
+ {
+  "id": "es-4-linaje",
+  "word": "linaje",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "línea de antepasados de una familia",
+  "sentence": "El rey era de un linaje antiguo.",
+  "origin": "francés",
+  "traps": [
+   "linage",
+   "línaje",
+   "linajé"
+  ]
+ },
+ {
+  "id": "es-4-llamamiento",
+  "word": "llamamiento",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "petición pública para que la gente haga algo",
+  "sentence": "El alcalde hizo un llamamiento a ayudar.",
+  "origin": "latín",
+  "traps": [
+   "llamamiénto",
+   "llamamíento",
+   "llamamientó"
+  ]
+ },
+ {
+  "id": "es-4-llano",
+  "word": "llano",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "plano, sin subidas ni bajadas",
+  "sentence": "El terreno es llano.",
+  "origin": "latín",
+  "traps": [
+   "llanno",
+   "llanó",
+   "yano"
+  ]
+ },
+ {
+  "id": "es-4-lloroso",
+  "word": "lloroso",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que tiene los ojos con lágrimas",
+  "sentence": "El niño estaba lloroso.",
+  "origin": "latín",
+  "traps": [
+   "llorosso",
+   "yoroso",
+   "llóroso"
+  ]
+ },
+ {
+  "id": "es-4-longitud",
+  "word": "longitud",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cuánto mide algo de largo",
+  "sentence": "Mide la longitud de la mesa.",
+  "origin": "latín",
+  "traps": [
+   "longitúd",
+   "lungitud",
+   "longítud"
+  ]
+ },
+ {
+  "id": "es-4-macabro",
+  "word": "macabro",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con la muerte de una forma que da miedo",
+  "sentence": "La película tenía un final macabro.",
+  "origin": "francés",
+  "traps": [
+   "makabro",
+   "macábro",
+   "macavro"
+  ]
+ },
+ {
+  "id": "es-4-mandato",
+  "word": "mandato",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "orden, o tiempo que dura un gobierno",
+  "sentence": "El mandato del presidente dura cuatro años.",
+  "origin": "latín",
+  "traps": [
+   "mandató",
+   "mandáto",
+   "mándato"
+  ]
+ },
+ {
+  "id": "es-4-mandil",
+  "word": "mandil",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "delantal para proteger la ropa",
+  "sentence": "El cocinero se puso un mandil.",
+  "origin": "árabe",
+  "traps": [
+   "mandíl",
+   "mándil",
+   "mmandil"
+  ]
+ },
+ {
+  "id": "es-4-matanza",
+  "word": "matanza",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "muerte de muchos seres vivos",
+  "sentence": "La película mostraba la matanza de la batalla.",
+  "origin": "latín",
+  "traps": [
+   "matánza",
+   "mátanza",
+   "matanzá"
+  ]
+ },
+ {
+  "id": "es-4-mayoritario",
+  "word": "mayoritario",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que es de la mayoría",
+  "sentence": "El grupo mayoritario votó que sí.",
+  "origin": "latín",
+  "traps": [
+   "malloritario",
+   "mayoritarió",
+   "mayuritario"
+  ]
+ },
+ {
+  "id": "es-4-melancolico",
+  "word": "melancólico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "triste de manera tranquila y profunda",
+  "sentence": "La canción tiene un tono melancólico.",
+  "origin": "griego",
+  "traps": [
+   "melancolico",
+   "melancolíco",
+   "mellancólico"
+  ]
+ },
+ {
+  "id": "es-4-mestizaje",
+  "word": "mestizaje",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "mezcla de culturas o de pueblos",
+  "sentence": "México es fruto del mestizaje.",
+  "origin": "latín",
+  "traps": [
+   "mestizáje",
+   "mestizage",
+   "mestízaje"
+  ]
+ },
+ {
+  "id": "es-4-milagro",
+  "word": "milagro",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "hecho extraordinario que no se puede explicar",
+  "sentence": "Fue un milagro que nadie se lastimara.",
+  "origin": "latín",
+  "traps": [
+   "milagró",
+   "millagro",
+   "milágro"
+  ]
+ },
+ {
+  "id": "es-4-monarquia",
+  "word": "monarquía",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "gobierno de un rey o una reina",
+  "sentence": "España es una monarquía.",
+  "origin": "griego",
+  "traps": [
+   "monarquia",
+   "monarqúia",
+   "monnarquía"
+  ]
+ },
+ {
+  "id": "es-4-musulman",
+  "word": "musulmán",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que sigue la religión del islam",
+  "sentence": "Mi amigo musulmán celebra el Ramadán.",
+  "origin": "árabe",
+  "traps": [
+   "musulman",
+   "músulman",
+   "mussulmán"
+  ]
+ },
+ {
+  "id": "es-4-naturalizar",
+  "word": "naturalizar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "dar a un extranjero la ciudadanía de un país",
+  "sentence": "Mi tía se pudo naturalizar este año.",
+  "origin": "latín",
+  "traps": [
+   "naturálizar",
+   "naturalisar",
+   "naturalizár"
+  ]
+ },
+ {
+  "id": "es-4-navegante",
+  "word": "navegante",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que viaja por el mar",
+  "sentence": "El navegante usó las estrellas para guiarse.",
+  "origin": "latín",
+  "traps": [
+   "navigante",
+   "navegánte",
+   "nabegante"
+  ]
+ },
+ {
+  "id": "es-4-nefasto",
+  "word": "nefasto",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "muy malo, que trae desgracia",
+  "sentence": "Fue un día nefasto para el equipo.",
+  "origin": "latín",
+  "traps": [
+   "nefastó",
+   "nifasto",
+   "nefásto"
+  ]
+ },
+ {
+  "id": "es-4-nombramiento",
+  "word": "nombramiento",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "acción de elegir a alguien para un cargo",
+  "sentence": "Celebramos el nombramiento de la nueva directora.",
+  "origin": "latín",
+  "traps": [
+   "nonbramiento",
+   "nombramíento",
+   "nomvramiento"
+  ]
+ },
+ {
+  "id": "es-4-noria",
+  "word": "noria",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "rueda gigante de feria, o máquina para sacar agua",
+  "sentence": "Subimos a la noria en la feria.",
+  "origin": "árabe",
+  "traps": [
+   "nória",
+   "noriá",
+   "nuria"
+  ]
+ },
+ {
+  "id": "es-4-nostalgia",
+  "word": "nostalgia",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "tristeza al recordar el pasado",
+  "sentence": "Siento nostalgia de mi antigua escuela.",
+  "origin": "griego",
+  "traps": [
+   "nostalgiá",
+   "nustalgia",
+   "nostalgía"
+  ]
+ },
+ {
+  "id": "es-4-name-n",
+  "word": "ñame",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "raíz comestible parecida a la batata",
+  "sentence": "Mi abuela cocinó ñame con mantequilla.",
+  "origin": "lengua africana",
+  "traps": [
+   "ñamé",
+   "ñáme",
+   "name"
+  ]
+ },
+ {
+  "id": "es-4-nandu-n",
+  "word": "ñandú",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "ave grande de Sudamérica que no vuela",
+  "sentence": "El ñandú corre muy rápido.",
+  "origin": "guaraní",
+  "traps": [
+   "ñandu",
+   "nándu",
+   "nandú"
+  ]
+ },
+ {
+  "id": "es-4-nono-n",
+  "word": "ñoño",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "demasiado delicado o cursi",
+  "sentence": "No seas tan ñoño.",
+  "origin": "español",
+  "traps": [
+   "ñuño",
+   "ñoñó",
+   "noño"
+  ]
+ },
+ {
+  "id": "es-4-obstaculo",
+  "word": "obstáculo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "algo que impide pasar o avanzar",
+  "sentence": "El caballo saltó el obstáculo.",
+  "origin": "latín",
+  "traps": [
+   "obstaculo",
+   "obstacúlo",
+   "obstákulo"
+  ]
+ },
+ {
+  "id": "es-4-ocurrencia",
+  "word": "ocurrencia",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "idea graciosa o inesperada",
+  "sentence": "Tuvo la ocurrencia de disfrazarse de dinosaurio.",
+  "origin": "latín",
+  "traps": [
+   "ocurrensia",
+   "ocurrincia",
+   "hocurrencia"
+  ]
+ },
+ {
+  "id": "es-4-ofrenda",
+  "word": "ofrenda",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "regalo que se da en honor a alguien",
+  "sentence": "Pusimos una ofrenda en el altar del Día de Muertos.",
+  "origin": "latín",
+  "traps": [
+   "ofrénda",
+   "hofrenda",
+   "ófrenda"
+  ]
+ },
+ {
+  "id": "es-4-ojear",
+  "word": "ojear",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "mirar algo rápido",
+  "sentence": "Voy a ojear el periódico.",
+  "origin": "latín",
+  "traps": [
+   "ojeár",
+   "ogear",
+   "ojéar"
+  ]
+ },
+ {
+  "id": "es-4-oprimido",
+  "word": "oprimido",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "tratado con injusticia y crueldad",
+  "sentence": "El pueblo oprimido pidió libertad.",
+  "origin": "latín",
+  "traps": [
+   "oprimidó",
+   "hoprimido",
+   "oprimído"
+  ]
+ },
+ {
+  "id": "es-4-orgulloso",
+  "word": "orgulloso",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que siente satisfacción por algo bueno",
+  "sentence": "Mi papá está orgulloso de mí.",
+  "origin": "catalán",
+  "traps": [
+   "horgulloso",
+   "orgullosó",
+   "orgulluso"
+  ]
+ },
+ {
+  "id": "es-4-ortografico",
+  "word": "ortográfico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "relacionado con la manera correcta de escribir las palabras",
+  "sentence": "Tuve un error ortográfico en el examen.",
+  "origin": "griego",
+  "traps": [
+   "ortografico",
+   "ortógrafico",
+   "hortográfico"
+  ]
+ },
+ {
+  "id": "es-4-pampa",
+  "word": "pampa",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "llanura grande sin árboles en Sudamérica",
+  "sentence": "Los gauchos viven en la pampa.",
+  "origin": "quechua",
+  "traps": [
+   "panpa",
+   "pampá",
+   "pámpa"
+  ]
+ },
+ {
+  "id": "es-4-pancarta",
+  "word": "pancarta",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cartel grande con un mensaje",
+  "sentence": "Llevamos una pancarta al partido.",
+  "origin": "francés",
+  "traps": [
+   "pancartá",
+   "pankarta",
+   "pancárta"
+  ]
+ },
+ {
+  "id": "es-4-pantorrilla",
+  "word": "pantorrilla",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de atrás de la pierna, debajo de la rodilla",
+  "sentence": "Me dio un calambre en la pantorrilla.",
+  "origin": "español",
+  "traps": [
+   "pantórrilla",
+   "pantorriya",
+   "pantorrillá"
+  ]
+ },
+ {
+  "id": "es-4-patriotico",
+  "word": "patriótico",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que muestra amor por su país",
+  "sentence": "Fue un desfile patriótico.",
+  "origin": "griego",
+  "traps": [
+   "patriotico",
+   "patrioticó",
+   "patriótiko"
+  ]
+ },
+ {
+  "id": "es-4-piramide",
+  "word": "pirámide",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "construcción con base cuadrada y lados en triángulo",
+  "sentence": "Subimos a la pirámide del Sol.",
+  "origin": "griego",
+  "traps": [
+   "piramide",
+   "píramide",
+   "piramidé"
+  ]
+ },
+ {
+  "id": "es-4-politeista",
+  "word": "politeísta",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que cree en muchos dioses",
+  "sentence": "Los griegos tenían una religión politeísta.",
+  "origin": "griego",
+  "traps": [
+   "politeista",
+   "políteista",
+   "polliteísta"
+  ]
+ },
+ {
+  "id": "es-4-propulsion",
+  "word": "propulsión",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "fuerza que empuja algo hacia adelante",
+  "sentence": "El cohete usa propulsión a chorro.",
+  "origin": "latín",
+  "traps": [
+   "propulsion",
+   "propúlsion",
+   "propulción"
+  ]
+ },
+ {
+  "id": "es-4-quejido",
+  "word": "quejido",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sonido de dolor o pena",
+  "sentence": "Escuché un quejido en el cuarto.",
+  "origin": "latín",
+  "traps": [
+   "quegido",
+   "quéjido",
+   "quejidó"
+  ]
+ },
+ {
+  "id": "es-4-quemarse",
+  "word": "quemarse",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "sufrir daño por el fuego o el calor",
+  "sentence": "Es fácil quemarse con la estufa caliente.",
+  "origin": "latín",
+  "traps": [
+   "quémarse",
+   "quemarsé",
+   "kemarse"
+  ]
+ },
+ {
+  "id": "es-4-recesion",
+  "word": "recesión",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "época en que la economía baja",
+  "sentence": "El país pasó por una recesión.",
+  "origin": "latín",
+  "traps": [
+   "recesion",
+   "resesión",
+   "récesion"
+  ]
+ },
+ {
+  "id": "es-4-rechazado",
+  "word": "rechazado",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que no fue aceptado",
+  "sentence": "Su plan fue rechazado.",
+  "origin": "francés",
+  "traps": [
+   "rechazádo",
+   "rechasado",
+   "recházado"
+  ]
+ },
+ {
+  "id": "es-4-regimen",
+  "word": "régimen",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "sistema de gobierno, o una dieta",
+  "sentence": "El doctor le puso un régimen sin azúcar.",
+  "origin": "latín",
+  "traps": [
+   "regimen",
+   "régimin",
+   "regimén"
+  ]
+ },
+ {
+  "id": "es-4-relampago",
+  "word": "relámpago",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "luz muy brillante del rayo en una tormenta",
+  "sentence": "Un relámpago iluminó el cielo.",
+  "origin": "latín",
+  "traps": [
+   "relampago",
+   "relampágo",
+   "relánpago"
+  ]
+ },
+ {
+  "id": "es-4-sabiduria",
+  "word": "sabiduría",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "mucho conocimiento y buen juicio",
+  "sentence": "Mi abuela tiene mucha sabiduría.",
+  "origin": "latín",
+  "traps": [
+   "sabiduria",
+   "sabíduria",
+   "sabiduriá"
+  ]
+ },
+ {
+  "id": "es-4-soberbio",
+  "word": "soberbio",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "orgulloso en exceso, o magnífico",
+  "sentence": "Fue un concierto soberbio.",
+  "origin": "latín",
+  "traps": [
+   "sobirbio",
+   "sobérbio",
+   "zoberbio"
+  ]
+ },
+ {
+  "id": "es-4-sometido",
+  "word": "sometido",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "obligado a obedecer",
+  "sentence": "El pueblo sometido no tenía libertad.",
+  "origin": "latín",
+  "traps": [
+   "sometído",
+   "somitido",
+   "sométido"
+  ]
+ },
+ {
+  "id": "es-4-sotano",
+  "word": "sótano",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de una casa bajo el suelo",
+  "sentence": "Guardamos las cajas en el sótano.",
+  "origin": "latín",
+  "traps": [
+   "sotano",
+   "sótanno",
+   "sotanó"
+  ]
+ },
+ {
+  "id": "es-4-suceder",
+  "word": "suceder",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "pasar, ocurrir",
+  "sentence": "¿Qué va a suceder mañana?",
+  "origin": "latín",
+  "traps": [
+   "súceder",
+   "zuceder",
+   "sucedér"
+  ]
+ },
+ {
+  "id": "es-4-superficie",
+  "word": "superficie",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte de arriba o de afuera de algo",
+  "sentence": "La superficie del lago estaba tranquila.",
+  "origin": "latín",
+  "traps": [
+   "supirficie",
+   "superfisie",
+   "superficíe"
+  ]
+ },
+ {
+  "id": "es-4-sutilidad",
+  "word": "sutilidad",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cualidad de ser delicado o fino",
+  "sentence": "Explicó el problema con sutilidad.",
+  "origin": "latín",
+  "traps": [
+   "zutilidad",
+   "sutílidad",
+   "sutilidád"
+  ]
+ },
+ {
+  "id": "es-4-tarifa",
+  "word": "tarifa",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "precio fijo que se paga por un servicio",
+  "sentence": "La tarifa del autobús subió.",
+  "origin": "árabe",
+  "traps": [
+   "tárifa",
+   "tarifá",
+   "tarrifa"
+  ]
+ },
+ {
+  "id": "es-4-tenido-n",
+  "word": "teñido",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que cambió de color con tinte",
+  "sentence": "Tiene el pelo teñido de azul.",
+  "origin": "latín",
+  "traps": [
+   "teñído",
+   "tenido",
+   "téñido"
+  ]
+ },
+ {
+  "id": "es-4-ternura",
+  "word": "ternura",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cariño dulce",
+  "sentence": "Mira al bebé con ternura.",
+  "origin": "latín",
+  "traps": [
+   "tirnura",
+   "ternúra",
+   "ternurra"
+  ]
+ },
+ {
+  "id": "es-4-trenza",
+  "word": "trenza",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "pelo tejido en tres partes",
+  "sentence": "Mi hermana se hizo una trenza.",
+  "origin": "latín",
+  "traps": [
+   "trenzá",
+   "trensa",
+   "trénza"
+  ]
+ },
+ {
+  "id": "es-4-tribu",
+  "word": "tribu",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "grupo de familias con las mismas costumbres",
+  "sentence": "La tribu vivía cerca del río.",
+  "origin": "latín",
+  "traps": [
+   "tribú",
+   "tríbu",
+   "trivu"
+  ]
+ },
+ {
+  "id": "es-4-ubicar",
+  "word": "ubicar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "encontrar o poner algo en un lugar",
+  "sentence": "No puedo ubicar la ciudad en el mapa.",
+  "origin": "latín",
+  "traps": [
+   "ubícar",
+   "hubicar",
+   "úbicar"
+  ]
+ },
+ {
+  "id": "es-4-unificado",
+  "word": "unificado",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "unido en uno solo",
+  "sentence": "El país quedó unificado después de la guerra.",
+  "origin": "latín",
+  "traps": [
+   "unificádo",
+   "unifikado",
+   "unifícado"
+  ]
+ },
+ {
+  "id": "es-4-una-n",
+  "word": "uña",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "parte dura en la punta de los dedos",
+  "sentence": "Me corté la uña.",
+  "origin": "latín",
+  "traps": [
+   "uñá",
+   "una",
+   "úña"
+  ]
+ },
+ {
+  "id": "es-4-urgencia",
+  "word": "urgencia",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "necesidad de hacer algo rápido",
+  "sentence": "Lo llevaron a la sala de urgencia.",
+  "origin": "latín",
+  "traps": [
+   "urgenzia",
+   "urgencía",
+   "urjencia"
+  ]
+ },
+ {
+  "id": "es-4-usuario",
+  "word": "usuario",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que usa algo",
+  "sentence": "Cada usuario tiene una contraseña.",
+  "origin": "latín",
+  "traps": [
+   "husuario",
+   "usuarió",
+   "ussuario"
+  ]
+ },
+ {
+  "id": "es-4-vagon",
+  "word": "vagón",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "cada parte de un tren",
+  "sentence": "Nos sentamos en el último vagón.",
+  "origin": "inglés",
+  "traps": [
+   "vagon",
+   "vágon",
+   "bagón"
+  ]
+ },
+ {
+  "id": "es-4-venidero",
+  "word": "venidero",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que va a venir",
+  "sentence": "Planeamos el año venidero.",
+  "origin": "latín",
+  "traps": [
+   "veniderro",
+   "venideró",
+   "vinidero"
+  ]
+ },
+ {
+  "id": "es-4-visigodo",
+  "word": "visigodo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "del pueblo germánico que gobernó España en la Edad Media",
+  "sentence": "El rey visigodo vivía en Toledo.",
+  "origin": "germánico",
+  "traps": [
+   "vissigodo",
+   "visígodo",
+   "vicigodo"
+  ]
+ },
+ {
+  "id": "es-4-visionario",
+  "word": "visionario",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "persona que imagina el futuro con ideas nuevas",
+  "sentence": "El inventor era un visionario.",
+  "origin": "latín",
+  "traps": [
+   "bisionario",
+   "visionário",
+   "visionarrio"
+  ]
+ },
+ {
+  "id": "es-4-vistazo",
+  "word": "vistazo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "mirada rápida",
+  "sentence": "Echa un vistazo a mi dibujo.",
+  "origin": "latín",
+  "traps": [
+   "vístazo",
+   "vistazó",
+   "vistaso"
+  ]
+ },
+ {
+  "id": "es-4-vispera",
+  "word": "víspera",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "el día antes de algo",
+  "sentence": "La víspera de Navidad cenamos juntos.",
+  "origin": "latín",
+  "traps": [
+   "vispera",
+   "vispéra",
+   "bíspera"
+  ]
+ },
+ {
+  "id": "es-4-yacer",
+  "word": "yacer",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "estar acostado",
+  "sentence": "El gato suele yacer al sol.",
+  "origin": "latín",
+  "traps": [
+   "yácer",
+   "yaser",
+   "yacir"
+  ]
+ },
+ {
+  "id": "es-4-yeso",
+  "word": "yeso",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "polvo blanco que se endurece con agua",
+  "sentence": "Me pusieron un yeso en el brazo.",
+  "origin": "griego",
+  "traps": [
+   "yesso",
+   "yéso",
+   "yezo"
+  ]
+ },
+ {
+  "id": "es-4-yuca",
+  "word": "yuca",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "raíz comestible de una planta tropical",
+  "sentence": "Comimos yuca frita.",
+  "origin": "taíno",
+  "traps": [
+   "yúca",
+   "yuka",
+   "yucá"
+  ]
+ },
+ {
+  "id": "es-4-zarpar",
+  "word": "zarpar",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "verbo",
+  "definition": "salir un barco del puerto",
+  "sentence": "El barco va a zarpar al amanecer.",
+  "origin": "italiano",
+  "traps": [
+   "zarpár",
+   "zárpar",
+   "sarpar"
+  ]
+ },
+ {
+  "id": "es-4-zorro",
+  "word": "zorro",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "sustantivo",
+  "definition": "animal salvaje parecido al perro, con cola larga",
+  "sentence": "El zorro corrió por el bosque.",
+  "origin": "español",
+  "traps": [
+   "zurro",
+   "zorró",
+   "zoro"
+  ]
+ },
+ {
+  "id": "es-4-zurdo",
+  "word": "zurdo",
+  "lang": "es",
+  "level": 4,
+  "alternates": [],
+  "sayAs": null,
+  "partOfSpeech": "adjetivo",
+  "definition": "que usa más la mano izquierda",
+  "sentence": "Mi hermano es zurdo.",
+  "origin": "español",
+  "traps": [
+   "surdo",
+   "zurdó",
+   "zúrdo"
+  ]
+ }
+]

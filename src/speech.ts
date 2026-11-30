@@ -1,7 +1,7 @@
-import type { WordEntry } from "./data/types";
+import type { Lang, WordEntry } from "./data/types";
 
 let voices: SpeechSynthesisVoice[] = [];
-let voiceURI: string | null = null;
+let voiceURIs: Record<Lang, string | null> = { en: null, es: null };
 let baseRate = 0.9;
 let onSpeaking: (on: boolean) => void = () => {};
 
@@ -11,7 +11,7 @@ export function initVoices(): Promise<SpeechSynthesisVoice[]> {
   if (!isSpeechSupported()) return Promise.resolve([]);
   return new Promise((resolve) => {
     const done = () => {
-      voices = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("en"));
+      voices = speechSynthesis.getVoices();
       resolve(voices);
     };
     if (speechSynthesis.getVoices().length) return done();
@@ -20,32 +20,37 @@ export function initVoices(): Promise<SpeechSynthesisVoice[]> {
   });
 }
 
-export const getVoices = () => voices;
+export const getVoices = (lang: Lang) => voices.filter((v) => v.lang.toLowerCase().startsWith(lang));
 
-export function configureSpeech(opts: { voiceURI: string | null; rate: number }) {
-  voiceURI = opts.voiceURI;
+export function configureSpeech(opts: { voiceURI: string | null; esVoiceURI: string | null; rate: number }) {
+  voiceURIs = { en: opts.voiceURI, es: opts.esVoiceURI };
   baseRate = opts.rate;
 }
 
 export const setSpeakingListener = (fn: (on: boolean) => void) => (onSpeaking = fn);
 
-function pickVoice(): SpeechSynthesisVoice | undefined {
-  return (
-    voices.find((v) => v.voiceURI === voiceURI) ??
-    voices.find((v) => v.lang === "en-US" && v.localService) ??
-    voices.find((v) => v.lang === "en-US") ??
-    voices[0]
-  );
+const PREFERRED: Record<Lang, string[]> = { en: ["en-US"], es: ["es-MX", "es-US", "es-ES"] };
+
+function pickVoice(lang: Lang): SpeechSynthesisVoice | undefined {
+  const pool = getVoices(lang);
+  const chosen = pool.find((v) => v.voiceURI === voiceURIs[lang]);
+  if (chosen) return chosen;
+  for (const tag of PREFERRED[lang]) {
+    const v = pool.find((x) => x.lang === tag && x.localService) ?? pool.find((x) => x.lang === tag);
+    if (v) return v;
+  }
+  return pool[0];
 }
 
-export function speak(text: string, opts: { rate?: number } = {}): Promise<void> {
+export function speak(text: string, opts: { rate?: number; lang?: Lang } = {}): Promise<void> {
   if (!isSpeechSupported()) return Promise.resolve();
+  const lang = opts.lang ?? "en";
   speechSynthesis.cancel();
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(text);
-    const v = pickVoice();
+    const v = pickVoice(lang);
     if (v) u.voice = v;
-    u.lang = v?.lang ?? "en-US";
+    u.lang = v?.lang ?? (lang === "es" ? "es-MX" : "en-US");
     u.rate = opts.rate ?? baseRate;
     const end = () => {
       onSpeaking(false);
@@ -58,4 +63,5 @@ export function speak(text: string, opts: { rate?: number } = {}): Promise<void>
   });
 }
 
-export const sayWord = (e: WordEntry, slow = false) => speak(e.sayAs ?? e.word, { rate: baseRate * (slow ? 0.7 : 1) });
+export const sayWord = (e: WordEntry, slow = false) =>
+  speak(e.sayAs ?? e.word, { rate: baseRate * (slow ? 0.7 : 1), lang: e.lang });
