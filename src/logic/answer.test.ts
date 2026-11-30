@@ -31,3 +31,20 @@ describe("diffLetters", () => {
     expect(diffLetters("Pinata", "piñata").every((d) => d.ok)).toBe(true);
   });
 });
+
+describe("strict accents (Spanish)", () => {
+  const strict = { strictAccents: true };
+  it("requires accents and ñ", () => {
+    expect(isCorrect("balon", e("balón"), strict)).toBe(false);
+    expect(isCorrect("balón", e("balón"), strict)).toBe(true);
+    expect(isCorrect("Balón ", e("balón"), strict)).toBe(true);
+    expect(isCorrect("nandu", e("ñandú"), strict)).toBe(false);
+    expect(isCorrect("ñandú", e("ñandú"), strict)).toBe(true);
+  });
+  it("accepts decomposed accents typed by some keyboards", () => {
+    expect(isCorrect("balo\u0301n", e("balón"), strict)).toBe(true);
+  });
+  it("marks a missing accent as a wrong letter", () => {
+    expect(diffLetters("balon", "balón", strict).map((d) => d.ok)).toEqual([true, true, true, false, true]);
+  });
+});

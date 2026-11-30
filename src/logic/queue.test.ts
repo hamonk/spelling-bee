@@ -4,7 +4,7 @@ import type { WordEntry } from "../data/types";
 import type { Progress } from "./review";
 
 const w = (id: string, level: 1 | 2 | 3): WordEntry => ({
-  id, word: id, level, alternates: [], sayAs: null, partOfSpeech: "", definition: "", sentence: "", origin: "", traps: [],
+  id, word: id, lang: "en", level, alternates: [], sayAs: null, partOfSpeech: "", definition: "", sentence: "", origin: "", traps: [],
 });
 const words = [w("a", 1), w("b", 1), w("c", 2), w("d", 2), w("e", 3), w("f", 3)];
 const progress: Progress = {

@@ -1,0 +1,124 @@
+abrazo|sustantivo|latín|acción de rodear a alguien con los brazos|Mi papá me dio un abrazo fuerte.
+abstracción|sustantivo|latín|idea separada de las cosas concretas|La libertad es una abstracción.
+accesión|sustantivo|latín|acción de llegar a un cargo o unirse a algo|La accesión del rey al trono fue en primavera.
+admisible|adjetivo|latín|que se puede aceptar|Esa excusa no es admisible.
+adobe|sustantivo|árabe|ladrillo de barro secado al sol|La casa antigua es de adobe.
+adolescente|sustantivo|latín|persona que está entre la niñez y la edad adulta|Mi hermano es un adolescente de quince años.
+ahogar|verbo|latín|no dejar respirar, sobre todo en el agua|El salvavidas evitó que se pudiera ahogar.
+álbum|sustantivo|latín|libro para guardar fotos o colección de canciones|Guardo las fotos en un álbum.
+alegría|sustantivo|latín|sentimiento de felicidad|Sentí mucha alegría al ganar.
+alfabético|adjetivo|griego|ordenado según el abecedario|Pon los nombres en orden alfabético.
+algodón|sustantivo|árabe|fibra blanca y suave de una planta|Mi camiseta es de algodón.
+altavoz|sustantivo|español|aparato que hace más fuerte el sonido|La música salía del altavoz.
+antiguo|adjetivo|latín|muy viejo, de hace mucho tiempo|Visitamos un templo antiguo.
+aproximación|sustantivo|latín|cálculo que se acerca al valor exacto|Tres es una aproximación del número pi.
+atómico|adjetivo|griego|relacionado con los átomos|El reloj atómico es muy exacto.
+azúcar|sustantivo|árabe|sustancia dulce que se pone en la comida|No le pongas azúcar a mi té.
+bacalao|sustantivo|neerlandés|pez del mar del norte que se come salado|Mi abuela cocina bacalao en Navidad.
+bastón|sustantivo|latín|palo que ayuda a caminar|El abuelo camina con bastón.
+biblioteca|sustantivo|griego|lugar con muchos libros para leer o prestar|Saqué tres libros de la biblioteca.
+bisabuelo|sustantivo|latín|el padre de tu abuelo o de tu abuela|Mi bisabuelo cumplió noventa años.
+brevedad|sustantivo|latín|duración corta|Responde con brevedad, por favor.
+burocracia|sustantivo|francés|exceso de trámites y papeles en las oficinas|La burocracia hizo que el permiso tardara meses.
+calcetín|sustantivo|latín|prenda que cubre el pie dentro del zapato|Perdí un calcetín en la lavadora.
+campana|sustantivo|latín|instrumento de metal que suena al golpearlo|Sonó la campana del recreo.
+carbón|sustantivo|latín|material negro que se quema para dar calor|Asamos la carne con carbón.
+carnaval|sustantivo|italiano|fiesta con disfraces y desfiles|Me disfracé de pirata para el carnaval.
+cincuenta|sustantivo|latín|el número 50|Mi papá cumplió cincuenta años.
+compañía|sustantivo|latín|empresa, o estar con otras personas|Gracias por tu compañía.
+compás|sustantivo|latín|instrumento para dibujar círculos, o el ritmo de la música|Usa el compás para dibujar el círculo.
+comunicación|sustantivo|latín|acción de compartir información con otros|La comunicación es importante en el equipo.
+concreto|adjetivo|latín|real y exacto, no imaginario|Dame un ejemplo concreto.
+congestión|sustantivo|latín|acumulación excesiva, como de tráfico o de mocos|Tengo congestión nasal por el resfriado.
+cruzada|sustantivo|español|campaña o lucha por una causa|La escuela hizo una cruzada contra la basura.
+cucaracha|sustantivo|español|insecto marrón que vive en lugares sucios|Una cucaracha corrió por la cocina.
+diabólico|adjetivo|griego|muy malo, como el diablo|El villano tenía un plan diabólico.
+dialéctico|adjetivo|griego|relacionado con el arte de discutir y razonar|El debate fue un ejercicio dialéctico.
+dictador|sustantivo|latín|gobernante que tiene todo el poder sin control|El dictador no permitía elecciones.
+dinámico|adjetivo|griego|lleno de energía y movimiento|Es un equipo muy dinámico.
+dinosaurio|sustantivo|griego|reptil gigante que vivió hace millones de años|Vimos el esqueleto de un dinosaurio.
+discusión|sustantivo|latín|conversación en la que se defienden ideas distintas|Tuvimos una discusión sobre el mejor libro.
+ejecutivo|sustantivo|latín|persona que dirige una empresa|Mi tío es un ejecutivo de un banco.
+ejemplo|sustantivo|latín|caso que sirve para explicar algo|Dame un ejemplo de mamífero.
+esencia|sustantivo|latín|lo más importante de algo|La amistad es la esencia del equipo.
+esfuerzo|sustantivo|español|uso de mucha fuerza o energía para lograr algo|Con esfuerzo, todo se puede.
+especialmente|adverbio|latín|de manera especial; sobre todo|Me gustan las frutas, especialmente las fresas.
+espía|sustantivo|germánico|persona que observa en secreto para conseguir información|El espía usaba un disfraz.
+estrategia|sustantivo|griego|plan para lograr algo|El entrenador tiene una buena estrategia.
+exagerar|verbo|latín|decir que algo es más de lo que es|No hay que exagerar el problema.
+extranjero|sustantivo|francés|persona de otro país|Un extranjero nos preguntó la dirección.
+flojera|sustantivo|latín|pereza, falta de ganas de hacer algo|Me dio flojera levantarme temprano.
+fotógrafo|sustantivo|griego|persona que toma fotos|El fotógrafo nos pidió sonreír.
+frágil|adjetivo|latín|que se rompe con facilidad|Cuidado, el jarrón es frágil.
+frecuencia|sustantivo|latín|número de veces que algo pasa|Visito a mis abuelos con frecuencia.
+galán|sustantivo|francés|hombre atractivo, o actor principal|El galán de la telenovela es muy famoso.
+género|sustantivo|latín|tipo o clase de algo|Mi género de música favorito es el pop.
+gozoso|adjetivo|latín|lleno de alegría|Fue un día gozoso para la familia.
+homeopatía|sustantivo|griego|método de tratar enfermedades con dosis muy pequeñas de sustancias|Mi vecina usa la homeopatía para los resfriados.
+hostelero|sustantivo|latín|persona que tiene un hotel o un restaurante|El hostelero nos dio la llave del cuarto.
+humano|adjetivo|latín|relacionado con las personas|El cuerpo humano tiene muchos huesos.
+huracán|sustantivo|taíno|tormenta con vientos muy fuertes que gira|El huracán llegó a la costa.
+impaciente|adjetivo|latín|que no puede esperar con calma|Estoy impaciente por abrir mi regalo.
+indicación|sustantivo|latín|señal o instrucción que ayuda a hacer algo|Sigue cada indicación del mapa.
+inicio|sustantivo|latín|el comienzo de algo|El inicio de la película fue emocionante.
+innovación|sustantivo|latín|cambio que trae algo nuevo|El teléfono inteligente fue una gran innovación.
+investigación|sustantivo|latín|estudio para descubrir algo|La investigación duró dos años.
+izquierdo|adjetivo|vasco|del lado del corazón|Escribo con el brazo izquierdo.
+jarabe|sustantivo|árabe|medicina líquida y dulce|Tomé jarabe para la tos.
+jueves|sustantivo|latín|día de la semana entre el miércoles y el viernes|El jueves tengo clase de música.
+julio|sustantivo|latín|el séptimo mes del año|En julio celebramos el Día de la Independencia.
+librería|sustantivo|latín|tienda donde se venden libros|Compré una novela en la librería.
+llegar|verbo|latín|alcanzar un lugar|Vamos a llegar tarde.
+lluvia|sustantivo|latín|agua que cae de las nubes|La lluvia mojó la calle.
+luego|adverbio|latín|después|Primero cenamos y luego vemos la tele.
+maquillaje|sustantivo|francés|productos que se ponen en la cara para verse diferente|El actor usó maquillaje de monstruo.
+método|sustantivo|griego|manera ordenada de hacer algo|Tengo un método para estudiar.
+modificación|sustantivo|latín|cambio que se hace a algo|Hicimos una modificación al plan.
+nostálgico|adjetivo|griego|que siente tristeza al recordar el pasado|Mi abuelo se pone nostálgico con las fotos viejas.
+novísimo|adjetivo|latín|nuevo por completo|Tiene un teléfono novísimo.
+ñoñería|sustantivo|español|cosa o actitud cursi o demasiado delicada|No me gusta esa ñoñería de película.
+opresión|sustantivo|latín|trato injusto y cruel de un grupo sobre otro|El pueblo luchó contra la opresión.
+órbita|sustantivo|latín|camino que sigue un planeta alrededor de otro cuerpo|La Tierra hace su órbita alrededor del Sol.
+orgulloso|adjetivo|catalán|que siente satisfacción por algo bueno|Estoy orgulloso de mi trabajo.
+parásito|sustantivo|griego|ser vivo que vive de otro y le hace daño|La pulga es un parásito.
+patología|sustantivo|griego|enfermedad, o la ciencia que estudia las enfermedades|El doctor estudió la patología del paciente.
+patriótico|adjetivo|griego|que muestra amor por su país|Cantamos un himno patriótico.
+peregrinaje|sustantivo|latín|viaje largo a un lugar sagrado|Hicieron un peregrinaje a Santiago.
+persiana|sustantivo|francés|cortina de láminas que se sube y se baja en una ventana|Baja la persiana para que no entre el sol.
+privilegiado|adjetivo|latín|que tiene ventajas especiales|Me siento privilegiado de estar aquí.
+proporción|sustantivo|latín|relación de tamaño o cantidad entre las partes|El dibujo tiene buena proporción.
+psicodélico|adjetivo|griego|de colores y formas muy llamativas y raras|La camiseta tiene un diseño psicodélico.
+publicación|sustantivo|latín|libro, revista o texto que se publica|La revista es una publicación mensual.
+pulsador|sustantivo|latín|botón que se aprieta para activar algo|Aprieta el pulsador para cruzar la calle.
+quinientos|sustantivo|latín|el número 500|Caminamos quinientos metros hasta el río.
+razón|sustantivo|latín|capacidad de pensar, o motivo de algo|Tienes razón.
+revulsión|sustantivo|latín|sensación fuerte de asco o rechazo|Sentí revulsión al ver la comida podrida.
+rígido|adjetivo|latín|duro, que no se dobla|El cartón es rígido.
+riqueza|sustantivo|germánico|mucho dinero o muchas cosas de valor|El pirata buscaba la riqueza del tesoro.
+salvaje|adjetivo|latín|que vive libre en la naturaleza|El tigre es un animal salvaje.
+samurái|sustantivo|japonés|guerrero del antiguo Japón|El samurái llevaba una espada.
+sándalo|sustantivo|sánscrito|árbol de madera muy olorosa|El incienso huele a sándalo.
+sandía|sustantivo|árabe|fruta grande, verde por fuera y roja por dentro|Comimos sandía en el picnic.
+síntesis|sustantivo|griego|resumen de lo más importante|Escribe una síntesis del cuento.
+sólido|adjetivo|latín|firme y duro, no líquido ni gas|El hielo es agua en estado sólido.
+sorpresa|sustantivo|francés|algo que pasa sin que lo esperes|¡Te tengo una sorpresa!
+superstición|sustantivo|latín|creencia sin base en la razón, como la mala suerte|Es una superstición que los gatos negros dan mala suerte.
+típico|adjetivo|griego|propio de un lugar o de una persona|Las tortillas son un alimento típico.
+tiranía|sustantivo|griego|gobierno de alguien con poder total y cruel|El pueblo se rebeló contra la tiranía.
+toalla|sustantivo|germánico|tela para secarse|Trae una toalla a la piscina.
+tropezón|sustantivo|español|acción de tropezar al caminar|Di un tropezón en la escalera.
+ukelele|sustantivo|hawaiano|guitarra pequeña de cuatro cuerdas|Aprendí a tocar el ukelele.
+uranio|sustantivo|griego|metal pesado y radiactivo|El uranio se usa en las plantas nucleares.
+valle|sustantivo|latín|tierra baja entre montañas|El río cruza el valle.
+vaquero|sustantivo|español|persona que cuida vacas a caballo|El vaquero llevaba un sombrero grande.
+venenoso|adjetivo|latín|que tiene veneno|Ese hongo es venenoso.
+vergüenza|sustantivo|latín|sentimiento de pena o timidez|Me dio vergüenza cantar en público.
+viaducto|sustantivo|latín|puente largo para un camino o tren sobre un valle|El tren pasó por el viaducto.
+víbora|sustantivo|latín|serpiente venenosa|La víbora se escondió entre las rocas.
+vigilante|sustantivo|latín|persona que cuida un lugar|El vigilante cerró la puerta del museo.
+violín|sustantivo|italiano|instrumento de cuerda que se toca con un arco|Practico el violín cada día.
+vivienda|sustantivo|latín|casa o lugar donde vive la gente|Construyeron una vivienda nueva.
+volver|verbo|latín|regresar a un lugar|Quiero volver a ese parque.
+yoyó|sustantivo|inglés|juguete que sube y baja por un hilo|Aprendí un truco con el yoyó.
+zanahoria|sustantivo|árabe|raíz anaranjada que se come|El conejo come una zanahoria.
+zumbido|sustantivo|español|ruido continuo como el de una abeja|Escuché el zumbido de una mosca.

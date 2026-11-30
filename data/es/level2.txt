@@ -1,0 +1,127 @@
+abrazo|sustantivo|latín|acción de rodear a alguien con los brazos|Le di un abrazo a mi abuela.
+acabar|verbo|español|terminar algo|Tengo que acabar la tarea antes de cenar.
+acueducto|sustantivo|latín|canal construido para llevar agua|Los romanos construyeron un acueducto enorme.
+alemán|adjetivo|latín|de Alemania|Mi vecino es alemán.
+alergia|sustantivo|griego|reacción del cuerpo a algo, como el polen|Tengo alergia a los gatos.
+aroma|sustantivo|griego|olor agradable|El aroma del pan recién hecho llenó la cocina.
+arreglar|verbo|español|reparar algo o ponerlo en orden|Papá va a arreglar mi bicicleta.
+artesano|sustantivo|italiano|persona que hace objetos a mano|El artesano hizo una vasija de barro.
+artificial|adjetivo|latín|hecho por las personas, no por la naturaleza|El árbol de Navidad es artificial.
+asado|sustantivo|latín|carne cocinada al fuego|El domingo comimos un asado.
+auditivo|adjetivo|latín|relacionado con el oído|El examen auditivo salió bien.
+ausente|adjetivo|latín|que no está presente|Hoy mi compañero está ausente.
+autismo|sustantivo|griego|condición que afecta cómo una persona se comunica y percibe el mundo|Mi primo tiene autismo y es un gran artista.
+auxilio|sustantivo|latín|ayuda en un peligro|El nadador gritó pidiendo auxilio.
+bajo|adjetivo|latín|de poca altura|Mi hermano es más bajo que yo.
+barco|sustantivo|latín|vehículo que flota y navega en el agua|Viajamos en barco a la isla.
+besar|verbo|latín|tocar con los labios en señal de cariño|Mamá me suele besar en la frente.
+billete|sustantivo|francés|papel que vale dinero, o boleto|Encontré un billete de diez dólares.
+blusa|sustantivo|francés|prenda de vestir de mujer para la parte de arriba|Ella lleva una blusa roja.
+bravo|adjetivo|italiano|valiente, o enojado|El perro se puso bravo con el gato.
+breve|adjetivo|latín|que dura poco tiempo; corto|El discurso fue breve.
+cabeza|sustantivo|latín|parte del cuerpo donde están los ojos y el cerebro|Me puse el gorro en la cabeza.
+cambio|sustantivo|latín|acción de pasar de una cosa a otra, o dinero que te devuelven|La cajera me dio el cambio.
+cartografía|sustantivo|griego|arte y ciencia de hacer mapas|La cartografía nos ayuda a dibujar mapas exactos.
+cenar|verbo|latín|comer la última comida del día|Vamos a cenar a las siete.
+chocolatería|sustantivo|español|tienda donde se hace o se vende chocolate|Compramos bombones en la chocolatería.
+chorizo|sustantivo|español|embutido de carne de cerdo con pimentón|Comimos huevos con chorizo.
+cierto|adjetivo|latín|verdadero, seguro|Es cierto que mañana no hay clases.
+convertir|verbo|latín|cambiar una cosa en otra|El mago va a convertir el pañuelo en paloma.
+cultivar|verbo|latín|sembrar y cuidar plantas|Mis abuelos van a cultivar maíz.
+deber|sustantivo|latín|obligación o tarea|Hacer la tarea es mi deber.
+decrépito|adjetivo|latín|muy viejo y débil|El castillo decrépito estaba lleno de telarañas.
+demostrar|verbo|latín|probar que algo es verdad|Voy a demostrar que puedo hacerlo.
+deslizamiento|sustantivo|español|movimiento de algo que se resbala, como la tierra|La lluvia causó un deslizamiento de tierra.
+despacio|adverbio|español|lentamente, sin prisa|La tortuga camina despacio.
+detalle|sustantivo|francés|parte pequeña de algo|El dibujo tiene cada detalle perfecto.
+efectividad|sustantivo|latín|capacidad de lograr el resultado deseado|La efectividad del medicamento es alta.
+enciclopedia|sustantivo|griego|libro o conjunto de libros con información de muchos temas|Busqué datos sobre volcanes en la enciclopedia.
+entrevista|sustantivo|francés|conversación para hacer preguntas a alguien|El periodista hizo una entrevista al alcalde.
+envuelto|adjetivo|latín|cubierto con papel u otro material|El regalo estaba envuelto en papel brillante.
+escalofrío|sustantivo|español|temblor del cuerpo por frío o miedo|Sentí un escalofrío en la película de terror.
+escribir|verbo|latín|poner letras y palabras en papel|Voy a escribir una carta a mi tía.
+escuadrón|sustantivo|italiano|grupo de soldados o aviones|Un escuadrón de aviones pasó sobre la ciudad.
+eufemismo|sustantivo|griego|palabra suave que se usa en vez de una dura|Decir "pasó a mejor vida" es un eufemismo.
+fácil|adjetivo|latín|que no cuesta trabajo|El examen fue fácil.
+fanfarrón|sustantivo|español|persona que presume mucho de lo que hace|El fanfarrón decía que era el más rápido.
+ficción|sustantivo|latín|historia inventada|Me gustan los libros de ficción.
+filantropía|sustantivo|griego|amor por la humanidad y ayuda a los demás|Su filantropía ayudó a construir una escuela.
+fotógrafo|sustantivo|griego|persona que toma fotos|El fotógrafo tomó fotos de la boda.
+franciscano|adjetivo|latín|de la orden religiosa de San Francisco|Visitamos un convento franciscano en California.
+fusión|sustantivo|latín|unión de dos cosas en una, o paso de sólido a líquido|La fusión del hielo forma agua.
+galáctico|adjetivo|griego|relacionado con una galaxia|Vimos un viaje galáctico en el planetario.
+grueso|adjetivo|latín|ancho, gordo|Este libro es muy grueso.
+habitación|sustantivo|latín|cuarto de una casa|Ordena tu habitación antes de salir.
+halcón|sustantivo|latín|ave de presa muy rápida|El halcón voló sobre el campo.
+harina|sustantivo|latín|polvo que se hace moliendo trigo u otros granos|Necesitamos harina para hacer el pastel.
+hervir|verbo|latín|calentar un líquido hasta que hace burbujas|Pon a hervir el agua para la pasta.
+hielo|sustantivo|latín|agua congelada|Pon hielo en mi limonada.
+hindú|adjetivo|persa|de la India, o que sigue el hinduismo|Celebramos un festival hindú con muchas luces.
+huevo|sustantivo|latín|cuerpo redondo que ponen las gallinas y otras aves|Desayuné un huevo frito.
+ilustrativo|adjetivo|latín|que sirve para explicar o aclarar algo|El maestro mostró un ejemplo ilustrativo.
+inglés|sustantivo|francés|idioma de Inglaterra y Estados Unidos|Hablo inglés y español.
+intérprete|sustantivo|latín|persona que traduce lo que otro dice a otro idioma|El intérprete tradujo el discurso.
+invierno|sustantivo|latín|la estación más fría del año|En invierno cae nieve.
+jalapeño|sustantivo|español (de Xalapa)|chile verde picante de México|Le puse un jalapeño a mi taco.
+jirafa|sustantivo|árabe|animal africano con cuello muy largo|La jirafa come hojas de los árboles altos.
+joven|adjetivo|latín|que tiene poca edad|Mi tía es muy joven.
+juzgado|sustantivo|latín|lugar donde trabajan los jueces|El abogado entró al juzgado.
+koala|sustantivo|lengua aborigen australiana|animal australiano que vive en los eucaliptos|El koala dormía en el árbol.
+lago|sustantivo|latín|gran cantidad de agua rodeada de tierra|Nadamos en el lago.
+lenguaje|sustantivo|provenzal|forma de comunicarse con palabras o señas|El lenguaje de señas usa las manos.
+llamada|sustantivo|latín|acción de llamar por teléfono|Recibí una llamada de mi abuelo.
+llave|sustantivo|latín|objeto de metal para abrir una cerradura|Perdí la llave de la casa.
+llegada|sustantivo|latín|acción de llegar a un lugar|Esperamos la llegada del tren.
+magnífico|adjetivo|latín|excelente, muy bueno|Fue un espectáculo magnífico.
+mantequilla|sustantivo|español|grasa que se saca de la leche|Unta mantequilla en el pan.
+mañana|adverbio|latín|el día que sigue a hoy|Mañana vamos al museo.
+mariposa|sustantivo|español|insecto con alas grandes de colores|Una mariposa se posó en la flor.
+obstruir|verbo|latín|tapar o bloquear el paso|Las ramas pueden obstruir el camino.
+ocelote|sustantivo|náhuatl|felino salvaje de América con manchas|El ocelote se escondió en la selva.
+octógono|sustantivo|griego|figura de ocho lados|La señal de alto tiene forma de octógono.
+olímpico|adjetivo|griego|relacionado con la gran competencia deportiva mundial que se hace cada cuatro años|La nadadora ganó un récord olímpico.
+opinión|sustantivo|latín|lo que alguien piensa sobre algo|Cada uno tiene su opinión.
+orangután|sustantivo|malayo|simio grande de pelo rojizo que vive en Asia|El orangután colgaba de una rama.
+pasión|sustantivo|latín|sentimiento muy fuerte por algo|Su pasión es la música.
+patinar|verbo|francés|deslizarse sobre patines|Me gusta patinar en el hielo.
+poético|adjetivo|griego|relacionado con la poesía|El libro tiene un lenguaje poético.
+político|sustantivo|griego|persona que se dedica al gobierno|El político dio un discurso.
+práctica|sustantivo|griego|acción de repetir algo para mejorar|Con práctica, vas a mejorar.
+pretérito|sustantivo|latín|tiempo verbal que habla del pasado|"Comí" está en pretérito.
+primavera|sustantivo|latín|la estación del año en que salen las flores|En primavera florecen los árboles.
+probable|adjetivo|latín|que puede pasar con facilidad|Es probable que llueva hoy.
+quinceañera|sustantivo|español|fiesta de los quince años de una chica|Mi prima celebró su quinceañera.
+quinto|adjetivo|latín|que ocupa el lugar número cinco|Estoy en el quinto lugar de la fila.
+raíz|sustantivo|latín|parte de la planta que está bajo la tierra|La raíz del árbol es muy larga.
+ratón|sustantivo|español|animal pequeño roedor, o aparato de la computadora|El ratón comió el queso.
+reciente|adjetivo|latín|que pasó hace poco|Es una noticia reciente.
+regresar|verbo|latín|volver a un lugar|Vamos a regresar a casa temprano.
+reunión|sustantivo|latín|grupo de personas juntas para hablar|Mis papás tienen una reunión en la escuela.
+revés|sustantivo|latín|lado contrario, o golpe en el tenis|Te pusiste la camisa al revés.
+romántico|adjetivo|francés|relacionado con el amor|Leímos un poema romántico en clase.
+señor|sustantivo|latín|hombre adulto, o forma respetuosa de llamarlo|El señor nos ayudó a cruzar la calle.
+siempre|adverbio|latín|en todo momento|Siempre desayuno antes de la escuela.
+sonrisa|sustantivo|latín|gesto de alegría con la boca|Tiene una sonrisa muy bonita.
+subir|verbo|latín|ir hacia arriba|Vamos a subir la montaña.
+suerte|sustantivo|latín|algo bueno o malo que pasa por casualidad|¡Buena suerte en el concurso!
+tarántula|sustantivo|italiano|araña grande y peluda|La tarántula estaba en su terrario.
+teléfono|sustantivo|griego|aparato para hablar con alguien que está lejos|Suena el teléfono.
+termómetro|sustantivo|griego|instrumento para medir la temperatura|El termómetro marca treinta grados.
+tímido|adjetivo|latín|que le da vergüenza hablar con otros|El niño nuevo es tímido.
+típico|adjetivo|griego|propio de un lugar o de una persona|El mole es un plato típico de México.
+trabajo|sustantivo|latín|actividad que se hace a cambio de dinero, o una tarea|Mi papá va al trabajo en tren.
+trabalenguas|sustantivo|español|frase difícil de decir rápido|Dime un trabalenguas muy difícil.
+tráfico|sustantivo|italiano|movimiento de carros por las calles|Había mucho tráfico en la autopista.
+traje|sustantivo|portugués|ropa formal, o disfraz|Mi papá se puso un traje para la boda.
+último|adjetivo|latín|que está al final|Fui el último en llegar.
+único|adjetivo|latín|que no hay otro igual|Eres único en el mundo.
+útil|adjetivo|latín|que sirve para algo|Esta herramienta es muy útil.
+varón|sustantivo|latín|persona de sexo masculino|Tuvieron un bebé varón.
+ventana|sustantivo|latín|abertura en la pared para que entre luz y aire|Mira por la ventana.
+verano|sustantivo|latín|la estación más calurosa del año|En verano vamos a la playa.
+viaje|sustantivo|catalán|acción de ir de un lugar a otro lejano|Hicimos un viaje a México.
+viento|sustantivo|latín|aire en movimiento|El viento movió las hojas.
+violín|sustantivo|italiano|instrumento de cuerda que se toca con un arco|Mi hermana toca el violín.
+visión|sustantivo|latín|capacidad de ver|El águila tiene una visión excelente.
+voz|sustantivo|latín|sonido que sale de la boca al hablar o cantar|Tiene una voz muy dulce.
+zombi|sustantivo|lengua africana|en las películas, muerto que camina|El zombi de la película daba miedo.

@@ -1,8 +1,10 @@
-export type Level = 1 | 2 | 3;
+export type Lang = "en" | "es";
+export type Level = 1 | 2 | 3 | 4;
 
 export interface WordEntry {
   id: string;
   word: string;
+  lang: Lang;
   level: Level;
   alternates: string[];
   sayAs: string | null;

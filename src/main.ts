@@ -1,11 +1,11 @@
 import "./styles.css";
-import { WORDS, WORDS_BY_ID } from "./data/index";
-import type { Level, WordEntry } from "./data/types";
+import { LEVELS, LEVEL_NAMES, WORD_LISTS, WORDS_BY_ID } from "./data/index";
+import type { Lang, Level, WordEntry } from "./data/types";
 import { diffLetters, isCorrect, normalize } from "./logic/answer";
 import { beeLabel, studyDaysLeft, todaysGoal } from "./logic/goal";
 import { Session, buildQueue, type QueueOptions } from "./logic/queue";
 import { applyResult, type Mode, type Progress } from "./logic/review";
-import { loadProgress, loadSettings, resetProgress, saveProgress, saveSettings, type Settings } from "./logic/store";
+import { loadProgress, loadSettings, saveProgress, saveSettings, type Settings } from "./logic/store";
 import {
   configureSpeech, getVoices, initVoices, isSpeechSupported, sayWord, setSpeakingListener, speak,
 } from "./speech";
@@ -18,7 +18,6 @@ configureSpeech(settings);
 let speakerEl: HTMLElement | null = null;
 setSpeakingListener((on) => speakerEl?.classList.toggle("talking", on));
 
-const LEVEL_NAMES: Record<Level, string> = { 1: "One Bee", 2: "Two Bee", 3: "Three Bee" };
 const MODES: { id: Mode; ico: string; name: string; desc: string }[] = [
   { id: "type", ico: "⌨️", name: "Type it", desc: "Hear the word, type the spelling. Just like the bee." },
   { id: "pick", ico: "🎯", name: "Pick it", desc: "Hear the word, pick the right spelling out of 4." },
@@ -31,8 +30,16 @@ function updateSettings(patch: Partial<Settings>) {
   configureSpeech(settings);
 }
 
+const list = (): Lang => settings.list;
+const listWords = () => WORD_LISTS[list()];
+const beeDate = () => (list() === "es" ? settings.esBeeDate : settings.beeDate);
+const activeLevels = () => (list() === "es" ? settings.esLevels : settings.levels);
+const levelName = (w: { level: Level; lang: Lang }) => LEVEL_NAMES[w.lang][w.level];
+const strictFor = (w: WordEntry) => ({ strictAccents: w.lang === "es" });
+
 function counts(levels?: Level[]) {
-  const pool = levels ? WORDS.filter((w) => levels.includes(w.level)) : WORDS;
+  const words = listWords();
+  const pool = levels ? words.filter((w) => levels.includes(w.level)) : words;
   let known = 0, trouble = 0;
   for (const w of pool) {
     const s = progress[w.id]?.state;
@@ -46,19 +53,24 @@ function todayKey() {
   const d = new Date();
   return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
 }
-function newSeenToday(): number {
-  const v = JSON.parse(localStorage.getItem("sb.v1.today") ?? "null");
-  return v && v.day === todayKey() ? v.n : 0;
+const todayStorageKey = (lang: Lang) => (lang === "es" ? "sb.v1.es.today" : "sb.v1.today");
+function newSeenToday(lang: Lang = list()): number {
+  try {
+    const v = JSON.parse(localStorage.getItem(todayStorageKey(lang)) ?? "null");
+    return v && v.day === todayKey() ? v.n : 0;
+  } catch {
+    return 0;
+  }
 }
-function bumpNewSeenToday() {
-  localStorage.setItem("sb.v1.today", JSON.stringify({ day: todayKey(), n: newSeenToday() + 1 }));
+function bumpNewSeenToday(lang: Lang) {
+  localStorage.setItem(todayStorageKey(lang), JSON.stringify({ day: todayKey(), n: newSeenToday(lang) + 1 }));
 }
 
 // ---------- Home ----------
 function home() {
   const c = counts();
   const now = new Date();
-  const days = studyDaysLeft(now, settings.beeDate);
+  const days = studyDaysLeft(now, beeDate());
   const seenToday = newSeenToday();
   const goal = todaysGoal(c.fresh + seenToday, days);
   const goalPct = goal ? Math.min(100, (seenToday / goal) * 100) : 100;
@@ -67,20 +79,27 @@ function home() {
     ...([10, 20, 40] as const).map((n) =>
       h("button", { class: `chip ${settings.length === n ? "on" : ""}`, onclick: () => { updateSettings({ length: n }); home(); } }, `${n} words`)));
   const levelChips = h("div", { class: "chips" },
-    ...([1, 2, 3] as Level[]).map((l) =>
+    ...LEVELS[list()].map((l) =>
       h("button", {
-        class: `chip ${settings.levels.includes(l) ? "on" : ""}`,
+        class: `chip ${activeLevels().includes(l) ? "on" : ""}`,
         onclick: () => {
-          const has = settings.levels.includes(l);
-          const next = has ? settings.levels.filter((x) => x !== l) : [...settings.levels, l].sort();
-          if (next.length) updateSettings({ levels: next as Level[] });
+          const cur = activeLevels();
+          const next = (cur.includes(l) ? cur.filter((x) => x !== l) : [...cur, l].sort()) as Level[];
+          if (next.length) updateSettings(list() === "es" ? { esLevels: next } : { levels: next });
           home();
         },
-      }, `🐝 ${LEVEL_NAMES[l]}`)));
+      }, `🐝 ${LEVEL_NAMES[list()][l]}`)));
+  const listToggle = h("div", { class: "toggle", role: "tablist" },
+    ...(["en", "es"] as Lang[]).map((l) =>
+      h("button", {
+        class: `toggle-btn ${list() === l ? "on" : ""}`, role: "tab", "aria-selected": list() === l,
+        onclick: () => { if (list() !== l) { updateSettings({ list: l }); home(); } },
+      }, l === "en" ? "🇺🇸 English" : "🇪🇸 Español")));
 
   mount(
-    h("div", { class: "topbar" }, h("span", {}, "🐝 Spelling Bee"), h("span", { class: "pill countdown" }, `🗓️ ${beeLabel(now, settings.beeDate)}`)),
-    h("h1", {}, days > 0 ? "Let's get buzzing!" : "You've got this!"),
+    h("div", { class: "topbar" }, h("span", {}, "🐝 Spelling Bee"), h("span", { class: "pill countdown" }, `🗓️ ${beeLabel(now, beeDate())}`)),
+    listToggle,
+    h("h1", {}, list() === "es" ? "¡Vamos a deletrear!" : days > 0 ? "Let's get buzzing!" : "You've got this!"),
     h("div", { class: "hero" },
       h("div", { class: "stat" }, h("b", {}, String(c.total - c.fresh)), h("span", {}, `of ${c.total} seen`)),
       h("div", { class: "stat" }, h("b", { style: "color:var(--pink)" }, String(c.trouble)), h("span", {}, "trouble words")),
@@ -113,7 +132,7 @@ function home() {
 interface Run { session: Session; mode: Mode; streak: number; correct: number }
 
 function start(mode: Mode, opts: QueueOptions, length: number = settings.length) {
-  const queue = buildQueue(WORDS, progress, length, { levels: settings.levels, ...opts });
+  const queue = buildQueue(listWords(), progress, length, { levels: activeLevels(), ...opts });
   if (!queue.length) return toast("No words to practice here!");
   const run: Run = { session: new Session(queue), mode, streak: 0, correct: 0 };
   mount(
@@ -128,7 +147,7 @@ function start(mode: Mode, opts: QueueOptions, length: number = settings.length)
 }
 
 function record(run: Run, w: WordEntry, correct: boolean) {
-  if (!progress[w.id]) bumpNewSeenToday();
+  if (!progress[w.id]) bumpNewSeenToday(w.lang);
   progress[w.id] = applyResult(progress[w.id], correct, run.mode, Date.now());
   saveProgress(progress);
   run.session.record(w.id, correct);
@@ -148,7 +167,7 @@ function shell(run: Run, w: WordEntry, body: Node[]) {
   const clue = h("div", { class: "clue" });
   const show = (label: string, text: string, spoken = text) => {
     clue.replaceChildren(h("div", { class: "card" }, h("b", {}, label), text));
-    speak(spoken);
+    speak(spoken, { lang: w.lang });
   };
   speakerEl = h("button", { class: "speaker", "aria-label": "Hear the word", onclick: () => sayWord(w) }, "🔊");
   mount(
@@ -156,14 +175,14 @@ function shell(run: Run, w: WordEntry, body: Node[]) {
       h("button", { class: "link", onclick: home }, "✕ Quit"),
       h("span", { class: "pill" }, `🔥 ${run.streak} streak`)),
     h("div", { class: "progress" }, h("i", { style: `width:${(s.index / s.total) * 100}%` })),
-    h("div", { class: "lvl" }, `${LEVEL_NAMES[w.level]} · word ${s.index + 1} of ${s.total}`),
+    h("div", { class: "lvl" }, `${levelName(w)} · word ${s.index + 1} of ${s.total}`),
     speakerEl,
     h("div", { class: "hint" }, "Tap to hear it again"),
     h("div", { class: "helpers" },
       h("button", { class: "chip", onclick: () => sayWord(w, true) }, "🐢 Slower"),
       h("button", { class: "chip", onclick: () => show("Definition", w.definition) }, "📖 Definition"),
       h("button", { class: "chip", onclick: () => show("Sentence", maskSentence(w), w.sentence) }, "💬 Sentence"),
-      h("button", { class: "chip", onclick: () => show("Origin", w.origin, `It comes from ${w.origin}.`) }, "🌍 Origin"),
+      h("button", { class: "chip", onclick: () => show("Origin", w.origin, w.lang === "es" ? `Origen: ${w.origin}.` : `It comes from ${w.origin}.`) }, "🌍 Origin"),
       h("button", { class: "chip", onclick: () => show("Part of speech", w.partOfSpeech) }, "🏷️ Part of speech")),
     clue,
     ...body,
@@ -186,7 +205,7 @@ function celebrate() {
 }
 
 function afterMiss(run: Run, w: WordEntry, typed: string | null, area: HTMLElement) {
-  const diff = typed === null ? [...w.word].map((ch) => ({ ch, ok: true })) : diffLetters(typed, w.word);
+  const diff = typed === null ? [...w.word].map((ch) => ({ ch, ok: true })) : diffLetters(typed, w.word, strictFor(w));
   area.replaceChildren(
     h("p", { class: "center", style: "font-weight:900" }, "Not quite! Here's how it's spelled:"),
     typed ? h("div", { class: "yours" }, typed) : "",
@@ -206,7 +225,7 @@ function typeIt(run: Run, w: WordEntry) {
   const area = h("div", {});
   const check = () => {
     if (!input.value.trim()) return shake(input);
-    const ok = isCorrect(input.value, w);
+    const ok = isCorrect(input.value, w, strictFor(w));
     input.disabled = true;
     record(run, w, ok);
     if (ok) {
@@ -219,7 +238,21 @@ function typeIt(run: Run, w: WordEntry) {
   };
   input.addEventListener("keydown", (e) => { if (e.key === "Enter") check(); });
   area.append(h("button", { class: "btn block", onclick: check }, "CHECK ✓"));
-  shell(run, w, [input, area]);
+  const accents = w.lang === "es"
+    ? h("div", { class: "accents" }, ...["á", "é", "í", "ó", "ú", "ü", "ñ"].map((ch) =>
+        h("button", {
+          class: "chip accent", type: "button", "aria-label": `Type ${ch}`,
+          onpointerdown: (e: Event) => e.preventDefault(),
+          onclick: () => {
+            const a = input.selectionStart ?? input.value.length;
+            const b = input.selectionEnd ?? a;
+            input.value = input.value.slice(0, a) + ch + input.value.slice(b);
+            input.setSelectionRange(a + 1, a + 1);
+            input.focus();
+          },
+        }, ch)))
+    : null;
+  shell(run, w, accents ? [input, accents, area] : [input, area]);
   input.focus();
 }
 
@@ -312,14 +345,14 @@ function practiceIds(mode: Mode, ids: string[]) {
 
 // ---------- Progress ----------
 function progressScreen() {
-  const trouble = WORDS.filter((w) => progress[w.id]?.state === "trouble")
+  const trouble = listWords().filter((w) => progress[w.id]?.state === "trouble")
     .sort((a, b) => progress[b.id].misses - progress[a.id].misses);
   mount(
-    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, "📊 Progress")),
-    ...([1, 2, 3] as Level[]).map((l) => {
+    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, list() === "es" ? "📊 Progress · Español" : "📊 Progress · English")),
+    ...LEVELS[list()].map((l) => {
       const c = counts([l]);
       return h("div", { class: "card", style: "margin-top:14px" },
-        h("div", { class: "row between" }, h("b", {}, `🐝 ${LEVEL_NAMES[l]}`), h("span", { class: "muted" }, `${c.known} known · ${c.trouble} trouble · ${c.fresh} new`)),
+        h("div", { class: "row between" }, h("b", {}, `🐝 ${LEVEL_NAMES[list()][l]}`), h("span", { class: "muted" }, `${c.known} known · ${c.trouble} trouble · ${c.fresh} new`)),
         h("div", { class: "levelbar" },
           h("i", { class: "k", style: `width:${(c.known / c.total) * 100}%` }),
           h("i", { class: "t", style: `width:${(c.trouble / c.total) * 100}%` })));
@@ -336,35 +369,55 @@ function progressScreen() {
 
 // ---------- Settings ----------
 function settingsScreen() {
-  const voices = getVoices();
+  const es = list() === "es";
+  const voices = getVoices(list());
+  const current = es ? settings.esVoiceURI : settings.voiceURI;
   const voiceSel = h("select", {
-    onchange: (e: Event) => updateSettings({ voiceURI: (e.target as HTMLSelectElement).value || null }),
+    onchange: (e: Event) => {
+      const v = (e.target as HTMLSelectElement).value || null;
+      updateSettings(es ? { esVoiceURI: v } : { voiceURI: v });
+    },
   }, h("option", { value: "" }, "Automatic"),
-    ...voices.map((v) => h("option", { value: v.voiceURI, selected: v.voiceURI === settings.voiceURI }, `${v.name} (${v.lang})`)));
+    ...voices.map((v) => h("option", { value: v.voiceURI, selected: v.voiceURI === current }, `${v.name} (${v.lang})`)));
   const rateLabel = h("span", {}, `${settings.rate.toFixed(2)}×`);
+  const listName = es ? "Español" : "English";
   mount(
-    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, "⚙️ Settings")),
-    h("label", { class: "field" }, "🗓️ Bee date",
-      h("input", { type: "date", value: settings.beeDate, onchange: (e: Event) => updateSettings({ beeDate: (e.target as HTMLInputElement).value || settings.beeDate }) })),
-    h("label", { class: "field" }, "🗣️ Voice", voiceSel),
+    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, `⚙️ Settings · ${listName}`)),
+    h("label", { class: "field" }, `🗓️ ${listName} bee date`,
+      h("input", {
+        type: "date", value: beeDate(),
+        onchange: (e: Event) => {
+          const v = (e.target as HTMLInputElement).value;
+          if (v) updateSettings(es ? { esBeeDate: v } : { beeDate: v });
+        },
+      })),
+    h("label", { class: "field" }, `🗣️ ${listName} voice`, voiceSel),
+    voices.length ? null : h("p", { class: "muted" }, es
+      ? "No Spanish voice found on this device. On iPad: Settings → Accessibility → Spoken Content → Voices → Spanish."
+      : "No English voice found on this device."),
     h("label", { class: "field" }, h("span", {}, "🐢 Speed ", rateLabel),
       h("input", {
         type: "range", min: 0.6, max: 1.2, step: 0.05, value: settings.rate,
         oninput: (e: Event) => { const r = Number((e.target as HTMLInputElement).value); updateSettings({ rate: r }); rateLabel.textContent = `${r.toFixed(2)}×`; },
       })),
-    h("button", { class: "btn navy block", onclick: () => speak("rendezvous. The friends planned a rendezvous at the park.") }, "🔊 TEST VOICE"),
+    h("button", {
+      class: "btn navy block",
+      onclick: () => es
+        ? speak("mariposa. Una mariposa se posó en la flor.", { lang: "es" })
+        : speak("rendezvous. The friends planned a rendezvous at the park."),
+    }, "🔊 TEST VOICE"),
     h("div", { style: "height:30px" }),
     h("button", {
       class: "btn white block",
       onclick: () => {
-        if (!confirm("Erase all progress on this device?")) return;
-        resetProgress();
-        localStorage.removeItem("sb.v1.today");
-        progress = {};
+        if (!confirm(`Erase all ${listName} progress on this device?`)) return;
+        for (const w of listWords()) delete progress[w.id];
+        saveProgress(progress);
+        localStorage.removeItem(todayStorageKey(list()));
         toast("Progress reset");
         home();
       },
-    }, "🗑️ RESET PROGRESS"),
+    }, `🗑️ RESET ${listName.toUpperCase()} PROGRESS`),
   );
 }
 
