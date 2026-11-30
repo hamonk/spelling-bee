@@ -18,7 +18,12 @@ export function h<K extends keyof HTMLElementTagNameMap>(
   return el;
 }
 
+let keyHandler: ((e: KeyboardEvent) => void) | null = null;
+window.addEventListener("keydown", (e) => keyHandler?.(e));
+export const setKeyHandler = (fn: ((e: KeyboardEvent) => void) | null) => (keyHandler = fn);
+
 export function mount(...nodes: (Node | null)[]) {
+  keyHandler = null;
   const app = document.getElementById("app")!;
   app.replaceChildren(h("div", { class: "screen" }, ...nodes.filter((n): n is Node => n !== null)));
   window.scrollTo(0, 0);

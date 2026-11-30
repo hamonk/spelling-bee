@@ -9,7 +9,9 @@ import { loadProgress, loadSettings, saveProgress, saveSettings, type Settings }
 import {
   configureSpeech, getVoices, initVoices, isSpeechSupported, sayWord, setSpeakingListener, speak,
 } from "./speech";
-import { h, mount } from "./ui/dom";
+import { h, mount, setKeyHandler } from "./ui/dom";
+import { createKeyboard } from "./ui/keyboard";
+import { BACKSPACE, editAnswer } from "./logic/typing";
 import { cheer, confetti, shake, toast } from "./ui/fx";
 
 let progress: Progress = loadProgress();
@@ -218,42 +220,49 @@ function afterMiss(run: Run, w: WordEntry, typed: string | null, area: HTMLEleme
 }
 
 function typeIt(run: Run, w: WordEntry) {
-  const input = h("input", {
-    class: "answer", type: "text", autocomplete: "off", autocorrect: "off", autocapitalize: "off",
-    spellcheck: false, enterkeyhint: "done", "aria-label": "Type the spelling", placeholder: "type it here…",
-  });
+  let value = "";
+  let done = false;
+  const text = h("span", { class: "answer-text" });
+  const answer = h("div", { class: "answer", role: "textbox", "aria-label": "Your spelling", "aria-live": "polite" },
+    text, h("span", { class: "caret" }));
+  const render = () => {
+    text.textContent = value;
+    answer.classList.toggle("empty", !value);
+  };
   const area = h("div", {});
   const check = () => {
-    if (!input.value.trim()) return shake(input);
-    const ok = isCorrect(input.value, w, strictFor(w));
-    input.disabled = true;
+    if (done) return;
+    if (!value.trim()) return shake(answer);
+    done = true;
+    setKeyHandler(null);
+    const ok = isCorrect(value, w, strictFor(w));
+    answer.classList.add("locked");
     record(run, w, ok);
     if (ok) {
       celebrate();
       setTimeout(() => question(run), 1100);
     } else {
-      shake(input);
-      afterMiss(run, w, input.value.trim(), area);
+      shake(answer);
+      afterMiss(run, w, value.trim(), area);
     }
   };
-  input.addEventListener("keydown", (e) => { if (e.key === "Enter") check(); });
+  const onKey = (key: string) => {
+    if (done) return;
+    value = editAnswer(value, key);
+    render();
+  };
+  const keyboard = createKeyboard(w.lang, onKey);
   area.append(h("button", { class: "btn block", onclick: check }, "CHECK ✓"));
-  const accents = w.lang === "es"
-    ? h("div", { class: "accents" }, ...["á", "é", "í", "ó", "ú", "ü", "ñ"].map((ch) =>
-        h("button", {
-          class: "chip accent", type: "button", "aria-label": `Type ${ch}`,
-          onpointerdown: (e: Event) => e.preventDefault(),
-          onclick: () => {
-            const a = input.selectionStart ?? input.value.length;
-            const b = input.selectionEnd ?? a;
-            input.value = input.value.slice(0, a) + ch + input.value.slice(b);
-            input.setSelectionRange(a + 1, a + 1);
-            input.focus();
-          },
-        }, ch)))
-    : null;
-  shell(run, w, accents ? [input, accents, area] : [input, area]);
-  input.focus();
+  shell(run, w, [answer, keyboard, area]);
+  render();
+  setKeyHandler((e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "Enter") return check();
+    if (e.key === BACKSPACE || e.key === " " || [...e.key].length === 1) {
+      e.preventDefault();
+      onKey(e.key);
+    }
+  });
 }
 
 function shuffle<T>(a: T[]): T[] {
