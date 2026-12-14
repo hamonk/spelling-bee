@@ -2,7 +2,7 @@ abarcar|Contener, incluir o comprender varias cosas al mismo tiempo.|El curso ti
 abdomen|Parte del cuerpo situada entre el tórax y la pelvis, donde están varios órganos importantes.|El médico revisó el abdomen del paciente durante la consulta.
 abecedario|Conjunto ordenado de las letras de un idioma.|Aprendí el abecedario en la escuela.
 abolir|Eliminar una ley, costumbre o práctica.|El país decidió abolir una ley injusta.
-abrasivo|(Que sirve para desgastar o pulir una superficie.|Usamos un material abrasivo para limpiar la mancha.
+abrasivo|Que sirve para desgastar o pulir una superficie.|Usamos un material abrasivo para limpiar la mancha.
 abrazo|Acción de rodear a alguien con los brazos como muestra de cariño o afecto.|Su abuela le dio un abrazo muy fuerte al verlo llegar.
 abrocharte|Sujetarte, cerrarte o asegurarte algo mediante botones, broches, cierres u otro mecanismo parecido.|Antes de subir al juego mecánico, debes abrocharte bien el cinturón de seguridad.
 absorbible|Que puede ser absorbido o atraído y retenido por un cuerpo en su interior.|El papel de cocina es muy absorbible y limpia rápido el agua que se cayó.
@@ -25,7 +25,7 @@ acérrimo|Muy fuerte o firme, especialmente cuando se habla de una oposición o 
 acharolado|Que tiene un brillo parecido al del charol.|Tienes que usar cinturón acharolado para que combine perfectamente con los zapatos.
 acíbar|Sustancia amarga que se obtiene de algunas plantas, especialmente del aloe.|El acíbar tiene un sabor muy amargo.
 aclamación|Manifestación de entusiasmo o aprobación mediante gritos o aplausos.|El campeón fue recibido con una gran aclamación.
-acolchado|Describe cualquier superficie que presenta una forma similar a la de un colchón o que tiene una textura blanda y abultada.|Mi abuela me enseñó cómo hacer el alcolchado de los cojines.
+acolchado|Describe cualquier superficie que presenta una forma similar a la de un colchón o que tiene una textura blanda y abultada.|Mi abuela me enseñó cómo hacer el acolchado de los cojines.
 acólito|Persona que sigue a todas partes a un líder o a un amigo, actuando como su ayudante o "mano derecha".|Laura y su acólito se encargaron de todos los arreglos de la fiesta
 acomodación|Acción y efecto de acomodar|La acomodación del enfermo es importante para que mejore.
 acondicionador|Producto que ayuda a suavizar y cuidar el cabello.|Después del champú, usó acondicionador para desenredar el cabello.
@@ -302,7 +302,7 @@ cinematografía|Arte, técnica y actividad relacionadas con la realización y pr
 cinturón|Banda o tira que se usa para sujetar la ropa a la cintura.|El cinturón marrón combinaba con sus zapatos.
 círculo|Figura geométrica plana limitada por una circunferencia.|El maestro dibujó un círculo en el pizarrón.
 circunferencia|Línea curva cerrada cuyos puntos están a la misma distancia del centro.|Dibujé una circunferencia con un compás.
-circunscripción|Acción de limitar algo a determinados|La investigación se realizó dentro de una circunscripción determinada.
+circunscripción|Acción de limitar algo a determinados límites.|La investigación se realizó dentro de una circunscripción determinada.
 ciudad|Población grande con muchos edificios y habitantes.|La ciudad estaba iluminada durante la celebración.
 claridad|Efecto que causa la luz al iluminar un espacio.|La claridad de la mañana entró por mi ventana.
 clave|Fundamental o que sirve para explicar algo.|La investigación fue clave para resolver el misterio.
@@ -365,7 +365,7 @@ desplomarse|Caer de repente.|El castillo de arena comenzó a desplomarse.
 detalle|Parte pequeña o característica particular de algo.|El detalle dorado hacía más elegante el vestido.
 diabético|Perteneciente o relativo a la diabetes; también, persona que padece esta enfermedad.|El paciente diabético revisaba regularmente su nivel de glucosa.
 diacrítico|Signo que distingue una letra o una palabra.|La tilde es un signo diacrítico.
-diacronía|Desarrollo o sucesión de hechos a (través del tiempo.|La lingüista estudió la diacronía del español.
+diacronía|Desarrollo o sucesión de hechos a través del tiempo.|La lingüista estudió la diacronía del español.
 diafragma|Músculo que separa el tórax del abdomen y ayuda a respirar.|El médico explicó cómo funciona el diafragma.
 dialéctico|Perteneciente o relativo a la dialéctica, método de razonamiento basado en la confrontación y análisis de ideas opuestas.|El análisis dialéctico permitió comparar las dos posiciones antes de llegar a una conclusión.
 diciembre|Duodécimo y último mes del año, que tiene treinta y un días.|En diciembre muchas familias se reúnen para celebrar las fiestas de fin de año.
@@ -412,7 +412,7 @@ endocrinólogo|Médico especializado en las glándulas y las hormonas.|El endocr
 energúmeno|Persona que actúa con mucha violencia o furia.|El hombre actuó como un energúmeno durante la discusión.
 enfurruñarse|Ponerse de mal humor o enojarse.|Mi hermano suele enfurruñarse cuando Ipierde un juego.
 enhorabuena|Expresión para felicitar a alguien por Jun suceso feliz o un logro.|¡Enhorabuena por ganar la medalla en la carrera de la escuela!
-enjaretar|Hacer o decir algo rápidamente o sin (mucho cuidado.|Tuve que enjaretar la tarea antes de salir.
+enjaretar|Hacer o decir algo rápidamente o sin mucho cuidado.|Tuve que enjaretar la tarea antes de salir.
 enladrillado|Suelo o pared cubierto de ladrillos.|El patio de la casa de mi abuelita tiene un enladrillado de color rojo muy bonito.
 ensalada|Hortaliza o conjunto de hortalizas mezcladas, cortadas en trozos y aderezadas con sal, aceite, vinagre y otros ingredientes.|La ensalada que preparó mi hermana estaba deliciosa
 ensuciado|Que ha quedado sucio o ha perdido su limpieza debido al contacto con alguna sustancia.|El mantel ensuciado durante la cena fue llevado inmediatamente a la lavandería.
@@ -454,7 +454,7 @@ esquizofrénico|Relacionado con la esquizofrenia, un trastorno mental que puede 
 estación|Cada una de las cuatro partes en que se divide el año; también, lugar destinado a la parada o salida de determinados medios de transporte.|La estación de tren estaba llena de viajeros aquella mañana.
 estancia|Permanencia en un lugar durante cierto tiempo.|La estancia en el hotel fue agradable.
 estequiometría|Estudio de las relaciones cuantitativas entre las sustancias que intervienen en una reacción química.|La estequiometría permitió calcular las cantidades necesarias de los reactivos.
-estereotipado|Algo que se repite sin variaciones o que sigue una idea fija y simplificada sobre alguien o algo.|Es mejor conocer a las personas por como son de verdad, en lugar de creer en un concepto muy esteriotipado.
+estereotipado|Algo que se repite sin variaciones o que sigue una idea fija y simplificada sobre alguien o algo.|Es mejor conocer a las personas por como son de verdad, en lugar de creer en un concepto muy estereotipado.
 estero|Terreno bajo y pantanoso que suele llenarse de agua; también, brazo o entrada de agua en determinadas zonas costeras.|Numerosas aves encontraron alimento en el estero cercano a la costa.
 estimar|Sentir aprecio o afecto por algo o alguien.|Con el tiempo aprendí a estimar a la maestra.
 estrafalario|Extraño o extravagante.|El actor apareció con un sombrero muy estrafalario.
@@ -479,7 +479,7 @@ expósito|Niño recién nacido abandonado y cuyo origen se desconoce.|La novela 
 expropiación|Acción de quitarle legalmente a alguien algo que le pertenece (como una casa o terreno) por un motivo de utilidad para todos.|La expropiación del terreno sirvió para que pudieran construir un nuevo parque infantil.
 exterior|Que está por la parte de fuera.|El exterior del coco es áspero.
 extracción|Acción de sacar algo que está metido o hundido dentro de otra cosa.|El dentista hizo la extracción de mi diente de leche porque ya se movía mucho.
-extralingüístico|Que no pertenece propiamente al ám|El contexto extralingüístico contribuyó a comprender el mensaje.
+extralingüístico|Que no pertenece propiamente al ámbito lingüístico.|El contexto extralingüístico contribuyó a comprender el mensaje.
 extraversión|Condición de la persona que se distingue por su inclinación hacia el mundo exterior, por la facilidad para las relaciones sociales y por su carácter abierto.|Gracias a su extraversión, Luis hizo muchos amigos nuevos el primer día de clases.
 fácil|Que puede hacerse sin dificultad.|El ejercicio parecía fácil al principio.
 facsímile|Perfecta reproducción o imitación de un escrito, dibujo, firma o libro. Es una copia exacta que se parece mucho al original.|En el museo vimos un facsímile del mapa antiguo para no dañar el papel original.
@@ -611,7 +611,7 @@ incapacitación|Acto de privar a alguien de su capacidad legal o física para re
 incivilizado|Que no tiene civilización, o que se comporta de manera grosera y sin educación.|No seas incivilizado y recuerda decir "por favor" y "gracias".
 inclinación|Acción de inclinarse; también, preferencia o tendencia hacia algo.|La inclinación de la torre era muy visible.
 incomprensivo|Que no comprende o no muestra comprensión hacia los demás.|El hombre fue incomprensivo con el niño.
-inconmensurable|Que no puede medirse o valorarse ad|El impacto cultural de la obra parecía inconmensurable.
+inconmensurable|Que no puede medirse o valorarse adecuadamente.|El impacto cultural de la obra parecía inconmensurable.
 incursión|Entrada en un lugar o actividad, generalmente de manera breve.|Hicimos una pequeña incursión en el bosque.
 inderogabilidad|Cualidad de una norma que no puede ser anulada o modificada.|La ley establece la inderogabilidad de esa norma.
 indigestible|Que no se puede digerir, o que es muy difícil de comprender o aceptar.|El alimento resultó indigestible debido a su alto contenido de grasa.
@@ -643,7 +643,7 @@ insonorizar|Acondicionar un lugar para que no entren ni salgan sonidos de él.|E
 instituto|Centro de enseñanza o investigación.|El instituto organizó una feria científica.
 insurrección|Levantamiento, sublevación o rebelión de un pueblo o nación.|En el cuento, los juguetes hicieron una pequeña insurrección para pedir que los guardaran en una caja más limpia.
 interacción|Acción que ocurre cuando dos o más personas o cosas actúan entre sí.|El juego permite la interacción entre los niños.
-intersubjetividad|Cualidad de lo que ocurre o se estable|La intersubjetividad desempeña un papel importante en ciertas corrientes filosóficas.
+intersubjetividad|Cualidad de lo que ocurre o se establece entre dos o más sujetos.|La intersubjetividad desempeña un papel importante en ciertas corrientes filosóficas.
 intransigente|Que no cede ni acepta la opinión o deseos de los demás.|No seas tan intransigente y deja que tu hermanito elija también una película para ver juntos.
 introspección|Observación interna de los propios pensamientos, sentimientos o estados de ánimo.|Hacer un momento de introspección me ayuda a entender por qué me sentí triste hoy en la escuela.
 intrusismo|Ejercicio de actividades profesionales sin autorización.|Denunciaron un caso de intrusismo laboral.
@@ -929,7 +929,7 @@ presagia|Anuncia o hace suponer que algo sucederá en el futuro.|El cielo cubier
 presente|Que está delante o existe actualmente.|El estudiante presente respondió correctamente.
 pretérito|Pasado o perteneciente al tiempo pasado.|El recuerdo pretérito volvió a su memoria.
 prevalencia|Proporción o frecuencia con que algo existe o aparece en un grupo.|El estudio calculó la prevalencia de la enfermedad.
-prevaricación|Delito de un funcionario que dicta (una resolución injusta a sabiendas.|El libro explicaba qué significa la prevaricación.
+prevaricación|Delito de un funcionario que dicta una resolución injusta a sabiendas.|El libro explicaba qué significa la prevaricación.
 primavera|Estación del año que sigue al invierno.|La primavera llenó el campo de flores.
 principalmente|Primeramente, antes que todo, con antelación o preferencia.|Llegó para aprender y principalmente para ayudar.
 probable|Que puede suceder o ser cierto.|El resultado probable ya era conocido.
@@ -964,7 +964,7 @@ real|Que tiene existencia verdadera y efectiva.|Mi abuelo encontró una moneda r
 rebuznar|Emitir el asno o el burro su voz característica.|El burro comenzó a rebuznar cuando escuchó acercarse a los otros animales.
 recado|Mensaje o respuesta que de palabra se da o se envía a alguien.|Si no estás te dejaré el recado en el contestador.
 reciente|Que ocurrió hace poco tiempo.|El reciente descubrimiento causó interés científico.
-recital|Lectura o interpretación pública de (música o poesía.|El recital de piano fue un éxito.
+recital|Lectura o interpretación pública de música o poesía.|El recital de piano fue un éxito.
 recreativo|Que sirve para entretener o divertir.|El parque recreativo abrió durante el verano.
 redecilla|Red pequeña y fina utilizada para sujetar, cubrir o contener algo, especialmente el cabello.|La bailarina recogió su cabello con una redecilla antes de la presentación.
 reembolso|Devolución de una cantidad de dinero que se había pagado.|La tienda hizo un reembolso por el producto defectuoso.
@@ -1031,7 +1031,7 @@ septuagenario|Persona que tiene entre 70 y 79 años.|El señor septuagenario cam
 serenidad|Tranquilidad y calma de ánimo.|La maestra hablaba con serenidad.
 serie|Conjunto de cosas que se suceden unas a otras y que están relacionadas entre sí.|Mi serie favorita trata sobre las aventuras de un grupo de amigos.
 servir|Ser útil o desempeñar una función.|Este cuchillo puede servir para cortar pan.
-sextilfa|Combinación métrica de seis versos cortos, generalmente octosílabos.|El poeta compuso una sextilla de versos octosílabos para expresar sus sentimientos sobre la naturaleza.
+sextilla|Combinación métrica de seis versos cortos, generalmente octosílabos.|El poeta compuso una sextilla de versos octosílabos para expresar sus sentimientos sobre la naturaleza.
 sidrería|Lugar donde se fabrica o vende sidra; en algunos lugares, establecimiento donde se consume.|Fuimos a una sidrería durante el viaje.
 siempre|En todo tiempo o en toda ocasión.|Siempre llega temprano al trabajo.
 simple|Sencillo o sin complicación.|El problema tenía una solución simple.
@@ -1118,7 +1118,7 @@ triunfo|Acción y efecto de triunfar. Éxito en cualquier empeño.|Su triunfo fu
 triunvirato|Junta de tres personas que ejercen juntas una misma autoridad o cargo, como sucedía en la antigua Roma.|Los tres amigos hicieron un triunvirato para cuidar el jardín de la escuela.
 tropezón|Acción de tropezar o golpearse accidentalmente con un obstáculo mientras se camina.|Un tropezón en la escalera hizo que perdiera momentáneamente el equilibrio.
 trotskismo|Doctrina política basada en las ideas de León Trotsky, que defiende la revolución permanente.|En la clase de historia aprendimos que el trotskismo es una forma de pensar sobre la política.
-tuétano|Sustancia grasa y blanda que se encuentra en el interior de los huesos de los animales.|Mi abuelito dice que el tuétano es muy (nutritivo y le da buen sabor al caldo.
+tuétano|Sustancia grasa y blanda que se encuentra en el interior de los huesos de los animales.|Mi abuelito dice que el tuétano es muy nutritivo y le da buen sabor al caldo.
 tumbona|Silla larga y reclinable para descansar.|La tumbona estaba junto a la piscina.
 turco|Natural de Turquía.|Tengo un amigo turco.
 ucraniano|Natural de Ucrania o relacionado con ese país.|El músico ucraniano ofreció un concierto.

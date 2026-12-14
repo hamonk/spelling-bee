@@ -33,4 +33,15 @@ describe("words-es2027.json", () => {
       for (const t of w.traps) expect(normalizeStrict(t), w.word).not.toBe(normalizeStrict(w.word));
     }
   });
+
+  it("matches every word in its example sentence and has balanced parentheses", () => {
+    for (const w of ES2027) {
+      expect(w.sentence.toLowerCase(), w.word).toContain(w.word.toLowerCase());
+      for (const f of ["word", "definition", "sentence"] as const) {
+        const opens = (w[f].match(/\(/g) ?? []).length;
+        const closes = (w[f].match(/\)/g) ?? []).length;
+        expect(opens, `${w.word}.${f}`).toBe(closes);
+      }
+    }
+  });
 });

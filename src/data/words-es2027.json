@@ -75,7 +75,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "(Que sirve para desgastar o pulir una superficie.",
+  "definition": "Que sirve para desgastar o pulir una superficie.",
   "sentence": "Usamos un material abrasivo para limpiar la mancha.",
   "origin": "",
   "traps": [
@@ -467,7 +467,7 @@
   "sayAs": null,
   "partOfSpeech": "",
   "definition": "Describe cualquier superficie que presenta una forma similar a la de un colchón o que tiene una textura blanda y abultada.",
-  "sentence": "Mi abuela me enseñó cómo hacer el alcolchado de los cojines.",
+  "sentence": "Mi abuela me enseñó cómo hacer el acolchado de los cojines.",
   "origin": "",
   "traps": [
    "acólchado",
@@ -5175,7 +5175,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Acción de limitar algo a determinados",
+  "definition": "Acción de limitar algo a determinados límites.",
   "sentence": "La investigación se realizó dentro de una circunscripción determinada.",
   "origin": "",
   "traps": [
@@ -6246,7 +6246,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Desarrollo o sucesión de hechos a (través del tiempo.",
+  "definition": "Desarrollo o sucesión de hechos a través del tiempo.",
   "sentence": "La lingüista estudió la diacronía del español.",
   "origin": "",
   "traps": [
@@ -7045,7 +7045,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Hacer o decir algo rápidamente o sin (mucho cuidado.",
+  "definition": "Hacer o decir algo rápidamente o sin mucho cuidado.",
   "sentence": "Tuve que enjaretar la tarea antes de salir.",
   "origin": "",
   "traps": [
@@ -7760,7 +7760,7 @@
   "sayAs": null,
   "partOfSpeech": "",
   "definition": "Algo que se repite sin variaciones o que sigue una idea fija y simplificada sobre alguien o algo.",
-  "sentence": "Es mejor conocer a las personas por como son de verdad, en lugar de creer en un concepto muy esteriotipado.",
+  "sentence": "Es mejor conocer a las personas por como son de verdad, en lugar de creer en un concepto muy estereotipado.",
   "origin": "",
   "traps": [
    "estereotípado",
@@ -8184,7 +8184,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Que no pertenece propiamente al ám",
+  "definition": "Que no pertenece propiamente al ámbito lingüístico.",
   "sentence": "El contexto extralingüístico contribuyó a comprender el mensaje.",
   "origin": "",
   "traps": [
@@ -10428,7 +10428,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Que no puede medirse o valorarse ad",
+  "definition": "Que no puede medirse o valorarse adecuadamente.",
   "sentence": "El impacto cultural de la obra parecía inconmensurable.",
   "origin": "",
   "traps": [
@@ -10972,7 +10972,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Cualidad de lo que ocurre o se estable",
+  "definition": "Cualidad de lo que ocurre o se establece entre dos o más sujetos.",
   "sentence": "La intersubjetividad desempeña un papel importante en ciertas corrientes filosóficas.",
   "origin": "",
   "traps": [
@@ -15834,7 +15834,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Delito de un funcionario que dicta (una resolución injusta a sabiendas.",
+  "definition": "Delito de un funcionario que dicta una resolución injusta a sabiendas.",
   "sentence": "El libro explicaba qué significa la prevaricación.",
   "origin": "",
   "traps": [
@@ -16429,7 +16429,7 @@
   "alternates": [],
   "sayAs": null,
   "partOfSpeech": "",
-  "definition": "Lectura o interpretación pública de (música o poesía.",
+  "definition": "Lectura o interpretación pública de música o poesía.",
   "sentence": "El recital de piano fue un éxito.",
   "origin": "",
   "traps": [
@@ -17561,8 +17561,8 @@
   ]
  },
  {
-  "id": "es2027-sextilfa",
-  "word": "sextilfa",
+  "id": "es2027-sextilla",
+  "word": "sextilla",
   "lang": "es",
   "level": 1,
   "alternates": [],
@@ -17572,9 +17572,9 @@
   "sentence": "El poeta compuso una sextilla de versos octosílabos para expresar sus sentimientos sobre la naturaleza.",
   "origin": "",
   "traps": [
-   "séxtilfa",
-   "cextilfa",
-   "sextilfá"
+   "cextilla",
+   "sextillá",
+   "sixtilla"
   ]
  },
  {
@@ -19048,7 +19048,7 @@
   "sayAs": null,
   "partOfSpeech": "",
   "definition": "Sustancia grasa y blanda que se encuentra en el interior de los huesos de los animales.",
-  "sentence": "Mi abuelito dice que el tuétano es muy (nutritivo y le da buen sabor al caldo.",
+  "sentence": "Mi abuelito dice que el tuétano es muy nutritivo y le da buen sabor al caldo.",
   "origin": "",
   "traps": [
    "tuetano",
