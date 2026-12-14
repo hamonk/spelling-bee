@@ -112,7 +112,7 @@ function home() {
     h("h2", {}, "Extra practice"),
     h("div", { class: "row" },
       h("button", { class: "btn navy small", disabled: !c.trouble, onclick: () => start("type", { only: "trouble" }) }, `🔥 Trouble words (${c.trouble})`),
-      h("button", { class: "btn white small", disabled: !c.known, onclick: () => start("type", { only: "known" }, 1000) }, `✅ Known check (${c.known})`)),
+      h("button", { class: "btn white small", disabled: !c.known, onclick: () => start("type", { only: "known" }, c.known) }, `✅ Known check (${c.known})`)),
     h("div", { class: "row", style: "margin-top:22px;justify-content:center" },
       h("button", { class: "link", onclick: progressScreen }, "📊 Progress"),
       h("button", { class: "link", onclick: settingsScreen }, "⚙️ Settings")),
