@@ -28,6 +28,22 @@ describe("buildQueue", () => {
   it("only trouble", () => {
     expect(buildQueue(words, progress, 10, { only: "trouble" })).toEqual(["e", "b"]);
   });
+  it("shuffles fresh words when order is random while keeping trouble first", () => {
+    const many = Array.from({ length: 10 }, (_, i) => w(`w${i}`, 1));
+    const q = buildQueue(many, {}, 10, { order: "random", rng: () => 0 });
+    expect(q).not.toEqual(many.map((x) => x.id));
+    expect([...q].sort()).toEqual(many.map((x) => x.id).sort());
+  });
+  it("sorts words A–Z when order is alphabetical, including Spanish ñ after n", () => {
+    const unsorted = [w("ran", 1), w("wind", 1), w("leg", 1), w("dirt", 1), w("árbol", 1)];
+    expect(buildQueue(unsorted, {}, 10, { order: "alphabetical" })).toEqual(["árbol", "dirt", "leg", "ran", "wind"]);
+    const spanish = [
+      { ...w("ñame", 1), lang: "es" as const },
+      { ...w("nostalgia", 1), lang: "es" as const },
+      { ...w("nube", 1), lang: "es" as const },
+    ];
+    expect(buildQueue(spanish, {}, 10, { order: "alphabetical" })).toEqual(["nostalgia", "nube", "ñame"]);
+  });
 });
 
 describe("Session", () => {

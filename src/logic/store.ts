@@ -1,26 +1,25 @@
-import type { Lang, Level } from "../data/types";
+import type { Level, ListId } from "../data/types";
+import type { WordOrder } from "./queue";
 import type { Progress } from "./review";
 
 export interface Settings {
-  list: Lang;
-  beeDate: string;
+  list: ListId;
   voiceURI: string | null;
   rate: number;
   length: 10 | 20 | 40;
+  order: WordOrder;
   levels: Level[];
-  esBeeDate: string;
   esVoiceURI: string | null;
   esLevels: Level[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  list: "en",
-  beeDate: "2026-12-02",
+  list: "es2027",
   voiceURI: null,
   rate: 0.9,
   length: 20,
+  order: "random",
   levels: [1, 2, 3],
-  esBeeDate: "2026-12-02",
   esVoiceURI: null,
   esLevels: [1, 2, 3, 4],
 };
