@@ -34,9 +34,9 @@ describe("buildQueue", () => {
     expect(q).not.toEqual(many.map((x) => x.id));
     expect([...q].sort()).toEqual(many.map((x) => x.id).sort());
   });
-  it("keeps list order when order is alphabetical", () => {
-    const many = Array.from({ length: 6 }, (_, i) => w(`w${i}`, 1));
-    expect(buildQueue(many, {}, 6, { order: "alphabetical" })).toEqual(many.map((x) => x.id));
+  it("sorts words A–Z when order is alphabetical, even if input is unsorted", () => {
+    const unsorted = [w("ran", 1), w("wind", 1), w("leg", 1), w("dirt", 1), w("árbol", 1)];
+    expect(buildQueue(unsorted, {}, 10, { order: "alphabetical" })).toEqual(["árbol", "dirt", "leg", "ran", "wind"]);
   });
 });
 
