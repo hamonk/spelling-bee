@@ -1,9 +1,8 @@
 import "./styles.css";
-import { LEVELS, LEVEL_NAMES, WORD_LISTS, WORDS_BY_ID } from "./data/index";
-import type { Lang, Level, WordEntry } from "./data/types";
+import { LEVELS, LEVEL_NAMES, LIST_LANG, WORD_LISTS, WORDS_BY_ID } from "./data/index";
+import type { Lang, Level, ListId, WordEntry } from "./data/types";
 import { diffLetters, isCorrect, normalize } from "./logic/answer";
-import { beeLabel, studyDaysLeft, todaysGoal } from "./logic/goal";
-import { Session, buildQueue, type QueueOptions } from "./logic/queue";
+import { Session, buildQueue, type QueueOptions, type WordOrder } from "./logic/queue";
 import { applyResult, type Mode, type Progress } from "./logic/review";
 import { loadProgress, loadSettings, saveProgress, saveSettings, type Settings } from "./logic/store";
 import {
@@ -32,11 +31,21 @@ function updateSettings(patch: Partial<Settings>) {
   configureSpeech(settings);
 }
 
-const list = (): Lang => settings.list;
+const LIST_META: { id: ListId; label: string; short: string }[] = [
+  { id: "es2027", label: "🇪🇸 Guía 2027", short: "Guía 2027" },
+  { id: "es", label: "🇪🇸 Español", short: "Español" },
+  { id: "en", label: "🇺🇸 English", short: "English" },
+];
+
+const list = (): ListId => settings.list;
+const listLang = (): Lang => LIST_LANG[list()];
+const listLabel = (id: ListId = list()) => LIST_META.find((m) => m.id === id)!.short;
 const listWords = () => WORD_LISTS[list()];
-const beeDate = () => (list() === "es" ? settings.esBeeDate : settings.beeDate);
-const activeLevels = () => (list() === "es" ? settings.esLevels : settings.levels);
-const levelName = (w: { level: Level; lang: Lang }) => LEVEL_NAMES[w.lang][w.level];
+const activeLevels = (): Level[] => {
+  const l = list();
+  return l === "es2027" ? LEVELS.es2027 : l === "es" ? settings.esLevels : settings.levels;
+};
+const levelName = (w: { level: Level }) => LEVEL_NAMES[list()][w.level];
 const strictFor = (w: WordEntry) => ({ strictAccents: w.lang === "es" });
 
 function counts(levels?: Level[]) {
@@ -51,67 +60,45 @@ function counts(levels?: Level[]) {
   return { total: pool.length, known, trouble, fresh: pool.length - known - trouble };
 }
 
-function todayKey() {
-  const d = new Date();
-  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-}
-const todayStorageKey = (lang: Lang) => (lang === "es" ? "sb.v1.es.today" : "sb.v1.today");
-function newSeenToday(lang: Lang = list()): number {
-  try {
-    const v = JSON.parse(localStorage.getItem(todayStorageKey(lang)) ?? "null");
-    return v && v.day === todayKey() ? v.n : 0;
-  } catch {
-    return 0;
-  }
-}
-function bumpNewSeenToday(lang: Lang) {
-  localStorage.setItem(todayStorageKey(lang), JSON.stringify({ day: todayKey(), n: newSeenToday(lang) + 1 }));
-}
-
 // ---------- Home ----------
 function home() {
   const c = counts();
-  const now = new Date();
-  const days = studyDaysLeft(now, beeDate());
-  const seenToday = newSeenToday();
-  const goal = todaysGoal(c.fresh + seenToday, days);
-  const goalPct = goal ? Math.min(100, (seenToday / goal) * 100) : 100;
+  const levels = LEVELS[list()];
 
   const lengthChips = h("div", { class: "chips" },
     ...([10, 20, 40] as const).map((n) =>
       h("button", { class: `chip ${settings.length === n ? "on" : ""}`, onclick: () => { updateSettings({ length: n }); home(); } }, `${n} words`)));
-  const levelChips = h("div", { class: "chips" },
-    ...LEVELS[list()].map((l) =>
-      h("button", {
-        class: `chip ${activeLevels().includes(l) ? "on" : ""}`,
-        onclick: () => {
-          const cur = activeLevels();
-          const next = (cur.includes(l) ? cur.filter((x) => x !== l) : [...cur, l].sort()) as Level[];
-          if (next.length) updateSettings(list() === "es" ? { esLevels: next } : { levels: next });
-          home();
-        },
-      }, `🐝 ${LEVEL_NAMES[list()][l]}`)));
+  const orderChips = h("div", { class: "chips" },
+    ...([["random", "🔀 Random"], ["alphabetical", "🔤 A–Z"]] as [WordOrder, string][]).map(([ord, label]) =>
+      h("button", { class: `chip ${settings.order === ord ? "on" : ""}`, onclick: () => { updateSettings({ order: ord }); home(); } }, label)));
+  const levelChips = levels.length > 1
+    ? h("div", { class: "chips" },
+        ...levels.map((l) =>
+          h("button", {
+            class: `chip ${activeLevels().includes(l) ? "on" : ""}`,
+            onclick: () => {
+              const cur = activeLevels();
+              const next = (cur.includes(l) ? cur.filter((x) => x !== l) : [...cur, l].sort()) as Level[];
+              if (next.length) updateSettings(list() === "es" ? { esLevels: next } : { levels: next });
+              home();
+            },
+          }, `🐝 ${LEVEL_NAMES[list()][l]}`)))
+    : null;
   const listToggle = h("div", { class: "toggle", role: "tablist" },
-    ...(["en", "es"] as Lang[]).map((l) =>
+    ...LIST_META.map((m) =>
       h("button", {
-        class: `toggle-btn ${list() === l ? "on" : ""}`, role: "tab", "aria-selected": list() === l,
-        onclick: () => { if (list() !== l) { updateSettings({ list: l }); home(); } },
-      }, l === "en" ? "🇺🇸 English" : "🇪🇸 Español")));
+        class: `toggle-btn ${list() === m.id ? "on" : ""}`, role: "tab", "aria-selected": list() === m.id,
+        onclick: () => { if (list() !== m.id) { updateSettings({ list: m.id }); home(); } },
+      }, m.label)));
 
   mount(
-    h("div", { class: "topbar" }, h("span", {}, "🐝 Spelling Bee"), h("span", { class: "pill countdown" }, `🗓️ ${beeLabel(now, beeDate())}`)),
+    h("div", { class: "topbar" }, h("span", {}, "🐝 Spelling Bee")),
     listToggle,
-    h("h1", {}, list() === "es" ? "¡Vamos a deletrear!" : days > 0 ? "Let's get buzzing!" : "You've got this!"),
+    h("h1", {}, listLang() === "es" ? "¡Vamos a deletrear!" : "Let's get buzzing!"),
     h("div", { class: "hero" },
       h("div", { class: "stat" }, h("b", {}, String(c.total - c.fresh)), h("span", {}, `of ${c.total} seen`)),
       h("div", { class: "stat" }, h("b", { style: "color:var(--pink)" }, String(c.trouble)), h("span", {}, "trouble words")),
       h("div", { class: "stat" }, h("b", { style: "color:var(--green-dark)" }, String(c.known)), h("span", {}, "known"))),
-    days > 0 && c.fresh + seenToday > 0
-      ? h("div", { class: "card" },
-          h("div", { class: "row between" }, h("b", {}, "Today's goal"), h("span", { class: "muted" }, `${Math.min(seenToday, goal)} / ${goal} new words`)),
-          h("div", { class: "goalbar" }, h("i", { style: `width:${goalPct}%` })),
-          h("small", { class: "muted" }, seenToday >= goal ? "Goal done! Keep fixing trouble words. 💪" : "See every word at least once before the bee."))
-      : null,
     h("h2", {}, "Choose a game"),
     h("div", { class: "modes" }, ...MODES.map((m) =>
       h("button", { class: "btn mode", onclick: () => start(m.id, {}) },
@@ -119,6 +106,8 @@ function home() {
     h("h2", {}, "Session"),
     lengthChips,
     h("div", { style: "height:10px" }),
+    orderChips,
+    levelChips ? h("div", { style: "height:10px" }) : null,
     levelChips,
     h("h2", {}, "Extra practice"),
     h("div", { class: "row" },
@@ -134,7 +123,7 @@ function home() {
 interface Run { session: Session; mode: Mode; streak: number; correct: number }
 
 function start(mode: Mode, opts: QueueOptions, length: number = settings.length) {
-  const queue = buildQueue(listWords(), progress, length, { levels: activeLevels(), ...opts });
+  const queue = buildQueue(listWords(), progress, length, { levels: activeLevels(), order: settings.order, ...opts });
   if (!queue.length) return toast("No words to practice here!");
   const run: Run = { session: new Session(queue), mode, streak: 0, correct: 0 };
   mount(
@@ -149,7 +138,6 @@ function start(mode: Mode, opts: QueueOptions, length: number = settings.length)
 }
 
 function record(run: Run, w: WordEntry, correct: boolean) {
-  if (!progress[w.id]) bumpNewSeenToday(w.lang);
   progress[w.id] = applyResult(progress[w.id], correct, run.mode, Date.now());
   saveProgress(progress);
   run.session.record(w.id, correct);
@@ -177,15 +165,15 @@ function shell(run: Run, w: WordEntry, body: Node[]) {
       h("button", { class: "link", onclick: home }, "✕ Quit"),
       h("span", { class: "pill" }, `🔥 ${run.streak} streak`)),
     h("div", { class: "progress" }, h("i", { style: `width:${(s.index / s.total) * 100}%` })),
-    h("div", { class: "lvl" }, `${levelName(w)} · word ${s.index + 1} of ${s.total}`),
+    h("div", { class: "lvl" }, `${LEVELS[list()].length > 1 ? `${levelName(w)} · ` : ""}word ${s.index + 1} of ${s.total}`),
     speakerEl,
     h("div", { class: "hint" }, "Tap to hear it again"),
     h("div", { class: "helpers" },
       h("button", { class: "chip", onclick: () => sayWord(w, true) }, "🐢 Slower"),
       h("button", { class: "chip", onclick: () => show("Definition", w.definition) }, "📖 Definition"),
       h("button", { class: "chip", onclick: () => show("Sentence", maskSentence(w), w.sentence) }, "💬 Sentence"),
-      h("button", { class: "chip", onclick: () => show("Origin", w.origin, w.lang === "es" ? `Origen: ${w.origin}.` : `It comes from ${w.origin}.`) }, "🌍 Origin"),
-      h("button", { class: "chip", onclick: () => show("Part of speech", w.partOfSpeech) }, "🏷️ Part of speech")),
+      w.origin ? h("button", { class: "chip", onclick: () => show("Origin", w.origin, w.lang === "es" ? `Origen: ${w.origin}.` : `It comes from ${w.origin}.`) }, "🌍 Origin") : null,
+      w.partOfSpeech ? h("button", { class: "chip", onclick: () => show("Part of speech", w.partOfSpeech) }, "🏷️ Part of speech") : null),
     clue,
     ...body,
   );
@@ -357,7 +345,7 @@ function progressScreen() {
   const trouble = listWords().filter((w) => progress[w.id]?.state === "trouble")
     .sort((a, b) => progress[b.id].misses - progress[a.id].misses);
   mount(
-    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, list() === "es" ? "📊 Progress · Español" : "📊 Progress · English")),
+    h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, `📊 Progress · ${listLabel()}`)),
     ...LEVELS[list()].map((l) => {
       const c = counts([l]);
       return h("div", { class: "card", style: "margin-top:14px" },
@@ -378,8 +366,9 @@ function progressScreen() {
 
 // ---------- Settings ----------
 function settingsScreen() {
-  const es = list() === "es";
-  const voices = getVoices(list());
+  const lang = listLang();
+  const es = lang === "es";
+  const voices = getVoices(lang);
   const current = es ? settings.esVoiceURI : settings.voiceURI;
   const voiceSel = h("select", {
     onchange: (e: Event) => {
@@ -389,18 +378,11 @@ function settingsScreen() {
   }, h("option", { value: "" }, "Automatic"),
     ...voices.map((v) => h("option", { value: v.voiceURI, selected: v.voiceURI === current }, `${v.name} (${v.lang})`)));
   const rateLabel = h("span", {}, `${settings.rate.toFixed(2)}×`);
-  const listName = es ? "Español" : "English";
+  const listName = listLabel();
+  const voiceName = es ? "Spanish" : "English";
   mount(
     h("div", { class: "topbar" }, h("button", { class: "link", onclick: home }, "← Home"), h("span", {}, `⚙️ Settings · ${listName}`)),
-    h("label", { class: "field" }, `🗓️ ${listName} bee date`,
-      h("input", {
-        type: "date", value: beeDate(),
-        onchange: (e: Event) => {
-          const v = (e.target as HTMLInputElement).value;
-          if (v) updateSettings(es ? { esBeeDate: v } : { beeDate: v });
-        },
-      })),
-    h("label", { class: "field" }, `🗣️ ${listName} voice`, voiceSel),
+    h("label", { class: "field" }, `🗣️ ${voiceName} voice`, voiceSel),
     voices.length ? null : h("p", { class: "muted" }, es
       ? "No Spanish voice found on this device. On iPad: Settings → Accessibility → Spoken Content → Voices → Spanish."
       : "No English voice found on this device."),
@@ -422,7 +404,6 @@ function settingsScreen() {
         if (!confirm(`Erase all ${listName} progress on this device?`)) return;
         for (const w of listWords()) delete progress[w.id];
         saveProgress(progress);
-        localStorage.removeItem(todayStorageKey(list()));
         toast("Progress reset");
         home();
       },

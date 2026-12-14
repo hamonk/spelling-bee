@@ -1,5 +1,6 @@
-// Builds src/data/words.json from data/level{1,2,3}.txt and src/data/words-es.json from data/es/level{1..4}.txt
-// Line format: word|partOfSpeech|origin|definition|sentence[|sayAs]
+// Builds src/data/words.json from data/level{1,2,3}.txt, src/data/words-es.json from data/es/level{1..4}.txt,
+// and src/data/words-es2027.json from data/es2027/words.txt
+// Line format: word|partOfSpeech|origin|definition|sentence[|sayAs] (or word|definition|sentence for es2027)
 import { readFileSync, writeFileSync } from "node:fs";
 
 const ALTERNATES = {
@@ -143,7 +144,8 @@ function esTraps(word) {
   }
   const picked = ordered.slice(0, 3);
   if (picked.length < 3) throw new Error(`not enough traps for ${word}`);
-  return picked;
+  const cap = word[0] !== word[0].toLowerCase();
+  return picked.map((t) => (cap ? t[0].toUpperCase() + t.slice(1) : t));
 }
 
 const esOut = [];
@@ -168,6 +170,33 @@ for (const level of [1, 2, 3, 4]) {
 }
 writeFileSync("src/data/words-es.json", JSON.stringify(esOut, null, 1) + "\n");
 console.log(`wrote ${esOut.length} Spanish words`);
+
+const es2027Out = [];
+const es2027Ids = new Set();
+const es2027Lines = readFileSync("data/es2027/words.txt", "utf8").split("\n").filter((l) => l.trim());
+for (const line of es2027Lines) {
+  const [word, definition, sentence, sayAs] = line.split("|").map((s) => s.trim());
+  const baseId = `es2027-${norm(word).replace(/[^a-z]+/g, "-")}${/ñ/.test(word) ? "-n" : ""}`;
+  let id = baseId;
+  let n = 2;
+  while (es2027Ids.has(id)) id = `${baseId}-${n++}`;
+  es2027Ids.add(id);
+  es2027Out.push({
+    id,
+    word: word.normalize("NFC"),
+    lang: "es",
+    level: 1,
+    alternates: [],
+    sayAs: sayAs || null,
+    partOfSpeech: "",
+    definition,
+    sentence,
+    origin: "",
+    traps: esTraps(word),
+  });
+}
+writeFileSync("src/data/words-es2027.json", JSON.stringify(es2027Out, null, 1) + "\n");
+console.log(`wrote ${es2027Out.length} Spanish 2027 words`);
 
 const out = [];
 for (const level of [1, 2, 3]) {

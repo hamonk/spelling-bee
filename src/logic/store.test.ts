@@ -23,13 +23,16 @@ describe("store", () => {
     expect(loadProgress()).toEqual({});
     expect(loadSettings()).toEqual(DEFAULT_SETTINGS);
   });
-  it("defaults the bee date to 2026-12-02", () => expect(DEFAULT_SETTINGS.beeDate).toBe("2026-12-02"));
+  it("defaults to the 2027 Spanish list in random order", () => {
+    expect(DEFAULT_SETTINGS.list).toBe("es2027");
+    expect(DEFAULT_SETTINGS.order).toBe("random");
+  });
 });
 
 describe("store migration", () => {
-  it("fills Spanish defaults into settings saved before the toggle existed", () => {
+  it("fills new defaults into settings saved before the 2027 list and order option existed", () => {
     localStorage.setItem("sb.v1.settings", JSON.stringify({ beeDate: "2026-12-02", voiceURI: null, rate: 1, length: 10, levels: [2] }));
     const s = loadSettings();
-    expect(s).toMatchObject({ list: "en", levels: [2], rate: 1, esLevels: [1, 2, 3, 4], esBeeDate: "2026-12-02" });
+    expect(s).toMatchObject({ list: "es2027", order: "random", levels: [2], rate: 1, esLevels: [1, 2, 3, 4] });
   });
 });
