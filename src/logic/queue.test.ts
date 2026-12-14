@@ -34,9 +34,15 @@ describe("buildQueue", () => {
     expect(q).not.toEqual(many.map((x) => x.id));
     expect([...q].sort()).toEqual(many.map((x) => x.id).sort());
   });
-  it("sorts words A–Z when order is alphabetical, even if input is unsorted", () => {
+  it("sorts words A–Z when order is alphabetical, including Spanish ñ after n", () => {
     const unsorted = [w("ran", 1), w("wind", 1), w("leg", 1), w("dirt", 1), w("árbol", 1)];
     expect(buildQueue(unsorted, {}, 10, { order: "alphabetical" })).toEqual(["árbol", "dirt", "leg", "ran", "wind"]);
+    const spanish = [
+      { ...w("ñame", 1), lang: "es" as const },
+      { ...w("nostalgia", 1), lang: "es" as const },
+      { ...w("nube", 1), lang: "es" as const },
+    ];
+    expect(buildQueue(spanish, {}, 10, { order: "alphabetical" })).toEqual(["nostalgia", "nube", "ñame"]);
   });
 });
 

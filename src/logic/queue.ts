@@ -19,7 +19,7 @@ function shuffleWith<T>(a: T[], rng: () => number): T[] {
   return b;
 }
 
-const byAlpha = (a: WordEntry, b: WordEntry) => a.word.localeCompare(b.word, undefined, { sensitivity: "base" });
+const byAlpha = (a: WordEntry, b: WordEntry) => a.word.localeCompare(b.word, a.lang, { sensitivity: "base" });
 
 export function buildQueue(words: WordEntry[], progress: Progress, length: number, opts: QueueOptions = {}): string[] {
   const pool = opts.levels ? words.filter((w) => opts.levels!.includes(w.level)) : words;
