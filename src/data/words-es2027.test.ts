@@ -34,13 +34,20 @@ describe("words-es2027.json", () => {
     }
   });
 
-  it("matches every word in its example sentence and has balanced parentheses", () => {
+  it("matches every word in its example sentence and has clean punctuation", () => {
     for (const w of ES2027) {
       expect(w.sentence.toLowerCase(), w.word).toContain(w.word.toLowerCase());
-      for (const f of ["word", "definition", "sentence"] as const) {
-        const opens = (w[f].match(/\(/g) ?? []).length;
-        const closes = (w[f].match(/\)/g) ?? []).length;
-        expect(opens, `${w.word}.${f}`).toBe(closes);
+      for (const f of ["definition", "sentence"] as const) {
+        const text = w[f];
+        expect(text[0], `${w.word}.${f} start`).toMatch(/^[A-ZÁÉÍÓÚÜÑ¡¿"“«]/);
+        expect(text, `${w.word}.${f} end`).toMatch(/[.!?"”»]$/);
+        expect((text.match(/\(/g) ?? []).length, `${w.word}.${f} parens`).toBe(
+          (text.match(/\)/g) ?? []).length,
+        );
+        expect((text.match(/"/g) ?? []).length % 2, `${w.word}.${f} quotes`).toBe(0);
+        expect(text, `${w.word}.${f} repeated word`).not.toMatch(
+          /(?<![a-záéíóúüñ])([a-záéíóúüñ]+)\s+\1(?![a-záéíóúüñ])/i,
+        );
       }
     }
   });

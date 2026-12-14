@@ -6,7 +6,7 @@ abrasivo|Que sirve para desgastar o pulir una superficie.|Usamos un material abr
 abrazo|Acción de rodear a alguien con los brazos como muestra de cariño o afecto.|Su abuela le dio un abrazo muy fuerte al verlo llegar.
 abrocharte|Sujetarte, cerrarte o asegurarte algo mediante botones, broches, cierres u otro mecanismo parecido.|Antes de subir al juego mecánico, debes abrocharte bien el cinturón de seguridad.
 absorbible|Que puede ser absorbido o atraído y retenido por un cuerpo en su interior.|El papel de cocina es muy absorbible y limpia rápido el agua que se cayó.
-abultar|Hacer que algo parezca más grande o voluminoso.|La esa chamarra tan gruesa va a abultar la mochila.
+abultar|Hacer que algo parezca más grande o voluminoso.|Esa chamarra tan gruesa va a abultar la mochila.
 abuñolado|Que tiene forma parecida a un buñuelo o presenta bultos redondeados.|El borde abuñolado del adorno llamó mucho la atención.
 abyección|Bajeza, envilecimiento o desprecio extremo.|Actuar con maldad hacia los amigos es una abyección que nadie debe cometer.
 acabar|Dar fin o terminar algo.|Necesito acabar mi proyecto antes del viernes.
@@ -26,8 +26,8 @@ acharolado|Que tiene un brillo parecido al del charol.|Tienes que usar cinturón
 acíbar|Sustancia amarga que se obtiene de algunas plantas, especialmente del aloe.|El acíbar tiene un sabor muy amargo.
 aclamación|Manifestación de entusiasmo o aprobación mediante gritos o aplausos.|El campeón fue recibido con una gran aclamación.
 acolchado|Describe cualquier superficie que presenta una forma similar a la de un colchón o que tiene una textura blanda y abultada.|Mi abuela me enseñó cómo hacer el acolchado de los cojines.
-acólito|Persona que sigue a todas partes a un líder o a un amigo, actuando como su ayudante o "mano derecha".|Laura y su acólito se encargaron de todos los arreglos de la fiesta
-acomodación|Acción y efecto de acomodar|La acomodación del enfermo es importante para que mejore.
+acólito|Persona que sigue a todas partes a un líder o a un amigo, actuando como su ayudante o "mano derecha".|Laura y su acólito se encargaron de todos los arreglos de la fiesta.
+acomodación|Acción y efecto de acomodar.|La acomodación del enfermo es importante para que mejore.
 acondicionador|Producto que ayuda a suavizar y cuidar el cabello.|Después del champú, usó acondicionador para desenredar el cabello.
 acreedor|Que tiene mérito para obtener algo.|El hombre es acreedor a un premio.
 actinomicosis|Enfermedad infecciosa causada por ciertas bacterias.|El médico explicó que la actinomicosis es una enfermedad que necesita tratamiento.
@@ -41,7 +41,7 @@ adelgazante|Que ayuda a perder peso o disminuir volumen corporal.|Compró un té
 adenología|Rama de la medicina que estudia las glándulas y sus enfermedades.|La adenología investiga problemas relacionados con las glándulas del cuerpo.
 aderezo|Condimento o mezcla que se añade a los alimentos para darles sabor.|Mi mamá preparó un aderezo para la ensalada.
 adhesión|Acción de pegarse una cosa a otra; o sumarse a una idea o causa.|La adhesión de la calcomanía en mi cuaderno fue muy difícil de quitar.
-adicción|Dependencia fuerte de una sustancia lo actividad que resulta difícil de controlar.|La adicción a los videojuegos puede causar problemas si no se controla.
+adicción|Dependencia fuerte de una sustancia o actividad que resulta difícil de controlar.|La adicción a los videojuegos puede causar problemas si no se controla.
 adivino|Persona que afirma tener la capacidad de predecir acontecimientos futuros.|El adivino aseguró que podía predecir lo que ocurriría al día siguiente.
 admisible|Que puede aceptarse, permitirse o considerarse válido.|La explicación del estudiante no es admisible para el maestro.
 admonición|Amonestación o advertencia que se hace a alguien para que no cometa un error.|Mi mamá me hizo una admonición para que no corriera cerca de la alberca.
@@ -67,7 +67,7 @@ ahogar|Impedir la respiración de una persona o animal; también puede significa
 ahora|Indica el tiempo actual en el que se habla o se escribe.|Ahora debemos terminar el experimento antes de registrar los resultados.
 ahumado|Alimento conservado mediante la exposición al humo; o algo que tiene color de humo.|El queso ahumado tiene un sabor especial que me gusta mucho en mi sándwich.
 ahuyentar|Hacer que alguien o algo se aleje o se vaya.|El espantapájaros sirve para ahuyentar a los pájaros.
-aire|Mezcla gaseosa que forma la atmósfera de la tierra.|El aire se compone principalmente de oxígeno y nitrógeno.
+aire|Mezcla gaseosa que forma la atmósfera de la Tierra.|El aire se compone principalmente de oxígeno y nitrógeno.
 ajedrez|Juego de mesa entre dos personas que se practica sobre un tablero con dieciséis piezas para cada jugador, que se mueven según reglas determinadas.|Mi abuelo me enseñó a jugar ajedrez cuando yo era pequeño.
 ajeno|Que pertenece a otra persona o que resulta extraño, diferente o impropio respecto de alguien o algo.|Es importante respetar cualquier objeto ajeno, aunque parezca que nadie lo está usando.
 alacrán|Animal parecido a una araña, con pinzas y una cola terminada en aguijón.|El niño vio un alacrán y llamó a su papá.
@@ -97,7 +97,7 @@ amables|Personas que son cariñosas, atentas y que muestran una disposición nat
 amada|Persona que recibe el amor de alguien.|El padre guardaba en su cartera una pequeña fotografía de su amada hija.
 amar|Tener amor a alguien o algo.|Debemos amar muchísimo a nuestros hijos.
 ámbito|Espacio o entorno en que ocurre o se desarrolla algo.|En el ámbito escolar debemos respetar a nuestros compañeros.
-ambulatorio|Estableciminto donde se atienden pacientes sin hospitalización.|El médico recomendó un tratamiento ambulatorio para evitar la hospitalización.
+ambulatorio|Establecimiento donde se atienden pacientes sin hospitalización.|El médico recomendó un tratamiento ambulatorio para evitar la hospitalización.
 amo|Dueño o poseedor de algo.|Juan es el amo de ese perro.
 ampolla|Elevación de la piel que contiene líquido.|La caminata le dejó una ampolla en el pie.
 analgésico|Medicamento o sustancia que sirve para calmar o quitar el dolor físico.|El doctor me recetó un analgésico para que ya no me doliera la rodilla después de la caída.
@@ -116,7 +116,7 @@ antipático|Que provoca rechazo o desagrado por su manera de ser o comportarse.|
 antropófago|Dicho de una persona o de un ser: Que come carne humana.|En los cuentos de fantasía, a veces aparece un gigante antropófago que asusta a todos.
 antropozoico|Se dice de la era geológica más reciente, en la que aparece y se desarrolla el ser humano.|Nosotros vivimos en el periodo antropozoico, donde las personas cuidan el planeta.
 aparato|Conjunto de piezas combinadas para realizar una función específica, especialmente dispositivos eléctricos o electrónicos.|Ese aparato sirve para abrir latas.
-aprovisionamiento|Acción y efecto de aprovisionar|El aprovisionamiento de alimentos y agua fue esencial antes de comenzar el largo viaje.
+aprovisionamiento|Acción y efecto de aprovisionar.|El aprovisionamiento de alimentos y agua fue esencial antes de comenzar el largo viaje.
 aptitud|Capacidad o habilidad para hacer algo.|Ana tiene aptitud para dibujar.
 árbol|Planta de tronco leñoso y elevado.|El árbol del patio daba mucha sombra.
 arce|Árbol de hojas anchas y savia dulce.|El arce cambia de color en otoño.
@@ -130,9 +130,9 @@ arreglar|Reparar o poner en orden algo.|Necesito arreglar mi bicicleta.
 arroba|Signo @ usado principalmente en direcciones de correo electrónico y otros medios digitales.|Escribí la arroba en mi dirección de correo.
 artificial|Hecho por el ser humano y no natural.|El césped artificial se ve muy natural.
 artimaña|Trampa o engaño que se hace con habilidad para conseguir algo.|El mago usó una artimaña para hacer aparecer un conejo de su sombrero.
-artista|Persona que se dedica a algún arte o realiza obras de arte.|El artista uso muchas pinturas pastel en su cuadro.
+artista|Persona que se dedica a algún arte o realiza obras de arte.|El artista usó muchas pinturas pastel en su cuadro.
 asceta|Persona que practica una vida austera y de renuncia a placeres materiales con fines espirituales o morales.|El asceta llevaba una vida sencilla dedicada a la meditación.
-asepsia|Ausencia de microorganismos que también, conjunto de procedimientos destinados a evitarla.|El personal médico mantuvo una estricta asepsia durante el procedimiento.
+asepsia|Ausencia de microorganismos que puedan causar una infección; también, conjunto de procedimientos destinados a evitarla.|El personal médico mantuvo una estricta asepsia durante el procedimiento.
 asertivo|Persona que expresa su opinión de manera clara, firme y respetuosa.|Luis fue asertivo al explicar por qué no quería prestar su juguete favorito.
 aseveró|Afirmó o aseguró algo con firmeza y seguridad.|El testigo aseveró que había visto salir al automóvil del estacionamiento.
 asiduo|Que hace algo con frecuencia o regularmente.|Pedro es un visitante asiduo de la biblioteca.
@@ -150,7 +150,7 @@ autismo|Trastorno del desarrollo que afecta la comunicación y la interacción s
 autobiografía|Historia de la vida de una persona escrita por ella misma.|La escritora contó su infancia en su autobiografía.
 auxilio|Ayuda o socorro que se da a alguien.|Los rescatistas acudieron en su auxilio.
 aventajado|Que tiene ventaja o es superior en alguna capacidad.|Luis es un alumno aventajado en matemáticas.
-avería|Daño que impide que una máquina o aparato fucione correctamente.|El automóvil tuvo una avería.
+avería|Daño que impide que una máquina o aparato funcione correctamente.|El automóvil tuvo una avería.
 avícola|Relacionado con las aves, especialmente con su crianza.|La granja tiene una actividad avícola.
 avioneta|Avión pequeño de poco alcance.|La avioneta aterrizó en la pista rural.
 ayuda|Acción de ayudar o apoyar.|Gracias por tu ayuda con la tarea.
@@ -158,7 +158,7 @@ azafrán|Planta cuyas hebras anaranjadas se usan para dar color y sabor a la com
 azúcar|Sustancia cristalina y dulce, generalmente obtenida de la caña de azúcar o de la remolacha.|Añadió una cucharada de azúcar al café.
 azufre|Elemento químico amarillo y combustible.|El volcán desprendía olor a azufre.
 bacilo|Bacteria con forma de bastón.|El laboratorio detectó un bacilo en la muestra.
-bacteria|Microorganismo unicelular que afecta a los seres vivos.|Padece una infección provocada de una bacteria.
+bacteria|Microorganismo unicelular que afecta a los seres vivos.|Padece una infección provocada por una bacteria.
 badén|Depresión en un camino para el paso de agua.|El auto redujo la velocidad al pasar el badén.
 bahorrina|Suciedad o conjunto de cosas sucias y despreciables.|El niño no quería tocar aquella bahorrina.
 balaustrada|Baranda formada por pequeñas columnas o balaustres.|La escalera tenía una hermosa balaustrada.
@@ -170,7 +170,7 @@ bambú|Planta de la familia de las gramíneas, de tallos leñosos, largos, resis
 banderilla|Pequeña bandera usada como adorno o señal.|Una banderilla roja señalaba la entrada al sendero.
 barítono|Voz masculina de registro intermedio entre la de tenor y la de bajo; también, hombre que posee esa voz.|El barítono interpretó una de las piezas principales de la ópera.
 barrabasada|Acción boba, descabellada o que causa un gran desorden.|¡Qué barrabasada! El perrito se comió todo el pastel de la fiesta.
-Barranquilla|Ciudad de Colombia, famosa por su gran carnaval cerca del mar Caribe.|En Barranquilla se celebra un carnaval Illeno de música, colores y disfraces.
+Barranquilla|Ciudad de Colombia, famosa por su gran carnaval cerca del mar Caribe.|En Barranquilla se celebra un carnaval lleno de música, colores y disfraces.
 barroquismo|Estilo o tendencia caracterizada por exceso de adornos y complejidad.|El barroquismo se puede observar en algunos edificios antiguos.
 báscula|Aparato utilizado para determinar el peso de personas, animales u objetos.|Colocaron la caja sobre la báscula para conocer su peso.
 bastoncillo|Palo o vara de tamaño pequeño; también, pequeña varilla con algodón en sus extremos utilizada para diversos fines.|Utilizó un bastoncillo para aplicar cuidadosamente la pintura en aquella zona.
@@ -193,7 +193,7 @@ betún|Sustancia que se emplea para dar brillo, proteger o colorear determinados
 bibliófilo|Persona que siente gran afición por los libros.|Mi abuelo es bibliófilo y tiene muchos libros antiguos.
 biblioteca|Lugar donde se guardan y consultan libros.|Pasó la tarde estudiando en la biblioteca.
 biconvexo|Que tiene dos superficies convexas, es decir, curvadas hacia afuera en ambos lados.|La lupa tiene un cristal biconvexo que hace que las hormigas se vean muy grandes.
-bien|Perfecta o acertadamente, de buena manera.|Juanita participo en la competencia y lo hizo muy bien.
+bien|Perfecta o acertadamente, de buena manera.|Juanita participó en la competencia y lo hizo muy bien.
 bienaventuranza|Estado de felicidad profunda y completa; en religión, felicidad eterna en la presencia de Dios.|Vivir en paz con todos mis amigos me da una gran bienaventuranza.
 bienintencionado|Que actúa con buena intención o tiene deseos positivos hacia los demás.|Mi hermano es muy bienintencionado porque siempre quiere ayudar a los perritos de la calle.
 bífida|Dividido en dos partes.|La serpiente tenía la lengua bífida.
@@ -231,9 +231,9 @@ brisa|Viento suave.|La brisa marina refrescó el malecón.
 brizna|Filamento o parte pequeña y delgada de algo, especialmente de una planta o hierba.|La hormiga cargaba una pequeña brizna de pasto hacia su hormiguero.
 bromeliáceo|Perteneciente o relativo a las bromeliáceas, familia de plantas monocotiledóneas tropicales como la piña.|La piña es un fruto de origen bromeliáceo que crece en lugares calurosos.
 buganvilla|Arbusto trepador de flores pequeñas rodeadas por hojas de colores vivos, generalmente morado o rosa.|La buganvilla de la abuela tiene flores de un color rosa muy hermoso.
-buitre|Ave rapaz de gran tamaño que que se alimenta de carne muerta y vive en bandadas.|El buitre negro está en peligro de extinción.
+buitre|Ave rapaz de gran tamaño que se alimenta de carne muerta y vive en bandadas.|El buitre negro está en peligro de extinción.
 bulto|Palabra que se utiliza para referirse a cualquier volumen, cuerpo o elevación que resalta, ya sea de forma física, logística o anatómica.|Se veía un pequeño bulto en el bolsillo de su camisa.
-burbuja|Globo pequeño de aire dentro de un líquido.|Las burbuja de jabón subía lentamente.
+burbuja|Globo pequeño de aire dentro de un líquido.|La burbuja de jabón subía lentamente.
 burguesía|Clase social formada históricamente por personas dedicadas al comercio, negocios y actividades urbanas.|En la historia aprendimos sobre la burguesía.
 cabalgar|Montar o desplazarse sobre un caballo u otro animal apropiado para ello.|Aprendió a cabalgar durante sus vacaciones en el campo.
 caballeresco|Relacionado con los caballeros y sus ideales de honor y valentía.|El héroe tuvo un comportamiento caballeresco.
@@ -258,7 +258,7 @@ carúncula|Pequeña protuberancia carnosa en algunas partes del cuerpo.|La carú
 cascabel|Bola hueca con una pieza metálica que suena al moverse.|El gato llevaba un cascabel en el collar.
 cascarrabias|Persona que se enoja con facilidad por cosas sin importancia.|Mi vecino parece un cascarrabias, pero siempre nos devuelve la pelota.
 castañazo|Golpe fuerte, especialmente el que se recibe como consecuencia de una caída o choque.|El ciclista se dio un castañazo al perder el equilibrio en la curva.
-catacumbas|Galerías subterráneas usadas antiguamente çomo lugares de enterramiento.|Los turistas visitaron unas antiguas catacumbas.
+catacumbas|Galerías subterráneas usadas antiguamente como lugares de enterramiento.|Los turistas visitaron unas antiguas catacumbas.
 catalizador|Sustancia que acelera una reacción química sin consumirse completamente en ella.|El catalizador ayuda a que ocurra más rápido una reacción.
 catalogación|Acción de registrar, ordenar y describir objetos, documentos u obras para incluirlos en un catálogo.|La catalogación de los libros nuevos facilitó su localización en la biblioteca.
 catapultar|Lanzar algo con mucha fuerza o impulsar algo rápidamente.|La máquina podía catapultar piedras muy lejos.
@@ -274,7 +274,7 @@ celestinesco|Perteneciente o relativo a la Celestina o a la alcahuetería.|Esa f
 cenicienta|Persona o cosa que recibe menos atención o importancia que las demás.|En el cuento, la cenicienta trabajaba mucho en casa.
 censurable|Que merece desaprobación o crítica.|Mentir a los amigos es una conducta censurable.
 centímetro|Unidad de longitud que equivale a la centésima parte de un metro.|Usé mi regla para medir un centímetro en mi cuaderno de dibujo.
-cerbatana|pequeños proyectiles al soplar por él.|En el museo vimos una antigua cerbatana.
+cerbatana|Tubo largo usado para lanzar pequeños proyectiles al soplar por él.|En el museo vimos una antigua cerbatana.
 cerebro|Órgano principal del sistema nervioso.|El cerebro controla muchas funciones del cuerpo.
 certidumbre|Seguridad o conocimiento seguro de algo.|Tengo la certidumbre de que mañana será un buen día.
 certificación|Documento o acción que demuestra oficialmente que algo es cierto o cumple ciertos requisitos.|Recibió una certificación por terminar el curso.
@@ -316,7 +316,7 @@ concha|Cubierta que protege el cuerpo de los moluscos.|Esta tarde recogí una en
 concreto|Preciso, determinado y claramente definido, en oposición a lo general o impreciso.|El profesor pidió un ejemplo concreto para comprender mejor la explicación.
 conocer|Tener información o experiencia sobre algo o alguien.|Quiero conocer más culturas y tradiciones.
 convertir|Transformar una cosa en otra distinta.|El mago parecía convertir papel en flores.
-coordinador|Persona que coordina un grupo de personas.|Aquel hombre es el coordinador del lequipo.
+coordinador|Persona que coordina un grupo de personas.|Aquel hombre es el coordinador del equipo.
 corrección|Acción de rectificar o arreglar algo que estaba equivocado o mal hecho.|La maestra hizo una corrección en mi dictado para enseñarme cómo se escribe la palabra correctamente.
 correctibilidad|Calidad de lo que puede ser corregido o mejorado.|Gracias a la correctibilidad de mi dibujo, pude borrar la línea chueca y hacerla derecha.
 corregir|Rectificar, enmendar los errores o defectos de alguien o algo.|Voy a corregir las faltas de ortografía de mi tarea.
@@ -329,12 +329,12 @@ cromático|Relacionado con los colores o las gamas de color.|El arcoíris es un 
 cruzada|Campaña o iniciativa emprendida con entusiasmo y esfuerzo en defensa de una causa o propósito.|La comunidad inició una cruzada para proteger los espacios naturales de la región.
 cubículo|Espacio pequeño y separado dentro de un lugar más grande.|Cada estudiante tenía un pequeño cubículo para guardar sus cosas.
 cuchilla|Instrumento compuesto de una hoja ancha de acero de un solo corte, con su mango para manejarlo.|El carnicero corta los filetes con una cuchilla grande.
-cuentacuentos|Un narrador oral de cuentos e historias.|El cuentacuentos captivó a su audiencia con el cuento que presentó.
+cuentacuentos|Un narrador oral de cuentos e historias.|El cuentacuentos cautivó a su audiencia con el cuento que presentó.
 cuidar|Asistir a alguien que lo necesita.|La familia se dedica a cuidar a la anciana.
 culpabilidad|Condición de quien es responsable de una falta, delito o acción indebida; también, sentimiento de ser culpable.|El tribunal debía determinar la culpabilidad del acusado mediante las pruebas presentadas.
 currículum|Relación de los títulos, honores, cargos, trabajos realizados, datos biográficos, etc., que califican a una persona.|Mi hermano escribió en su currículum que sabe hablar dos idiomas.
 cúspide|Punto más alto de una montaña o de algo que termina en punta.|Desde la cúspide de la montaña se veían las nubes muy cerca.
-cutis|Piel, epidermis|La jovencita tenía cutis de porcelana, muy hermoso.
+cutis|Piel, epidermis.|La jovencita tenía cutis de porcelana, muy hermoso.
 dado|Cubo pequeño cuyas caras tienen puntos de uno a seis, usado en juegos de azar.|Agitó el dado, lo lanzó y sacó un seis.
 deber|Obligación moral o legal de hacer algo.|Cumplir las reglas es un deber de todos.
 demostración|Acción de mostrar o probar algo.|La maestra hizo una demostración de ciencias.
@@ -410,15 +410,15 @@ enclaustrado|Encerrado o aislado en un lugar.|El monje vivía enclaustrado en el
 endecasílabo|Verso que tiene once sílabas métricas.|La maestra nos enseñó a reconocer un verso endecasílabo.
 endocrinólogo|Médico especializado en las glándulas y las hormonas.|El endocrinólogo atiende problemas relacionados con las hormonas.
 energúmeno|Persona que actúa con mucha violencia o furia.|El hombre actuó como un energúmeno durante la discusión.
-enfurruñarse|Ponerse de mal humor o enojarse.|Mi hermano suele enfurruñarse cuando Ipierde un juego.
-enhorabuena|Expresión para felicitar a alguien por Jun suceso feliz o un logro.|¡Enhorabuena por ganar la medalla en la carrera de la escuela!
+enfurruñarse|Ponerse de mal humor o enojarse.|Mi hermano suele enfurruñarse cuando pierde un juego.
+enhorabuena|Expresión para felicitar a alguien por un suceso feliz o un logro.|¡Enhorabuena por ganar la medalla en la carrera de la escuela!
 enjaretar|Hacer o decir algo rápidamente o sin mucho cuidado.|Tuve que enjaretar la tarea antes de salir.
 enladrillado|Suelo o pared cubierto de ladrillos.|El patio de la casa de mi abuelita tiene un enladrillado de color rojo muy bonito.
-ensalada|Hortaliza o conjunto de hortalizas mezcladas, cortadas en trozos y aderezadas con sal, aceite, vinagre y otros ingredientes.|La ensalada que preparó mi hermana estaba deliciosa
+ensalada|Hortaliza o conjunto de hortalizas mezcladas, cortadas en trozos y aderezadas con sal, aceite, vinagre y otros ingredientes.|La ensalada que preparó mi hermana estaba deliciosa.
 ensuciado|Que ha quedado sucio o ha perdido su limpieza debido al contacto con alguna sustancia.|El mantel ensuciado durante la cena fue llevado inmediatamente a la lavandería.
 entender|Comprender, captar el sentido de algo.|Gracias al maestro pude entender las matemáticas.
 entereza|Fortaleza para enfrentar dificultades sin rendirse.|La niña mostró entereza ante el problema.
-entrada|Espacio por donde se entra a alguna parte.|La reina saludo a la gente desde la entrada principal del palacio.
+entrada|Espacio por donde se entra a alguna parte.|La reina saludó a la gente desde la entrada principal del palacio.
 entrevista|Conversación para obtener información.|La periodista realizó una entrevista interesante.
 épico|Heroico o grandioso.|El atleta logró un triunfo épico.
 epistaxis|Hemorragia nasal, es decir, sangrado por la nariz.|Mi hermano tuvo una pequeña epistaxis por jugar demasiado bajo el sol.
@@ -450,11 +450,11 @@ especialmente|De manera particular, principal o más destacada respecto de otras
 espejismo|Ilusión óptica causada por la luz y el calor.|El viajero confundió el espejismo con un lago real.
 esperpento|Persona o cosa grotesca o ridícula.|El disfraz era un verdadero esperpento.
 espía|Persona que obtiene secretamente información confidencial, especialmente de carácter político o militar, para comunicarla a otra persona, organización o país.|El espía intentó obtener información secreta sin ser descubierto.
-esquizofrénico|Relacionado con la esquizofrenia, un trastorno mental que puede alterar la percepción de la realidad.|El doctor le explicó a los niños que ser esquizofrénico es tener una enfermedad del cerebro que hace que las personas confundan la realidad y tengan pensamientos extraños
+esquizofrénico|Relacionado con la esquizofrenia, un trastorno mental que puede alterar la percepción de la realidad.|El doctor le explicó a los niños que ser esquizofrénico es tener una enfermedad del cerebro que hace que las personas confundan la realidad y tengan pensamientos extraños.
 estación|Cada una de las cuatro partes en que se divide el año; también, lugar destinado a la parada o salida de determinados medios de transporte.|La estación de tren estaba llena de viajeros aquella mañana.
 estancia|Permanencia en un lugar durante cierto tiempo.|La estancia en el hotel fue agradable.
 estequiometría|Estudio de las relaciones cuantitativas entre las sustancias que intervienen en una reacción química.|La estequiometría permitió calcular las cantidades necesarias de los reactivos.
-estereotipado|Algo que se repite sin variaciones o que sigue una idea fija y simplificada sobre alguien o algo.|Es mejor conocer a las personas por como son de verdad, en lugar de creer en un concepto muy estereotipado.
+estereotipado|Algo que se repite sin variaciones o que sigue una idea fija y simplificada sobre alguien o algo.|Es mejor conocer a las personas por cómo son de verdad, en lugar de creer en un concepto muy estereotipado.
 estero|Terreno bajo y pantanoso que suele llenarse de agua; también, brazo o entrada de agua en determinadas zonas costeras.|Numerosas aves encontraron alimento en el estero cercano a la costa.
 estimar|Sentir aprecio o afecto por algo o alguien.|Con el tiempo aprendí a estimar a la maestra.
 estrafalario|Extraño o extravagante.|El actor apareció con un sombrero muy estrafalario.
@@ -487,7 +487,7 @@ fagocitosis|Proceso por el que algunas células rodean y absorben partículas o 
 faisán|Ave de plumaje vistoso y cola larga.|El faisán cruzó el camino rápidamente.
 faja|Prenda interior elástica que ciñe la cintura o la cintura y las caderas.|Mi abuelita usaba faja.
 falange|Cada uno de los huesos de los dedos de las manos y los pies.|Me golpeé una falange del dedo.
-familia|Grupo de personas emparentadas entre sí que viven juntas o en lugares diferentes, y especialmente el formado por el matrimonio y los hijos.|Todos los miembros de mi familia se reunen en el cumpleaños de mi abuela.
+familia|Grupo de personas emparentadas entre sí que viven juntas o en lugares diferentes, y especialmente el formado por el matrimonio y los hijos.|Todos los miembros de mi familia se reúnen en el cumpleaños de mi abuela.
 fanfarronear|Hablar o actuar con fanfarria o presunción, jactándose de lo que no es o de lo que no se tiene. Presumir de valiente o de algo importante de forma exagerada.|A pesar de ser muy veloz, al conejo no le gustaba fanfarronear sobre sus carreras ganadas.
 fantasía|Capacidad de imaginar cosas que no existen en la realidad.|Mi dibujo nació de mi fantasía.
 faringitis|Inflamación de la faringe.|La faringitis le impedía hablar con normalidad.
@@ -507,7 +507,7 @@ flecha|Arma arrojadiza acabada en una punta de material duro por delante y una v
 florido|Que tiene flores.|¡Qué florido y hermoso está el campo en primavera!
 fortuito|Que sucede por casualidad o de manera inesperada, sin haber sido previsto.|Un encuentro fortuito en el aeropuerto reunió a los antiguos amigos.
 forzar|Obligar a alguien o algo a realizar una acción; también, aplicar una fuerza excesiva.|No conviene forzar la cerradura porque podría romperse.
-fosforescente|Dicho de un cuerpo o de una sustancia: Que posee la propiedad de emitir luz sin elevación de temperatura y que continúa brillando durante algún tiempo después de haber cesado la causa que lo motivó.|La estrellas que pegué en el techo de mi cuarto es fosforescente y brilla mucho cuando apago la luz.
+fosforescente|Dicho de un cuerpo o de una sustancia: Que posee la propiedad de emitir luz sin elevación de temperatura y que continúa brillando durante algún tiempo después de haber cesado la causa que lo motivó.|La estrella que pegué en el techo de mi cuarto es fosforescente y brilla mucho cuando apago la luz.
 franciscano|Relativo a la orden religiosa de San Francisco.|El fraile franciscano ayudaba a los pobres.
 frangollo|Postre elaborado con harina y leche.|El frangollo canario estaba delicioso.
 frecuencia|Número de veces que un hecho se repite durante un período determinado.|La frecuencia de las reuniones aumentó conforme se acercaba la fecha del proyecto.
@@ -568,7 +568,7 @@ herético|Contrario a los principios establecidos por una religión o considerad
 hermosura|Cualidad de aquello que resulta bello o agradable por su apariencia o características.|La hermosura del paisaje impresionó a todos los viajeros.
 héroes|Personas que realizan acciones admirables por su valentía o esfuerzo.|Los bomberos son héroes para muchas personas.
 heteróclitas|Heterogéneas o compuestas por elementos muy distintos; también, que se apartan de las reglas o de lo habitual.|Las propuestas heteróclitas reunían ideas procedentes de disciplinas muy diferentes.
-heterogeneidad|Cualidad de heterogéneo, compuesto por elementos de distinta naturaleza.|La heterogeneidad de la población enriqueció el estudio
+heterogeneidad|Cualidad de heterogéneo, compuesto por elementos de distinta naturaleza.|La heterogeneidad de la población enriqueció el estudio.
 heurística|Técnica o método de investigación, descubrimiento o resolución de problemas.|La estrategia heurística facilitó la búsqueda de una solución.
 hiato|Encuentro de dos vocales que pertenecen a sílabas diferentes; también, interrupción o separación entre cosas que deberían tener continuidad.|La palabra «país» contiene un hiato porque sus vocales se pronuncian en sílabas distintas.
 híbrido|Dicho de un ser vivo: Que procede de la unión de dos individuos de distinta especie.|La mula es un animal híbrido porque es hija de un burro y una yegua.
@@ -667,7 +667,7 @@ joven|De poca edad.|Es muy maduro para ser tan joven.
 juanete|Abultamiento o deformación de la base del hueso del dedo gordo del pie.|El señor tenía un juanete en el pie izquierdo.
 jubón|Vestidura ajustada usada antiguamente.|El actor llevaba un jubón medieval.
 juerguista|Persona aficionada a fiestas y diversiones.|El joven juerguista llegó tarde otra vez.
-jugar|Hacer algo para divertirse y entretenerse.|Se puso a jugar con su hijo al balnoncesto.
+jugar|Hacer algo para divertirse y entretenerse.|Se puso a jugar con su hijo al baloncesto.
 jurásico|Relacionado con el período Jurásico de la historia de la Tierra.|El dinosaurio vivió durante el período jurásico.
 juventud|Etapa de la vida entre la niñez y la adultez.|La juventud actual enfrenta muchos desafíos.
 juzgado|Tribunal donde se administra justicia.|El caso llegó al juzgado esta mañana.
@@ -677,7 +677,7 @@ lacayo|Criado que acompaña y sirve a una persona importante.|El lacayo abrió l
 lácteos|Productos derivados de la leche.|Los lácteos deben mantenerse refrigerados.
 lagartija|Especie de lagarto de unos 20 cm de largo, de color pardo, verdoso o rojizo por encima y blanco por debajo.|Si se le corta la cola a la lagartija, ésta se vuelve a regenerar.
 laico|Que no tiene órdenes clericales.|Estudiaban en un colegio laico.
-laísmo|Uso incorrecto de “Ia” como complemento indirecto.|El profesor explicó el laísmo en clase.
+laísmo|Uso incorrecto de “la” como complemento indirecto.|El profesor explicó el laísmo en clase.
 lámina|Hoja o pieza delgada y plana de un material.|El profesor mostró una lámina del cuerpo humano.
 lapidación|Acción de matar o castigar arrojando piedras; práctica antigua.|La historia describe la lapidación como una antigua forma de castigo.
 lapislázuli|Mineral de color azul intenso, tan duro como el vidrio, usado en joyería.|Mi abuelita tiene un collar de color azul muy brillante hecho de una piedra llamada lapislázuli.
@@ -693,7 +693,7 @@ león|Mamífero felino conocido como el rey de la selva.|El león rugió con fue
 leucocito|Glóbulo blanco de la sangre.|El análisis mostró un aumento de leucocitos.
 leviatán|Monstruo marino enorme de las antiguas tradiciones; también se usa para algo de gran tamaño.|En el cuento apareció un enorme leviatán.
 libélula|Insecto alargado con alas transparentes.|La libélula volaba cerca del lago.
-libidinoso|Dominado por un deseo sexual excesivo o manifestado de manera limpropia.|El comportamiento libidinoso del personaje provocó el rechazo de quienes lo rodeaban.
+libidinoso|Dominado por un deseo sexual excesivo o manifestado de manera impropia.|El comportamiento libidinoso del personaje provocó el rechazo de quienes lo rodeaban.
 liendre|Huevo de un piojo que queda adherido al cabello o al pelo.|La enfermera encontró una liendre adherida cerca de la raíz del cabello.
 ligero|Que pesa poco o se mueve con rapidez.|El equipaje ligero fue fácil de cargar.
 liliputiense|Extremadamente pequeño o diminuto; también, perteneciente a la imaginaria isla de Liliput.|El artista construyó un automóvil liliputiense para su exposición de miniaturas.
@@ -728,10 +728,10 @@ mecanismo|Conjunto de las partes de una máquina en su disposición adecuada.|An
 medievalismo|Afición o estudio de la Edad Media.|El medievalismo aparece en muchas novelas modernas.
 meñique|Dedo más pequeño de la mano.|Se dobló el meñique jugando al baloncesto.
 mentiroso|Que tiene costumbre de mentir.|No me creí lo que me contó, es un mentiroso.
-mercachifle|Comerciante ambulante de poca limportancia.|El mercachifle ofrecía mercancías baratas.
+mercachifle|Comerciante ambulante de poca importancia.|El mercachifle ofrecía mercancías baratas.
 merovingio|Relativo a la primera dinastía de reyes francos que reinó en Francia y parte de Alemania entre los siglos V y VIII.|El rey merovingio usaba una corona muy antigua para gobernar su castillo.
 metacrilato|Material plástico transparente, muy resistente y ligero, que se utiliza como sustituto del vidrio.|La cajita de mis juguetes es de metacrilato porque es transparente y no se rompe fácil.
-metástasis|Propagación de una enfermedad, especialmente del cáncer, a otros lórganos distintos de aquel en que se originó.|Los doctores trabajan mucho para evitar la metástasis y que el cuerpo sane por completo.
+metástasis|Propagación de una enfermedad, especialmente del cáncer, a otros órganos distintos de aquel en que se originó.|Los doctores trabajan mucho para evitar la metástasis y que el cuerpo sane por completo.
 metodología|Conjunto de métodos y procedimientos utilizados para realizar una actividad o estudio.|La maestra explicó la metodología del proyecto.
 microondas|Horno que calienta alimentos mediante ondas electromagnéticas.|El microondas calentó la sopa rápidamente.
 microscópico|Tan pequeño que solo puede verse con microscopio.|El organismo microscópico fue estudiado en el laboratorio.
@@ -749,7 +749,7 @@ mudez|Incapacidad de hablar.|La mudez dificultaba la comunicación del paciente.
 muelle|Construcción junto al agua para embarcar y desembarcar.|El barco atracó en el muelle principal.
 muérdago|Planta parásita de hojas verdes y frutos blancos.|El muérdago colgaba sobre la puerta.
 muestrario|Conjunto de muestras para exhibición.|El vendedor me enseñó un muestrario de telas.
-muletillero|Persona que utiliza muletillas o frases repetidas al hablar; también se aplica a aprendices de torero.|Mi hermano parece un muletillero porque siempre repite la palabra 'entonces".
+muletillero|Persona que utiliza muletillas o frases repetidas al hablar; también se aplica a aprendices de torero.|Mi hermano parece un muletillero porque siempre repite la palabra "entonces".
 mullido|Blando y esponjoso.|El sillón mullido era muy cómodo.
 muñeca|Juguete o adorno con figura de persona.|Le regalaron una muñeca por su cumpleaños.
 murciélago|Mamífero volador que suele ser activo durante la noche.|El murciélago salió de su cueva al anochecer.
@@ -757,9 +757,9 @@ musaraña|Pequeño mamífero insectívoro, semejante a un ratón, pero con el ho
 música|Arte de combinar sonidos de forma armoniosa.|La música relajante llenó la habitación.
 nabo|Planta de la familia de las crucíferas con hojas glaucas, rugosas, lampiñas, grandes, con flores en espiga terminal, pequeñas y amarillas, fruto seco, y raíz carnosa, comestible, blanca o amarillenta.|Picamos un nabo para agregar al caldo.
 nacer|Venir al mundo.|El bebé va a nacer en primavera.
-nacionalismo|ideología que exalta la identidad y soberanía de una nación.|El nacionalismo influyó en la política del siglo XIX.
+nacionalismo|Ideología que exalta la identidad y soberanía de una nación.|El nacionalismo influyó en la política del siglo XIX.
 ñacurutú|Ave rapaz nocturna americana, semejante a un búho grande y provista de penachos de plumas sobre la cabeza.|El ñacurutú permaneció inmóvil en una rama mientras observaba la oscuridad.
-naftalina|de insectos.|El armario olía a naftalina.
+naftalina|Sustancia usada para proteger ropa de insectos.|El armario olía a naftalina.
 naranja|Fruto comestible del naranjo, de forma globosa y de pulpa dividida en gajos.|Nos encantaba comer la naranja verde.
 nasalización|Acción de pronunciar un sonido dejando que parte del aire pase por la nariz.|La nasalización es importante en algunos sonidos de ciertos idiomas.
 náutica|Relacionada con la navegación marítima.|La escuela náutica ofrece cursos especializados.
@@ -769,7 +769,7 @@ necrófago|Que se alimenta de cadáveres.|El buitre es un animal necrófago que 
 necrología|Lista o escrito sobre personas fallecidas o noticia de su muerte.|El periódico publicó una necrología.
 neerlandés|Natural de los Países Bajos; también, relacionado con ese país o su idioma.|Mi amigo estudia el idioma neerlandés.
 Nefertiti|Reina del antiguo Egipto, famosa por su belleza y su busto.|En clase aprendimos sobre la reina Nefertiti.
-nematelminto|Gusano de cuerpo cilíndrico perteneciente a un antiguo grupo de animales.|El nematelminto es un gusano de cuerpo cilíndrico que puede virir en el suelo o dentro de otros seres vivos.
+nematelminto|Gusano de cuerpo cilíndrico perteneciente a un antiguo grupo de animales.|El nematelminto es un gusano de cuerpo cilíndrico que puede vivir en el suelo o dentro de otros seres vivos.
 neodarwinismo|Teoría que combina la evolución de Darwin con conocimientos modernos de genética.|El neodarwinismo explica la evolución usando también la genética.
 neoexpresionismo|Movimiento artístico de finales del siglo XX que recupera la expresividad de la pintura, el uso de colores vivos y temas figurativos.|El pintor usó colores muy brillantes y trazos fuertes siguiendo el neoexpresionismo.
 neón|Elemento químico gaseoso usado en iluminación.|El anuncio de neón brillaba en la oscuridad.
@@ -867,7 +867,7 @@ parnasianismo|Movimiento literario francés de la segunda mitad del siglo XIX qu
 parótida|Cada una de las glándulas que producen saliva y están cerca de las orejas.|El médico examinó la glándula parótida del paciente para determinar por qué tenía hinchada la mejilla.
 partenogénesis|Forma de reproducción en la que un nuevo individuo se desarrolla a partir de un óvulo sin fecundación.|La partenogénesis permite que algunas especies produzcan descendencia sin fecundación.
 particularismo|Tendencia a dar importancia especial a los intereses particulares de un grupo o lugar.|El particularismo de cada región puede influir en sus costumbres.
-partido|Conjunto de personas que siguen y defienden una misma opinión o causa|¿Por cuál partido vas a votar?
+partido|Conjunto de personas que siguen y defienden una misma opinión o causa.|¿Por cuál partido vas a votar?
 párvulo|Niño de corta edad, especialmente el que se encuentra en los primeros niveles de enseñanza.|El párvulo comenzó a reconocer las letras y los números en la escuela.
 pasador|Objeto, pieza o utensilio que sirve para sujetar, cerrar, asegurar o pasar algo de un lado a otro.|Puse un pasador en la puerta principal.
 pasamontañas|Prenda que cubre la cabeza y parte de la cara, dejando descubiertos los ojos.|El excursionista llevaba un pasamontañas para protegerse del frío.
@@ -892,10 +892,10 @@ periplo|Viaje o recorrido, por lo común con regreso al punto de partida.|Tomaro
 periquete|Brevísimo espacio de tiempo.|Volverá en un periquete.
 persiana|Elemento formado generalmente por láminas que se coloca en una ventana para regular el paso de la luz o proporcionar privacidad.|Bajó la persiana para impedir que entrara la luz del sol.
 personificación|Atribución de cualidades humanas a animales, objetos o cosas.|«El sol sonreía» es un ejemplo de personificación.
-pescador|Persona que pesca por oficio o por afición.|El pescador pescó su limite y se regresó a casa muy contento.
+pescador|Persona que pesca por oficio o por afición.|El pescador pescó su límite y se regresó a casa muy contento.
 pestilencia|Olor muy malo y penetrante.|Al abrir el bote de basura viejo, salió una pestilencia muy fuerte.
 picante|Que pica.|A mi hermano le encanta ponerle salsa picante a la fruta.
-picotazo|Golpe dado con el pico un ave.|El gallo le dio un picotazo al saco de maíz.
+picotazo|Golpe dado con el pico por un ave.|El gallo le dio un picotazo al saco de maíz.
 pierna|Extremidad inferior de las personas.|El futbolista se lesionó una pierna en el partido.
 pigmento|Sustancia que da color a algo.|El pigmento rojo provenía de minerales naturales.
 píldora|Tableta pequeña de medicamento.|La píldora debía tomarse después de comer.
@@ -934,10 +934,10 @@ primavera|Estación del año que sigue al invierno.|La primavera llenó el campo
 principalmente|Primeramente, antes que todo, con antelación o preferencia.|Llegó para aprender y principalmente para ayudar.
 probable|Que puede suceder o ser cierto.|El resultado probable ya era conocido.
 probar|Examinar o intentar algo para comprobarlo.|Quiero probar ese pastel de chocolate.
-problema|Cuestión que se trata de aclarar.|La maestra nos puso un problema de matemáticas
+problema|Cuestión que se trata de aclarar.|La maestra nos puso un problema de matemáticas.
 profesión|Trabajo u ocupación habitual.|La profesión médica exige mucha responsabilidad.
 prólogo|Parte inicial de una obra escrita.|El prólogo explicaba el origen de la novela.
-pronto|Veloz, acelerado, ligero.|Parece que termináras más pronto de lo estimado.
+pronto|Veloz, acelerado, ligero.|Parece que terminarás más pronto de lo estimado.
 pronunciación|Manera de decir o articular las palabras.|Practiqué la pronunciación de las palabras nuevas.
 protagonista|Personaje principal de una obra o hecho.|La protagonista recibió muchos aplausos.
 proveedor|Persona o empresa que proporciona productos o servicios.|El proveedor entregó los materiales a la escuela.
@@ -1043,7 +1043,7 @@ soliloquio|Reflexión hablada que una persona hace a solas.|El actor interpretó
 sonrisa|Gesto del rostro que expresa alegría o agrado.|Su sonrisa iluminó la habitación.
 soporíferas|Que producen sueño o adormecimiento.|Las medicinas soporíferas le causaban cansancio.
 soslayo|De lado o de costado; pasar por alto algo.|Miré de soslayo para ver si mi amigo ya venía sin que se diera cuenta.
-sospechar|Desconfiar, dudar, recelar de alguien.|La maestra comenzó a sospechar que Jalguien había escondido los libros.
+sospechar|Desconfiar, dudar, recelar de alguien.|La maestra comenzó a sospechar que alguien había escondido los libros.
 sótano|Piso situado debajo del nivel de la calle.|El sótano guardaba muebles antiguos.
 subconsciencia|Estado o proceso mental del que no se tiene conciencia plena, pero que influye en la conducta.|A veces mis sueños vienen de mi subconsciencia cuando estoy dormido.
 subdivisión|Acción de dividir algo que ya está dividido en partes más pequeñas.|Hicimos una subdivisión del equipo para jugar a las escondidas en grupos chicos.
@@ -1078,7 +1078,7 @@ tauromaquia|Arte o técnica de lidiar toros, tanto a pie como a caballo.|La taur
 taxonómica|Relacionado con la taxonomía, que es la ciencia de clasificar a los seres vivos.|La clave taxonómica nos ayuda a saber a qué grupo pertenece esta flor.
 tebeo|Revista o publicación de historietas ilustradas.|Mi abuelo guardaba un tebeo antiguo.
 tectónico|Relativo a la estructura de la corteza terrestre y a los movimientos que la forman.|El movimiento tectónico de la Tierra puede causar que las montañas crezcan.
-tejado|Parte superior del edificio, cubierta comunmente por tejas.|Hay gatos en el tejado.
+tejado|Parte superior del edificio, cubierta comúnmente por tejas.|Hay gatos en el tejado.
 tejón|Mamífero de cuerpo robusto, patas cortas y hocico alargado.|El tejón salió de su madriguera por la noche.
 telégrafo|Sistema antiguo de comunicación a distancia.|El telégrafo revolucionó las comunicaciones.
 temperatura|Magnitud física que expresa el grado o nivel de calor de los cuerpos o del ambiente.|La temperatura del agua de la piscina del hotel era ideal. Ni fría ni caliente.
@@ -1097,7 +1097,7 @@ tónico|Que fortalece o estimula el organismo.|El jarabe tónico ayudó a recupe
 tontería|Dicho o hecho sin importancia o sentido.|Aquella tontería provocó muchas risas.
 tornado|Huracán de gran violencia, que suele manifestarse como una columna de aire semejante a un embudo.|El tornado giraba rápidamente mientras avanzaba por la ciudad.
 torpeza|Falta de habilidad o destreza.|La torpeza del jugador causó la caída.
-trabajo|Labor, ocupación|El trabajo de mi mamá es curar a los perritos enfermos porque ella es veterinaria.
+trabajo|Labor, ocupación.|El trabajo de mi mamá es curar a los perritos enfermos porque ella es veterinaria.
 tráfico|Circulación de vehículos o intercambio ilegal.|El tráfico era muy lento esta mañana.
 tragaluz|Ventana abierta en un techo o en la parte superior de una pared.|El tragaluz de la cocina deja entrar la luz del sol durante el día.
 tráiler|Tipo de remolque cuya parte delantera se apoya y articula sobre el vehículo tractor.|El camión de su padre tenía un tráiler enorme.
@@ -1107,7 +1107,7 @@ transparencia|Cualidad de ser claro o fácil de comprender.|La transparencia del
 transportar|Llevar personas o cosas de un lugar a otro.|El camión debía transportar la mercancía.
 transversal|Que atraviesa algo de un lado a otro.|Dibujamos una línea transversal sobre el círculo.
 trascendental|Muy importante o de gran consecuencia.|La decisión trascendental cambió el futuro del país.
-trasluz|Luz que pasa a través de un cuerpo Itranslúcido o que se ve desde el lado opuesto al que la recibe.|Si pones tu mano frente a la lámpara, puedes ver tus venas a trasluz.
+trasluz|Luz que pasa a través de un cuerpo translúcido o que se ve desde el lado opuesto al que la recibe.|Si pones tu mano frente a la lámpara, puedes ver tus venas a trasluz.
 traspiés|Tropiezo o dificultad inesperada.|Tuvo un pequeño traspiés, pero continuó la carrera.
 trayectoria|Camino o dirección que sigue un cuerpo en su movimiento; o evolución de una persona en su carrera profesional.|Lanzamos la pelota y observamos su trayectoria curva hasta llegar al otro niño.
 trazo|Línea o señal hecha al dibujar o escribir.|El trazo del artista era muy preciso.
@@ -1165,7 +1165,7 @@ ventrílocuo|Artista que tiene la habilidad de hablar sin mover los labios, haci
 Veracruz|Estado de México situado en la costa del golfo de México; también, ciudad de ese estado.|Veracruz tiene una importante zona costera.
 verano|Estación más cálida del año.|El verano atrajo a muchos turistas a la costa.
 verbo|Clase de palabra que expresa acción o estado.|El verbo principal estaba en pasado.
-verborrea|Palabrería excesiva. Gran abundancia de palabras que a veces no dicen nada importante.|El periquito tiene una verborrea increíble, ino para de hablar desde que sale el sol!
+verborrea|Palabrería excesiva. Gran abundancia de palabras que a veces no dicen nada importante.|El periquito tiene una verborrea increíble, ¡no para de hablar desde que sale el sol!
 verificación|Acción de comprobar o examinar la verdad de algo o la calidad de una cosa.|Antes de despegar, el astronauta hizo una verificación de todos los botones de la nave espacial.
 verso|Cada una de las líneas que forman una composición poética.|El último verso del poema resume la idea principal de la obra.
 vértigo|Sensación de que uno mismo o el entorno se mueve o gira.|Al mirar desde lo alto, sintió vértigo.
@@ -1189,7 +1189,7 @@ yámbico|Dicho de un verso: que está compuesto por yambos (un tipo de ritmo po�
 yáquil|Relacionado con los yaquis, un pueblo indígena que vive principalmente en Sonora, México.|La cultura yáquil tiene danzas muy bonitas como la danza del venado.
 yate|Embarcación de recreo.|El yate navegaba cerca de la costa.
 yemení|Natural de Yemen o perteneciente o relativo a este país.|El escritor yemení relató varias tradiciones de su país natal.
-yugular|Vena yugular.|La vena yugular es muy importante porque lleva la sangre hacia la cabeza.
+yugular|Vena yugular.|La vena yugular es muy importante porque lleva la sangre desde la cabeza hacia el corazón.
 yuxtapuesto|Colocado inmediatamente junto a otra cosa, sin que exista un elemento intermedio entre ambos.|El edificio moderno quedó yuxtapuesto a una construcción mucho más antigua.
 zacateca|Palabra antigua usada en Cuba: agente de pompas fúnebres vestido de librea que asistía a los entierros.|El zacateca acompañaba solemnemente el cortejo fúnebre por las calles del pueblo.
 zafar|Desembarazar, libertar o soltar algo que estaba sujeto o apretado.|El gato logró zafar su patita de la cerca y salió corriendo a jugar.
